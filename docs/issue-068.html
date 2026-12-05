@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《麻薯日报》第68期 · 2026-12-05</title>
+<style>
+/* 横向滚动根治（2026-11-17 与丰富版同修）：页面永不横向滚动，报纸居中 */
+html, body { overflow-x: hidden; }
+body { font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
+       margin: 0; line-height: 2.15; font-size: 17.5px; letter-spacing: 0.01em;
+       color: #1c1a17; background: #f0e8d5; }
+.sheet { max-width: 720px; width: 100%; box-sizing: border-box; margin: 0 auto; background: #fbf8f1;
+         padding: 36px 26px 56px; min-height: 100vh;
+         box-shadow: 0 0 28px rgba(60,45,20,.10); }
+p { margin: 0 0 1.5em; text-align: justify; text-indent: 2em; }
+h1 { font-size: 2em; line-height: 1.45; text-align: center; letter-spacing: 0.06em;
+     border-top: 5px solid #1c1a17; border-bottom: 6px double #1c1a17;
+     padding: 20px 8px 16px; margin: 4px 0 18px; }
+blockquote { text-align: center; color: #6b6257; font-size: 0.92em; margin: 0 0 6px; padding: 0; border: none; text-indent: 0; }
+h2 { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+     background: #1c1a17; color: #f7f2e7; font-size: 1.28em; letter-spacing: 0.06em;
+     padding: 10px 16px; margin-top: 3.2em; border-radius: 2px; line-height: 1.6; }
+h3 { font-size: 1.26em; line-height: 1.55; font-weight: 700;
+     margin-top: 3em; padding-top: 1.4em; border-top: 1px solid #d8d2c4; }
+a { color: #1757c2; text-decoration: underline; text-underline-offset: 3px; }
+a:visited { color: #6d4fc2; }
+ul li, ol li { margin: 20px 0; line-height: 2.0; }
+li > strong:first-child { color: #8a3324; }
+hr { border: none; border-top: 2px solid #1c1a17; margin: 2.6em 0; }
+.note { color: #6b6257; font-size: 0.92em; text-align: center; text-indent: 0; }
+.sec-label { text-indent: 0; margin: 0 0 12px; font-weight: 700; text-align: left; }
+/* 丰富版同款分块：名词解释金边卡片、一句话总结红边卡片、来源灰色虚线区 */
+.glossary { background: #f4efe0; border-left: 4px solid #b98a1c; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.glossary .sec-label { color: #7c5a10; }
+.glossary ul { margin: 6px 0 8px; }
+.glossary p, .glossary li { text-indent: 0; }
+.summary { background: #f6f1e3; border-left: 4px solid #8a3324; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.summary .sec-label { color: #8a3324; }
+.summary p { text-indent: 0; }
+.sources { border-top: 1px dashed #c9c2b2; padding: 18px 4px 4px; margin: 2em 0; }
+.sources .sec-label { color: #6b6257; font-size: 0.92em; }
+.sources ul { margin: 6px 0 8px; }
+.sources li { font-size: 0.88em; color: #6b6257; margin: 14px 0; line-height: 1.9; word-break: break-all; }
+.sources p, .sources li { text-indent: 0; }
+.vocabbox { background: #fdfcf8; border: 1px solid #e6dfc9; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.vocabbox p, .vocabbox li { text-indent: 0; }
+
+/* 追更（2026-11-09 Ricardo 批准，第 42 期起）：每条新闻右上角 ＋，点一下即追更 */
+.zg-head { position: relative; }
+.zg-head > h3 { padding-right: 56px; }
+button.zg-btn { position: absolute; right: 0; top: 1.4em; width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid #b98a1c; background: #fbf8f1; color: #7c5a10; font-size: 22px; line-height: 1; cursor: pointer; font-family: Georgia, "Songti SC", serif; padding: 0; }
+button.zg-btn.on { background: #b98a1c; color: #fff; }
+.zg-followup { background: #f4efe0; border-left: 4px solid #b98a1c; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.zg-followup .sec-label { color: #7c5a10; }
+.zg-followup p { text-indent: 0; }
+.zg-panel { background: #fdfcf8; border: 1px solid #e6dfc9; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.zg-panel .sec-label { color: #8a3324; }
+.zg-list { list-style: none; padding-left: 0; }
+.zg-list li { margin: 14px 0; line-height: 2.0; }
+.zg-list-date { color: #6b6257; font-size: 0.92em; }
+button.zg-unfollow { border: 1px solid #c9c2b2; background: transparent; border-radius: 50%; width: 26px; height: 26px; font-size: 16px; line-height: 1; cursor: pointer; color: #6b6257; padding: 0; }
+</style>
+</head>
+<body>
+<div class="sheet">
+<p class="note">简约版 · 2026-10-23 报纸版式重排（非第 025 期原件；无齿轮、无陀螺仪、无 v24 粉新闻框）</p>
+<h1>《麻薯日报》第 68 期 · 2026 年 12 月 5 日（星期六）</h1>
+<blockquote>
+<p>"What lies behind us and what lies before us are tiny matters compared to what lies within us." —— Ralph Waldo Emerson（身后的过去和眼前的未来，与我们内心的力量相比，都微不足道。——拉尔夫·沃尔多·爱默生）</p>
+</blockquote>
+<p>Ricardo，早上好呀☀️今天是星期六，12 月 5 日，第 68 期《麻薯日报》准时送到——过去 24 小时最值得留意的三件事：美国 11 月非农意外减少 6000 人，失业率却降到 4.0%，美联储下周加不加息悬念更大了；OpenAI 营收不及预期引爆全球 AI 股抛售，英伟达一天跌 7.8%、A 股创业板跌 4.48%；DeepSeek 立了新规矩：最强的模型以后可能不再免费公开。武汉今天上午还晴着、21℃左右，中午起就转雷阵雨了，最高 25℃、最低 15℃，降雨概率 90%、全天雨量约 30 毫米，出门一定带伞☔空气倒是比昨天好，AQI 82。明天周日继续下雨，还要降温，最高只有 16℃、最低 7℃，厚衣服提前找出来🧥</p>
+<hr />
+<h2>一、财经 💰</h2>
+<div class="zg-head"><h3>1. 美国 11 月非农意外减少 6000 人，失业率却降至 4.0%，美联储下周仍大概率加息 25 个基点</h3><button type="button" class="zg-btn" data-story="2026-12-05-fin-1" data-title="1. 美国 11 月非农意外减少 6000 人，失业率却降至 4.0%，美联储下周仍大概率加息 25 个基点" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>2026 年 12 月 4 日（星期五）北京时间 21:30，美国劳工部公布 11 月就业报告：非农就业人数意外减少 6000 人，远低于市场预期的增加约 9 万人；而且前值还被大幅下修——10 月新增从 16.5 万下修到 14.4 万，9 月从 6 万下修到只剩 3000 人，9、10 两个月合计下修 7.8 万人。这是 2026 年内第三份负增长的非农报告。</p>
+<p>奇怪的是，失业率反而从 10 月的 4.1% 降到了 4.0%，为 2025 年 1 月以来最低。但这不是因为工作变多了，而是因为退出了劳动力市场的人变多了：11 月劳动力减少了 17.8 万人，劳动参与率降到 61.8%。分行业看，医疗保健增加 1.7 万人、制造业增加 1.3 万人；休闲酒店业减少 3.1 万人、运输仓储减少 1.3 万人、零售减少 6000 人、金融减少 5000 人、政府部门减少 1.2 万人。平均时薪环比涨 0.2% 至 38.10 美元，同比涨 3.0%。</p>
+<p>市场仍然押注美联储下周二、周三（12 月 8—9 日）的议息会上加息 25 个基点，把利率区间从 3.75%–4.00% 上调到 4.00%–4.25%。路透社指出，疲软的就业报告让美联储内部对 2027 年是否继续加息的分歧加深了——就业在降温、通胀却还高企，"控通胀还是保就业"的两难，直接摆上了台面。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"非农就业"</strong>：美国每个月公布的"找工作成绩单"，数的是除农场之外新增了多少个岗位；数字是正是负，直接影响美联储加不加息。</li>
+<li><strong>"失业率"</strong>：正在找工作、但没找到的人占劳动力的比例。注意它有个"障眼法"：如果很多人干脆不找工作了（退出劳动力市场），失业率反而会下降，看着像好消息，其实不是。</li>
+<li><strong>"劳动参与率"</strong>：正在工作或正在找工作的人，占所有能工作的人的比例；这个数字往下掉，说明越来越多的人退出了就业市场。</li>
+<li><strong>"下修"</strong>：官方把之前公布的数据改低了，好比上次考试成绩单发错了、这次重新发一张更低的；连续下修说明就业比当初以为的更弱。</li>
+<li><strong>"加息 25 个基点"</strong>：把利率上调 0.25%，1 个基点就是 0.01%，好比房贷利率从 4% 涨到 4.25%。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>就业人数在减少、失业率却在下降——这份非农报告像个"反向谜语"，答案藏在退出的 17.8 万人里；美联储下周大概率还是要加息，但 2027 年还加不加，内部已经吵起来了。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Reuters《US economy unexpectedly shed jobs in November, unemployment rate falls to 4.0%》2026-12-04 —— <a href="https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/">https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/</a></li>
+<li>Reuters《Fed seen sticking to rate hike next week》2026-12-04 —— <a href="https://www.reuters.com/business/fed-seen-sticking-rate-hike-next-week-2026-12-04/">https://www.reuters.com/business/fed-seen-sticking-rate-hike-next-week-2026-12-04/</a></li>
+<li>Reuters《Soft November jobs report complicates Fed math》2026-12-04 —— <a href="https://www.reuters.com/business/view-soft-november-jobs-report-complicates-fed-math-2026-12-04/">https://www.reuters.com/business/view-soft-november-jobs-report-complicates-fed-math-2026-12-04/</a></li>
+</ul>
+<div class="zg-head"><h3>2. 美股 12 月 4 日大跌：纳指跌 2.37% 抹掉全周涨幅，OpenAI 营收不及预期 + 英伟达推迟交财报</h3><button type="button" class="zg-btn" data-story="2026-12-05-fin-2" data-title="2. 美股 12 月 4 日大跌：纳指跌 2.37% 抹掉全周涨幅，OpenAI 营收不及预期 + 英伟达推迟交财报" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>2026 年 12 月 4 日（星期五），美股收盘大跌：标普 500 指数跌 108.91 点（-1.47%），报 7297.07 点；道琼斯工业指数跌 396.08 点（-0.77%），报 50760.79 点；纳斯达克综合指数跌 586.24 点（-2.37%），报 24186.78 点；费城半导体指数跌 6.40%，报 9362.48 点；恐慌指数 VIX 涨约 17.7%，报 21.73。全周算下来基本持平：标普 -0.01%、道指 -0.03%、纳指 +0.24%——等于一周白忙了。</p>
+<p>导火索有两根。《华尔街日报》12 月 3 日晚报道，OpenAI 截至 11 月底的年化营收约 500 亿美元，与两个月前持平，比其四季度内部目标低约 20%，主因是新模型 GPT-6.2 反响平平。另一根是 Semafor 报道英伟达将错过当季 10-Q 财报的提交截止日。当天英伟达跌 7.81%，报 138.81 美元，单日市值蒸发约 2700 亿美元；博通跌 7.82%、AMD 跌 8.01%、甲骨文跌约 9% 至 100 美元下方、CoreWeave 跌 12.23%、微软跌 3.66%。抛售还传导到了亚太：日经 225 指数跌 2.7%、韩国 KOSPI 跌 5%、台湾加权指数跌约 2.6%。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"年化营收"</strong>：拿某一个月的收入乘以 12，估算"按这个速度一年能赚多少"；OpenAI 的年化营收两个月没动，说明增长停滞了。</li>
+<li><strong>"10-Q 财报"</strong>：美国上市公司每个季度要交的"成绩单"，有固定截止日；错过截止日就像学生迟交作业，市场会担心"是不是账上有什么问题"。</li>
+<li><strong>"市值蒸发"</strong>：股价跌了，公司总价值跟着缩水；英伟达一天"蒸发"2700 亿美元，差不多等于跌掉了一个半茅台。</li>
+<li><strong>"恐慌指数 VIX"</strong>：市场害怕程度的"温度计"，数字越高说明大家越慌，一般 20 以下算比较淡定，21.73 说明大家开始紧张了。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>AI 的老问题又回来了——烧了那么多钱，到底赚不赚钱？OpenAI 一份不及预期的营收，加上英伟达迟交的财报，一天之内把全球 AI 股都拖下了水。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>AP《The closing bell: Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week》2026-12-04 —— <a href="https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/">https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/</a></li>
+<li>Bloomberg（via swissinfo）《Stocks fall as OpenAI report revives payoff fears: Markets wrap》2026-12-04 —— <a href="https://www.swissinfo.ch/eng/stocks-fall-as-openai-report-revives-payoff-fears%3a-markets-wrap/92485213">https://www.swissinfo.ch/eng/stocks-fall-as-openai-report-revives-payoff-fears%3a-markets-wrap/92485213</a></li>
+<li>Morningstar《Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI's finances》2026-12-04 —— <a href="https://www.morningstar.com/news/marketwatch/20261204227/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances">https://www.morningstar.com/news/marketwatch/20261204227/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances</a></li>
+<li>Business Standard《OpenAI misses revenue target, triggering global AI stock selloff: Report》2026-12-04 —— <a href="https://www.business-standard.com/amp/world-news/openai-misses-revenue-target-triggering-global-ai-stock-selloff-report-126120400952_1.html">https://www.business-standard.com/amp/world-news/openai-misses-revenue-target-triggering-global-ai-stock-selloff-report-126120400952_1.html</a></li>
+</ul>
+<div class="zg-head"><h3>3. A 股 12 月 4 日"黑色星期五"：创业板跌 4.48%，两市成交超 2 万亿元</h3><button type="button" class="zg-btn" data-story="2026-12-05-fin-3" data-title="3. A 股 12 月 4 日&quot;黑色星期五&quot;：创业板跌 4.48%，两市成交超 2 万亿元" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>2026 年 12 月 4 日（星期五），A 股三大指数集体大跌：上证指数跌 1.24%，报 3618.69 点；深证成指跌 3.03%，报 10701.06 点；创业板指跌 4.48%，报 2354.09 点；科创 100 跌 4.01%，北证 50 跌 5.73%。全天高开低走，沪指开盘 3685.62 点即为全天最高，午后跌势扩大；沪深两市成交 20233 亿元，较前一交易日放量约 3950 亿元。</p>
+<p>个股普跌：沪深京三市共 459 只股票上涨、5093 只下跌。通信板块跌 6.14% 领跌，AI 硬件（光模块、PCB、存储）抛售最重；家用电器（+1.36%）、食品饮料（+1.34%）、银行（+0.86%）逆势上涨，贵州茅台重返 1500 元。直接诱因与美股相同：OpenAI 营收不及预期引发的全球 AI 股抛售传导到了 A 股。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"放量"</strong>：成交金额比前一天多了很多，好比菜市场今天来买菜的人突然暴增；放量还大跌，说明卖的人又多又坚决，不是小打小闹。</li>
+<li><strong>"创业板指"</strong>：创业板上市公司的"平均分"，里面成长型科技公司多，所以 AI 一跌，它跌得最狠。</li>
+<li><strong>"光模块、PCB"</strong>：AI 数据中心里的"零件"——光模块是服务器之间传数据的"光纤插头"，PCB 是装芯片的"电路板底座"；AI 硬件股跌，就是市场在怀疑"建数据中心的热潮还能烧多久"。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>A 股昨天是"指数跌、个股更惨"的一天——创业板一天跌掉 4.48%，两万亿成交量里大多是夺路而逃的卖盘；扛住的只有家电、白酒、银行这些"避风港"。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>新浪财经《A 股 12 月 4 日收评》2026-12-04 —— <a href="https://finance.sina.com.cn/tob/2026-12-04/doc-inkayctp5737229.shtml">https://finance.sina.com.cn/tob/2026-12-04/doc-inkayctp5737229.shtml</a></li>
+<li>界面新闻 2026-12-04 —— <a href="https://www.jiemian.com/article/15410545.html">https://www.jiemian.com/article/15410545.html</a></li>
+</ul>
+<div class="zg-head"><h3>4. 油价回落、金价坐"过山车"、比特币跌破 5 万美元创两年多新低</h3><button type="button" class="zg-btn" data-story="2026-12-05-fin-4" data-title="4. 油价回落、金价坐&quot;过山车&quot;、比特币跌破 5 万美元创两年多新低" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>2026 年 12 月 4 日（星期五），大宗商品上演"冰火三重天"。油价回落：WTI 原油报 83.15 美元/桶，跌 1.43%；布伦特报 91.63 美元/桶，跌 1.41%。主因是美国原油库存连续第四周上升、产量创纪录，盖过了霍尔木兹海峡油轮遇袭的地缘溢价。</p>
+<p>金价坐了一天"过山车"：12 月 4 日亚盘因美元创 21 个月新高，现货金一度跌到约 3631 美元；非农公布后又迅速反弹，纽约时段一度回到约 3773 美元，全日振幅超 140 美元。比特币则继续下探，跌破 5 万美元心理关口，创 2024 年 8 月以来新低；12 月 3 日单日已实现亏损约 40 亿美元创纪录，美国现货比特币 ETF 单日净流出 7.156 亿美元。不过多位分析师提醒：比特币本身不用 RSA 加密，NSA 的警告被市场误读了。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"地缘溢价"</strong>：因为打仗、封锁这些风险，油价里多出来的那部分"害怕的钱"；风险没变成断供，溢价就会慢慢缩回去。</li>
+<li><strong>"心理关口"</strong>：一个整数价位（比如 5 万美元），大家潜意识里把它当成"底线"；跌破了，恐慌就容易连锁反应，像排队的人看到有人跑、跟着一起跑。</li>
+<li><strong>"ETF 净流出"</strong>：买 ETF 的人卖出的比买入的多，钱在往外跑；7 亿多美元一天流出，说明机构也在撤退。</li>
+<li><strong>"美元指数"</strong>：美元对一篮子主要货币强不强的"综合分"；美元一强，以美元计价的黄金、比特币就容易承压。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>同一天里"避险的金涨、数字黄金的比特币暴跌、油价不涨反跌"——市场正在重新定价"什么才是真正的避风港"，而比特币这一次没能通过考试。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>EnergyNow《Oil prices fall Friday as U.S. job losses and rising inventories fuel oversupply concerns》2026-12-04 —— <a href="https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/">https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/</a></li>
+<li>CoinDesk《Bitcoin slid on a cryptography warning that never said which systems were at risk》2026-12-03 —— <a href="https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk">https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk</a></li>
+<li>Moneycontrol《Commodity Corner: Oil steadies on US-Iran tensions, gold holds gains on safe-haven demand》2026-12-04 —— <a href="https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-steadies-on-us-iran-tensions-gold-holds-gains-on-safe-haven-demand-14095538.html/amp">https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-steadies-on-us-iran-tensions-gold-holds-gains-on-safe-haven-demand-14095538.html/amp</a></li>
+</ul>
+<hr />
+<div class="zg-followup" data-story="2026-12-03-fin-1" hidden><p class="sec-label">📌 追更后续：巴菲特去世享年 96 岁，美股 12 月 2 日道指七连涨、纳指受芯片拖累下跌 · <span class="zg-followup-date">你 12月3日 开始追更</span></p><p>巴菲特去世后伯克希尔未做任何管理层调整，CEO格雷格·阿贝尔和董事长霍华德·巴菲特继续掌舵，B股仅微跌约1%，市场以平静印证了这场分步交接的成功；巴菲特逾1500亿美元持股将按计划在2034年底前捐给家族基金会，盖茨基金会不再获得后续捐赠。</p><p class="zg-followup-src">🔗 来源：<a href="https://ceoworld.biz/2026/12/02/warren-buffett-dies-at-96-the-record-the-succession-and-the-160-billion/">https://ceoworld.biz/2026/12/02/warren-buffett-dies-at-96-the-record-the-succession-and-the-160-billion/</a>；<a href="https://www.fool.com/investing/2026/12/03/how-warren-buffett-painstakingly-super-steeled-berkshire-hathaway-to-thrive-long-after-the-greatest-investor-ever-stopped-investing/">https://www.fool.com/investing/2026/12/03/how-warren-buffett-painstakingly-super-steeled-berkshire-hathaway-to-thrive-long-after-the-greatest-investor-ever-stopped-investing/</a></p></div><div class="zg-followup" data-story="2026-12-03-fin-3" hidden><p class="sec-label">📌 追更后续：周五非农前瞻：11 月新增就业预计约 9 万，ADP 先行转冷，美联储下周加息预期升温 · <span class="zg-followup-date">你 12月3日 开始追更</span></p><p>12月4日公布的11月非农大爆冷门：就业人数意外减少6000人（预期增加9万），10月数据还下修至14.4万，9–10月合计下修7.8万；失业率却降至4.0%，为2025年1月以来最低，主因是17.8万人退出了劳动力市场；这是美联储12月9日议息前的最后一份重磅数据。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/">https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/</a>；<a href="https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63">https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63</a></p></div><div class="zg-followup" data-story="2026-12-04-fin-1" hidden><p class="sec-label">📌 追更后续：美股 12 月 3 日冰火两重天：网安股暴涨、比特币暴跌 12%，道指终结七连涨 · <span class="zg-followup-date">你 12月4日 开始追更</span></p><p>12月4日比特币一度跌破5.01万美元（2024年以来最低），随后反弹至约5.23万美元附近弱势盘整；12月3日单日已实现亏损约40亿美元创纪录，美国现货比特币ETF单日净流出7.156亿美元；日本上市公司Metaplanet还修改政策，允许出售至多15%的比特币持仓。</p><p class="zg-followup-src">🔗 来源：<a href="https://financefeeds.com/bitcoin-price-52274-friday-rebounds-from-2024-low-after-quantum-sell-off-bull-58868-bear-50000/">https://financefeeds.com/bitcoin-price-52274-friday-rebounds-from-2024-low-after-quantum-sell-off-bull-58868-bear-50000/</a>；<a href="https://marketspeaker.com/bitcoin-50000-record-losses-quantum-security-fears/">https://marketspeaker.com/bitcoin-50000-record-losses-quantum-security-fears/</a></p></div><h2>二、AI 🤖</h2>
+<div class="zg-head"><h3>1. NSA 加密警告后续：RSA-2048 没被攻破，但全行业开始加速换"抗量子密码"</h3><button type="button" class="zg-btn" data-story="2026-12-05-ai-1" data-title="1. NSA 加密警告后续：RSA-2048 没被攻破，但全行业开始加速换&quot;抗量子密码&quot;" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 2 日美国国家安全局（NSA）、网络安全局（CISA）和白宫国家网络主任办公室联合发声明之后，事情的轮廓这几天越来越清楚。12 月 3 日《金融时报》报道：据知情人士透露，RSA-2048——网银和大部分网络流量背后的加密标准——没有被攻破；另据 Decrypt 报道，披露方是 OpenAI 和 Anthropic。官方同时强调"不存在迫在眉睫的、广泛的威胁"，且没有点名任何公司和算法。</p>
+<p>但"没被攻破"不等于"不用着急"。12 月 3 日，Cloudflare 把"全网抗量子化"的目标从 2029 年提前到 2027 年；其 CEO 马修·普林斯公开喊话，呼吁大家默认所有 RSA 和椭圆曲线加密都可能受影响。12 月 4 日，Tailscale 在 v1.106 版本中上线抗量子密钥交换（ML-KEM-768），客户端自动给 WireGuard 握手加一道抗量子保护。英国国家网络安全中心（NCSC）也跟进了。NSA 还警告：对手正在"先收割加密数据、以后再解密"，所以换密码这件事，正在从"十年计划"变成"马上动手"。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"RSA-2048"</strong>：现在最常用的加密算法之一，网银、购物网站都在用；2048 是"钥匙"的长度，越长越难破解。</li>
+<li><strong>"抗量子密码"</strong>：专门防量子计算机的新一代锁。量子计算机算得极快，理论上能解开现在的锁，所以要提前换成连量子计算机都算不动的新锁。</li>
+<li><strong>"先收割、以后再解密"</strong>：对手现在把加密数据偷走存起来，等以后量子计算机成熟了再解开；所以哪怕现在的锁还没被撬开，数据也已经不安全了。</li>
+<li><strong>"密钥交换"</strong>：两个人第一次"接头"时商量出一把共同钥匙的过程；Tailscale 给这个过程加了一道抗量子的保护，相当于接头时多对了一句新暗号。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>好消息是锁还没被撬开，坏消息是大家都开始相信"锁迟早会被撬开"——从政府到 Cloudflare 再到 Tailscale，全行业换锁的时钟，一下子拨快了两年。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>GetBlock《What Did AI Break? The NSA Encryption Warning, Explained》2026-12-04 —— <a href="https://getblock.io/blog/what-did-ai-break-encryption/">https://getblock.io/blog/what-did-ai-break-encryption/</a></li>
+<li>Neowin《NSA issues urgent warning after secret AI discoveries threaten the security of the internet》2026-12-03 —— <a href="https://www.neowin.net/news/nsa-issues-urgent-warning-after-secret-ai-discoveries-threaten-the-security-of-the-internet/">https://www.neowin.net/news/nsa-issues-urgent-warning-after-secret-ai-discoveries-threaten-the-security-of-the-internet/</a></li>
+<li>CASRAI《NSA, CISA and ONCD Push CNSA 2.0 PQC Transition》2026-12-03 —— <a href="https://casrai.org/news/nsa-cisa-oncd-post-quantum-cryptography-cnsa-2-guidance-2026">https://casrai.org/news/nsa-cisa-oncd-post-quantum-cryptography-cnsa-2-guidance-2026</a></li>
+<li>The Context《AI Frontier Daily Briefing: 2026-12-04》2026-12-04 —— <a href="https://thecontext.dev/en/briefing/2026-12-04/">https://thecontext.dev/en/briefing/2026-12-04/</a></li>
+</ul>
+<div class="zg-head"><h3>2. DeepSeek 立规矩：最强的模型以后可能不再免费公开，AI 开源时代出现"刹车"</h3><button type="button" class="zg-btn" data-story="2026-12-05-ai-2" data-title="2. DeepSeek 立规矩：最强的模型以后可能不再免费公开，AI 开源时代出现&quot;刹车&quot;" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>2026 年 12 月 3 日，DeepSeek 在官网发布《AI 系统性风险管理政策摘要》，首次白纸黑字写明：达到最前沿水平的模型，可能不再公开权重（即不再允许任何人免费下载模型本体）。路透社 12 月 3 日自北京报道了该文件。</p>
+<p>新政策把模型按风险分成三级（L1/L2/L3），覆盖四大风险领域：网络攻击、化学与生物风险、有害操纵、失控风险。L1（低于现有最强开源模型）可正常公开；L2（达到或超过最强开源模型、但低于前沿水平）须先做"红线分析"并经伦理委员会批准；L3（达到或超过前沿水平）除非红线分析能书面证明留有足够"安全裕度"，否则不得公开权重。所有准备公开的模型，发布前都要在"去掉在线服务的安全过滤"的情况下重新测试——因为权重一旦公开，别人拿到的是"裸模型"，服务层面的过滤带不走。</p>
+<p>DeepSeek 强调这不是放弃开源：公司仍承诺开源路线，称"问题很少是要不要发布，而是通过什么渠道、以什么条件发布"；达不到公开标准的模型，仍可能通过受控的网页/API 服务提供。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"模型权重"</strong>：AI 模型训练出来的"脑子"本身，一堆数字参数；公开权重就等于把脑子免费送人，任何人都能下载、自己跑、自己改。</li>
+<li><strong>"开源"</strong>：把模型或代码免费公开，任何人都能用、能改；DeepSeek 就是靠免费开源打响名号的。</li>
+<li><strong>"红线分析"</strong>：在发布前划一条"绝对不能越过"的安全线，检查模型会不会被用来搞网络攻击、造生化武器、操纵人心，越线了就不许发。</li>
+<li><strong>"安全裕度"</strong>：留出来的"安全余量"，好比桥能承重 10 吨、只让走 5 吨的车；模型的能力离危险线越远，裕度越大。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>靠免费开源出名的 DeepSeek，第一次给"免费"划了上限——能力越强、公开门槛越高；以后最顶尖的开源模型，可能不再随手可得了。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>TechNode《DeepSeek sets safety conditions for releasing its most capable model weights》2026-12-04 —— <a href="https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/">https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/</a></li>
+<li>CASRAI《DeepSeek limits open-weight release of top models》2026-12-04 —— <a href="https://casrai.org/news/deepseek-systemic-risk-policy-open-weight-release-limits-2026">https://casrai.org/news/deepseek-systemic-risk-policy-open-weight-release-limits-2026</a></li>
+<li>CryptoBriefing《DeepSeek sets conditions for withholding its most advanced AI models》2026-12-04 —— <a href="https://cryptobriefing.com/deepseek-limits-open-source-ai-models/">https://cryptobriefing.com/deepseek-limits-open-source-ai-models/</a></li>
+</ul>
+<div class="zg-head"><h3>3. MiniMax 发布 M4：2.74 万亿参数大模型全程用国产芯片训练，股价单日暴涨 42%</h3><button type="button" class="zg-btn" data-story="2026-12-05-ai-3" data-title="3. MiniMax 发布 M4：2.74 万亿参数大模型全程用国产芯片训练，股价单日暴涨 42%" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>2026 年 12 月 3 日，中国 AI 公司 MiniMax 发布新一代大模型 M4：总参数 2.74 万亿（每次回答实际激活 660 亿参数），上下文窗口 100 万 token，原生支持文字和图片输入。</p>
+<p>关键点在"国产"：MiniMax 称 M4 全程在国产芯片上训练，包括华为昇腾 950DT 和平头哥（T-Head）玄武 M890，并在两款芯片的超级节点上做推理优化。官方称单块 950DT 芯片可达每秒 1589 token，吞吐量约为 Kimi K3.1 在英伟达芯片上的 3 倍。这是 11 月美国收紧中国获取英伟达先进芯片之后，中国 AI 实验室的首个重大模型升级。M4 技术报告同日发布，权重称"即将发布"，授权与售价未公布；国内定价为每百万 token 输入 5 元、输出 20 元。</p>
+<p>资本市场反应强烈：12 月 4 日 MiniMax 股价（港股 0100）盘中一度大涨 42.23%，至 188.60 港元，创 1 月 9 日以来最大单日涨幅。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"参数"</strong>：模型"脑子"里的旋钮数量，参数越多，模型理论上越聪明；2.74 万亿是个很大的数字，但每次回答只"激活"其中 660 亿，好比图书馆藏书很多、每次只翻要用的那几本。</li>
+<li><strong>"上下文窗口"</strong>：模型一次能"记住"多少文字，100 万 token 大约相当于一整套《哈利·波特》全集塞进去还能接着聊。</li>
+<li><strong>"推理"</strong>：模型训练好之后、真正回答问题的过程；训练是"上学"，推理是"上岗干活"。</li>
+<li><strong>"吞吐量"</strong>：单位时间能吐出多少字，吞吐量越高，回答越快、同时服务的人越多。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>这是"没有英伟达最先进芯片，中国还能不能做出顶级大模型"的最新答案——MiniMax 用国产芯片交出了一份 2.74 万亿参数的答卷，股市直接用 42% 的涨幅投票。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Asia Daily《MiniMax M4: China's 2.74 Trillion Parameter Model Runs…》2026-12-04 —— <a href="https://asiadaily.org/news/22170/">https://asiadaily.org/news/22170/</a></li>
+<li>The Neuron《Everything That Happened in AI Today Friday, December 4》2026-12-04 —— <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/">https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/</a></li>
+<li>The Context《AI Frontier Daily Briefing: 2026-12-04》2026-12-04 —— <a href="https://thecontext.dev/en/briefing/2026-12-04/">https://thecontext.dev/en/briefing/2026-12-04/</a></li>
+</ul>
+<hr />
+<div class="zg-followup" data-story="2026-11-29-ai-1" hidden><p class="sec-label">📌 追更后续：OpenAI 反诉苹果，称其窃取 AI 硬件商业机密 · <span class="zg-followup-date">你 11月29日 开始追更</span></p><p>官司继续升级：12月1日苹果提交修正诉状，指控被窃的商业机密从104项猛增至481项，涉及前高管唐坦转移数万份机密文件；OpenAI则在11月27日反诉苹果通过一名回流员工窃取其未发布硬件机密。双方均未被法院认定有罪，审判定于2027年7月。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/">https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/</a>；<a href="https://hddlawfirm.com/news/2026/12/2/apple-openai-trade-secrets-departing-employees-florida">https://hddlawfirm.com/news/2026/12/2/apple-openai-trade-secrets-departing-employees-florida</a></p></div><div class="zg-followup" data-story="2026-11-29-ai-3" hidden><p class="sec-label">📌 追更后续：Anthropic 上市首周惊魂记：周五暴涨 11%，重回发行价上方 · <span class="zg-followup-date">你 11月29日 开始追更</span></p><p>12月3日Anthropic股价再涨9.3%至122.18美元创纪录新高，市值约1.63万亿美元，六连涨彻底抹平上市首周跌至73.85美元低点的颓势；纳斯达克宣布该股12月21日纳入纳斯达克100指数，首批限售股（最多3.03亿股）将于12月15日解禁。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.channelnewsasia.com/business/anthropic-hits-record-high-post-ipo-slump-fades-6603016">https://www.channelnewsasia.com/business/anthropic-hits-record-high-post-ipo-slump-fades-6603016</a>；<a href="https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/anthropic-stock-hits-record-high/slideshow/136441902.cms">https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/anthropic-stock-hits-record-high/slideshow/136441902.cms</a></p></div><h2>三、国际事务 🌍</h2>
+<div class="zg-head"><h3>1. 俄乌阿布扎比和谈无突破，俄军连日空袭基辅致数十人死亡</h3><button type="button" class="zg-btn" data-story="2026-12-05-intl-1" data-title="1. 俄乌阿布扎比和谈无突破，俄军连日空袭基辅致数十人死亡" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>美国斡旋的俄乌三方会谈在阿布扎比结束（两天会谈），美方称双方分歧有所缩小、特朗普提出了类似北约集体安全保障的方案，但未取得重大突破。美方特使库什纳、威特科夫随后前往莫斯科见普京，再赴都柏林向泽连斯基通报。</p>
+<p>与此同时，美国国务卿鲁比奥 12 月 2 日在布鲁塞尔北约外长会上私下告诉盟友：俄罗斯"没有认真寻求谈判解决"，达成协议"非常困难"；这与特朗普及库什纳/威特科夫此前"莫斯科想要达成协议"的说法直接冲突。12 月 4 日，欧盟、法德意波英五国（E5）、北约与乌克兰发表联合声明：各方"完全一致、已为与俄和谈做好充分准备"，呼吁俄方尽快同意谈判日期、特使级谈判"尽快开始"。</p>
+<p>战场同步升级：俄军连续三天轰炸基辅。12 月 3 日（星期三）全乌至少 24 人死亡、90 人受伤，其中基辅 10 人、哈尔科夫汽车站 6 人，德国大使馆与乌克兰国家歌剧院受损，歌剧院 80 岁低音提琴手梅尔尼克遇难；12 月 4 日（星期五）基辅北部 Oasis 商场遭袭，至少 4 人死亡、26 人受伤。俄方谈判代表梅金斯基重申俄方坚持全部领土要求。欧盟 12 月 4 日宣布再向乌克兰拨付 17.9 亿欧元援助，用于购买无人机、弹药和欧洲造防空系统。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"特使级谈判"</strong>：由总统特使出面谈，比外长级低半格、比工作组高半格；谈判升到这一级，说明双方都在认真走流程，但离拍板还差一步。</li>
+<li><strong>"安全保障"</strong>：停火之后"谁来保证俄罗斯不再打过来"的一揽子承诺，比如派维和部队、签防务协议，相当于给乌克兰买一份"保险"。</li>
+<li><strong>"E5"</strong>：法国、德国、意大利、波兰、英国五个欧洲大国的简称，这次和欧盟、北约一起发声，等于欧洲在和谈桌上"组团"表态。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>"边谈边打"进入最尖锐的阶段——谈判桌上说分歧缩小，战场上却是针对首都平民目标的连续空袭；美国政府内部对俄意图也出现了公开分歧，和谈前景比一周前更不明朗。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>欧洲理事会官网《Statement by the EU, E5, NATO and Ukraine on today's Ukraine peace and security consultation》2026-12-04 —— <a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/">https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/</a></li>
+<li>联合早报《Rubio says Russia not serious about talks, Kremlin opposes European role in Ukraine peace negotiations》2026-12-04 —— <a href="https://www.zaobao.com.sg/en/news/world/rubio-says-russia-not-serious-about-talks-kremlin-opposes-european-role-ukraine-peace-negotiations">https://www.zaobao.com.sg/en/news/world/rubio-says-russia-not-serious-about-talks-kremlin-opposes-european-role-ukraine-peace-negotiations</a></li>
+<li>Inquirer《Russia attacks Kyiv as diplomatic hostilities intensify》2026-12-04 —— <a href="https://globalnation.inquirer.net/351331/russia-attacks-kyiv-as-diplomatic-hostilities-intensify/amp">https://globalnation.inquirer.net/351331/russia-attacks-kyiv-as-diplomatic-hostilities-intensify/amp</a></li>
+</ul>
+<div class="zg-head"><h3>2. 霍尔木兹海峡冲突升级：三艘油轮触雷起火，美军击落布雷无人机</h3><button type="button" class="zg-btn" data-story="2026-12-05-intl-2" data-title="2. 霍尔木兹海峡冲突升级：三艘油轮触雷起火，美军击落布雷无人机" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>伊朗革命卫队海军 12 月 4 日称，自 12 月 3 日晚以来已有三艘油轮在霍尔木兹海峡触雷爆炸起火（两艘在阿曼哈萨布港以北水域，一艘在穆桑达姆半岛以东）；另有两艘同行油轮放弃穿越、折返海湾。英国海事贸易行动办公室（UKMTO）尚未证实触雷说法，伊方也没有公布船名、船旗与船员伤亡情况。</p>
+<p>美军中央司令部（CENTCOM）称，12 月 3 日摧毁一架试图在海峡布雷的伊朗海上无人机，这是本周第二起同类事件（上一是 11 月 29 日）。美方称已有 4000 多艘商船在美军护航下通过海峡，运载超 20 亿桶原油。另据英国海事机构通报，12 月 3 日一艘 LNG 船"格拉斯哥"号在驶离海峡时遭导弹袭击。</p>
+<p>背景：美伊战争自 2 月 28 日爆发以来已持续约 9 个月。国际海事组织（IMO）截至 12 月 3 日已确认 150 起涉及商船的事件、26 名海员死亡；10 月单月 35 起为最高。11 月 30 日当周海峡通行量同比下降 18.3%，至 107 艘次。伊朗最高国家安全委员会负责人称"霍尔木兹海峡将一直关闭，直到伊朗七项条件全部满足"，条件包括解除制裁、美国保证停止攻击。巴基斯坦总理谢里夫 12 月 4 日在德黑兰举行的地区经济峰会上重提愿在伊斯兰堡主办美伊会谈；伊朗总统佩泽希齐扬称伊朗仍对对话持开放态度。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"霍尔木兹海峡"</strong>：波斯湾通往大海的唯一出口，窄的地方只有 30 多公里宽，全球每天约五分之一的石油从这里运出，是名副其实的世界油路"咽喉"。</li>
+<li><strong>"水雷"</strong>：藏在水里的炸弹，船撞上就炸；布雷是最便宜的"封锁"办法，不用派军舰就能让商船不敢走。</li>
+<li><strong>"布雷无人机"</strong>：不用人开、专门去水里布雷的无人船/无人机；美军一周内两次击落它，说明"布雷"已经成了海峡冲突的新打法。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>冲突从"封锁对峙"升级为直接针对商船的袭击，但油价当天反而下跌——市场暂时认为供应还没被切断；这种"海峡打仗、油价下跌"的背离，本身就值得留意。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Al Jazeera《Why are attacks intensifying in the Strait of Hormuz, and what's next?》2026-12-04 —— <a href="https://www.aljazeera.com/amp/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next">https://www.aljazeera.com/amp/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next</a></li>
+<li>Gulf News《US says it destroyed Iranian mine-laying drone in Strait of Hormuz》2026-12-04 —— <a href="https://gulfnews.com/world/mena/middle-east-conflict-us-says-it-destroyed-iranian-mine-laying-drone-in-strait-of-hormuz-1.500770828">https://gulfnews.com/world/mena/middle-east-conflict-us-says-it-destroyed-iranian-mine-laying-drone-in-strait-of-hormuz-1.500770828</a></li>
+<li>Jerusalem Post 2026-12-03 —— <a href="https://www.jpost.com/international/article-916939">https://www.jpost.com/international/article-916939</a></li>
+</ul>
+<div class="zg-head"><h3>3. 委内瑞拉反对派领袖冈萨雷斯流亡两年多后回国，2024 年大选争议再起</h3><button type="button" class="zg-btn" data-story="2026-12-05-intl-3" data-title="3. 委内瑞拉反对派领袖冈萨雷斯流亡两年多后回国，2024 年大选争议再起" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>2026 年 12 月 3 日（星期四）晚，77 岁的委内瑞拉反对派前总统候选人埃德蒙多·冈萨雷斯乘机从西班牙返回加拉加斯，在迈克蒂亚国际机场受到反对派领袖玛丽亚·科丽娜·马查多及大批支持者迎接，披委内瑞拉国旗入境。</p>
+<p>冈萨雷斯 2024 年 7 月代表反对派参选总统，广泛被承认为那次大选的获胜者；同年 9 月为躲避逮捕流亡西班牙，至今已两年多（27 个月）。他回国之际，正值前总统马杜罗已被美方抓捕之后，委内瑞拉政局处于过渡期。他重申自己对 2024 年大选胜利的主张，反对派继续要求承认其胜选结果。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"流亡"</strong>：因为政治原因被迫离开自己的国家、在国外生活；冈萨雷斯这一走就是 27 个月。</li>
+<li><strong>"过渡期"</strong>：旧的权力倒了、新的还没立起来的空档期，谁来管事、怎么选出新政府，都是未知数。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>流亡的"胜选者"回国了——这是委内瑞拉政局转折点上最具象征意义的一幕；下一步看他是否会组建过渡安排，以及军方与美国的态度。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>NPR（via WHRO）《Edmundo González, Venezuela's election winner, returns from exile in Spain》2026-12-04 —— <a href="https://www.whro.org/2026-12-04/edmundo-gonzalez-venezuelas-election-winner-returns-from-exile-in-spain">https://www.whro.org/2026-12-04/edmundo-gonzalez-venezuelas-election-winner-returns-from-exile-in-spain</a></li>
+<li>Al Jazeera《Rapturous scenes as Venezuela opposition leader returns from exile》2026-12-04 —— <a href="https://www.aljazeera.com/amp/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile">https://www.aljazeera.com/amp/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile</a></li>
+<li>TRT World 2026-12-04 —— <a href="https://www.trtworld.com/article/f0b852bb3fdd">https://www.trtworld.com/article/f0b852bb3fdd</a></li>
+</ul>
+<hr />
+<div class="zg-followup" data-story="2026-11-29-intl-2" hidden><p class="sec-label">📌 追更后续：乌克兰递交黑海停火方案等俄方回应，泽连斯基批特朗普称普京为&quot;朋友&quot; · <span class="zg-followup-date">你 11月29日 开始追更</span></p><p>12月2日俄罗斯正式回绝：外交部发言人扎哈罗娃称，乌军11月17–18日袭击克里米亚大桥之后，&quot;与乌克兰人不会有任何停火&quot;，黑海停火方案就此告吹。</p><p class="zg-followup-src">🔗 来源：<a href="https://english.alarabiya.net/News/world/2026/12/02/russia-says-ukraine-s-black-sea-truce-offer-is-a-nonstarter-after-crimean-bridge-attack">https://english.alarabiya.net/News/world/2026/12/02/russia-says-ukraine-s-black-sea-truce-offer-is-a-nonstarter-after-crimean-bridge-attack</a>；<a href="https://www.marinelink.com:443/blogs/blog/russia-says-ukraines-black-sea-truce-offer-is-a-nonstarter-105653">https://www.marinelink.com:443/blogs/blog/russia-says-ukraines-black-sea-truce-offer-is-a-nonstarter-105653</a></p></div><div class="zg-followup" data-story="2026-12-01-intl-1" hidden><p class="sec-label">📌 追更后续：西班牙大选右转：人民党胜选，桑切斯辞去党首，极右翼 Vox 首次有望入阁 · <span class="zg-followup-date">你 12月1日 开始追更</span></p><p>最终计票确认人民党132席、Vox 52席，合计184席过半（门槛176席），Vox从33席增至52席为最大赢家；桑切斯辞去党首并退出议会，留任看守首相；人民党与Vox的组阁谈判已展开，新议会12月23日开会，授职投票预计明年1月。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.lemonde.fr/en/international/article/2026/11/30/spanish-conservatives-election-victory-paves-the-way-for-far-right-vox-to-enter-power_6791743_4.html">https://www.lemonde.fr/en/international/article/2026/11/30/spanish-conservatives-election-victory-paves-the-way-for-far-right-vox-to-enter-power_6791743_4.html</a>；<a href="https://www.dawn.com/news/2048094">https://www.dawn.com/news/2048094</a></p></div><div class="zg-followup" data-story="2026-12-02-intl-2" hidden><p class="sec-label">📌 追更后续：金正恩首次国事访问中国：乘专列抵京，习近平人民大会堂设宴会谈 · <span class="zg-followup-date">你 12月2日 开始追更</span></p><p>访问12月1–3日圆满结束：金正恩12月3日游览天津（规划展览馆、天津港、古文化街、海河乳业智能工厂，还被拍到开心品尝酸奶），当晚乘专列离津，12月4日凌晨返回平壤；朝方称此访把两国关系推上&quot;新的更高阶段&quot;，这是44年来朝鲜最高领导人首次国事访问中国。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.arabnews.com/world/kim-jong-un-returns-to-north-korea-after-china-trip-3015175">https://www.arabnews.com/world/kim-jong-un-returns-to-north-korea-after-china-trip-3015175</a>；<a href="https://www.channelnewsasia.com/east-asia/kim-jong-un-returns-north-korea-after-china-trip-6603506">https://www.channelnewsasia.com/east-asia/kim-jong-un-returns-north-korea-after-china-trip-6603506</a></p></div><div class="zg-followup" data-story="2026-12-02-intl-3" hidden><p class="sec-label">📌 追更后续：杜特尔特在海牙国际刑事法院开庭受审，对三项反人类罪不认罪 · <span class="zg-followup-date">你 12月2日 开始追更</span></p><p>审判进入证人环节：12月3日首名证人、诺贝尔和平奖得主玛丽亚·雷萨完成作证，审判长称其可信度未受辩方质疑；12月4日第二名证人、前联合国特别报告员菲利普·奥尔斯顿出庭作证达沃&quot;死亡小队&quot;往事；检方计划传唤约100名证人，12月18日冬歇前完成前五名证人作证。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.manilatimes.net/2026/12/01/news/duterte-pleads-not-guilty-as-trial-opens/2479998">https://www.manilatimes.net/2026/12/01/news/duterte-pleads-not-guilty-as-trial-opens/2479998</a>；<a href="https://www.inquirer.net/497751/live-updates-duterte-on-icc-trial-dec-3-2026/">https://www.inquirer.net/497751/live-updates-duterte-on-icc-trial-dec-3-2026/</a>；<a href="https://www.inquirer.net/497958/live-updates-rodrigo-duterte-on-icc-trial-dec-4-2026/">https://www.inquirer.net/497958/live-updates-rodrigo-duterte-on-icc-trial-dec-4-2026/</a></p></div><div class="zg-followup" data-story="2026-12-04-intl-2" hidden><p class="sec-label">📌 追更后续：霍尔木兹海峡：伊朗称又一艘油轮触雷爆炸；美方称说法不实，《纽约时报》称 11 月至少 15 艘商船遇袭 · <span class="zg-followup-date">你 12月4日 开始追更</span></p><p>12月4日伊朗革命卫队称，12月3日夜间起又有三艘油轮在海峡触雷起火、另两艘被迫返航，但未公布船名，路透社称无法独立核实；美军中央司令部仍称主航道没有水雷；另据英国海事机构通报，12月3日一艘LNG船&quot;格拉斯哥&quot;号在驶离海峡时遭导弹袭击。</p><p class="zg-followup-src">🔗 来源：<a href="https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/">https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/</a>；<a href="https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html">https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html</a></p></div><h2>四、个人成长 🌱</h2>
+<div class="zg-head"><h3>1. 越往上走，软技能越重要</h3><button type="button" class="zg-btn" data-story="2026-12-05-growth-1" data-title="1. 越往上走，软技能越重要" data-section="growth" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>作者回顾自己的职业路：早期成长靠硬技能——多学、多练、掌握新工具；但到一定阶段后，职业成长不再只是"把活干得多好"，而是看能不能和人好好合作、在不确定中推进事情、管理预期。真正拉开差距的是三项软技能：① 先回应、不急着反应——不是每个错误都要立刻回应，冷静下来分清事实和情绪再开口；② 先理解人、再管理事——不同的人沟通方式、动机不同，主动倾听和换位能让协作顺得多；③ 用解决问题代替追责——把"这是谁的错"换成"接下来怎么办"。作者强调软技能不是学一次就毕业的清单，责任越大，越会在新的场合里被迫继续练。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"硬技能 vs 软技能"</strong>：硬技能是能写在简历上的本事（会编程、会做表）；软技能是和人打交道、扛压力的本事（会沟通、会协调、情绪稳），后者越往上越值钱。</li>
+<li><strong>"管理预期"</strong>：提前让别人知道"这件事能做到什么程度、大概什么时候能好"，别等人家满怀期待、你却交不出东西。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>正值年底复盘、想 2027 年跳槽或升职的节点，这篇文章把"为什么技术过硬却升不上去"讲得很具体——硬技能决定下限，软技能决定能走多远。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Medium，Iryna Trepechuk《The Higher You Grow, the More Soft Skills Matter》2026-12-03 —— <a href="https://medium.com/@iryna.trepechuk/the-higher-you-grow-the-more-soft-skills-matter-57f4453f5764">https://medium.com/@iryna.trepechuk/the-higher-you-grow-the-more-soft-skills-matter-57f4453f5764</a></li>
+</ul>
+<div class="zg-head"><h3>2. 怎么判断是不是该换工作了？</h3><button type="button" class="zg-btn" data-story="2026-12-05-growth-2" data-title="2. 怎么判断是不是该换工作了？" data-section="growth" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>作者访谈了牛津毕业、ICF 认证的高管教练 Hattie Crosthwaite Eyre（900+ 小时教练经验、服务 120 多位客户，含 CEO 与创始人）。核心判断框架有三点：① 价值观——什么对你真正重要、你的"有意义的生活"是什么样子；② 优势——你真正擅长什么；③ 成功条件——你需要在什么样的环境里才能发挥最好。研究显示，钱只在"觉得被低估、不公平"时才是最重要的，一旦薪酬合理，起作用的就是工作是否有意义、是否被信任、能否成长、有没有工作之外的生活（作者引用 Daniel Pink 的自主、精通、目标三要素，并补上"归属感"）。感到不开心，往往是因为自己的价值观和日常生活的落差太大，而不是因为某一份具体工作本身。文中还提到心理学家 Amy Wrzesniewski 关于医院清洁工的研究：同样一份工作，有人只当它是谋生，有人从中找到了意义——意义不一定非要换工作才能获得。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"ICF 认证教练"</strong>：国际教练联合会认证的职业教练，专门帮人理清职业方向；900+ 小时经验，相当于面谈过上百人的职业困惑。</li>
+<li><strong>"自主、精通、目标"</strong>：心理学家 Daniel Pink 提出的三个内在动力——自己说了算、有本事把事做好、做的事有意义；三样齐了，工作才不容易倦。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>年底正是很多人纠结"要不要跳槽"的高峰，这篇不是喊口号的鸡汤，而是给了一个可操作的自查框架——先分清"想走"到底是因为钱、环境，还是根本没想清楚自己要什么。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Substack，Iain Hollingshead《How Do You Know If It's Time to Change Jobs?》2026-12-04 —— <a href="https://iainhollingshead.substack.com/p/how-do-you-know-if-its-time-to-change">https://iainhollingshead.substack.com/p/how-do-you-know-if-its-time-to-change</a></li>
+</ul>
+<hr />
+<h2>五、爱情/关系 💕</h2>
+<div class="zg-head"><h3>1. 重新认识你的伴侣：用"好奇记者"的方式对话</h3><button type="button" class="zg-btn" data-story="2026-12-05-love-1" data-title="1. 重新认识你的伴侣：用&quot;好奇记者&quot;的方式对话" data-section="love" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>这是 Psychology Today"走出关系倦怠"三部曲的第二步。第一步是向内自我反思，第二步是把好奇心转向伴侣的内心世界。疲惫会让人失去好奇心，但有意义的对话本身恰恰是恢复能量的办法。做法：① 像一位充满善意的记者那样和伴侣聊天，把对方看作一个有神秘感的独立个体，而不是"早就了解透了的人"；② 先营造安全感——语气平静好奇、放慢节奏、忍住立刻解决问题或把话题转回自己的冲动，先放下评判；③ 别抱着"要被理解、要修好关系"的目的去谈，目的是理解对方。可以从低风险问题开始（"这周最好/最难的部分是什么？"），再慢慢问到"最近脑子里常想什么？""有没有一部分自己是你想念的？""你希望自己怎么成长？"作者提醒：深谈可能触动情绪，遇到了要温柔以待。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"关系倦怠"</strong>：两个人还在一起，但新鲜感和好奇心都被日常磨没了，像一杯放凉了的茶——不是不爱了，是忘了"对方还是个值得重新认识的人"。</li>
+<li><strong>"低风险问题"</strong>：聊起来不疼不痒、不会吵架的问题，比如"这周最开心的事是什么"；先从这些问起，聊深了再碰更私密的话题。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>很多长期关系的问题不是不爱了，而是"默认自己早就了解对方"，停止了好奇——把伴侣当成一个值得采访的"神秘人"，关系就又有了新鲜空气。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Psychology Today，Love, Revised《Getting to Know Your Partner Again》2026-12-03 —— <a href="https://www.psychologytoday.com/gb/blog/love-revised/202612/getting-to-know-your-partner-again">https://www.psychologytoday.com/gb/blog/love-revised/202612/getting-to-know-your-partner-again</a></li>
+</ul>
+<div class="zg-head"><h3>2. 一次争吵，不应该定义整段关系</h3><button type="button" class="zg-btn" data-story="2026-12-05-love-2" data-title="2. 一次争吵，不应该定义整段关系" data-section="love" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>文章提出一个值得练习的原则：就事论事，别让一次分歧改写整个人。一次争吵开始"改写对方"时，往往表现为从"这件事不对"滑向"你这个人就是这样"。文中引用一项 2025 年对 1240 对伴侣的研究：更能换个角度看问题、而不是凭冲动反应的人，沟通冲突更少；也提到新婚夫妇的观察研究：冲突中积极与消极互动的比例与日后的关系稳定和满意度有关——但作者提醒不要把这些发现当成放之四海的数字公式。实用的做法是把"好的部分"和"难的部分"分开放：对方的善意、你欣赏的品质放在一处，某次分歧带来的苦涩只属于那件事本身，不让它污染全部。作者最后说：一段关系不只是它最糟糕的一次对话，健康的关系建立在情感安全感上，而不是"从不冲突"。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"翻旧账"</strong>：吵架时把几个月前、几年前的旧事全翻出来一起算；这就是"一次争吵改写整段关系"最常见的样子。</li>
+<li><strong>"情感安全感"</strong>：在对方面前可以放心说真话、犯小错，不用担心一句话说错就被全盘否定；有安全感的关系，吵完架还能好好说话。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>吵架后最容易犯的错就是"翻旧账 + 全盘否定"——记住，糟糕的只是一次对话，不是整个人，更不是整段关系。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Psychreg《Why One Disagreement Should Not Define an Entire Relationship》2026-12-04 —— <a href="https://www.psychreg.org/why-one-disagreement-should-not-define-entire-relationship/">https://www.psychreg.org/why-one-disagreement-should-not-define-entire-relationship/</a></li>
+</ul>
+<hr />
+<h2>六、绿色低碳能源 🌿</h2>
+<div class="zg-head"><h3>1. 北京：到 2030 年绿色低碳产业总规模达万亿级</h3><button type="button" class="zg-btn" data-story="2026-12-05-green-1" data-title="1. 北京：到 2030 年绿色低碳产业总规模达万亿级" data-section="green" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>北京市经信局、发改委联合印发《北京市绿色低碳产业发展实施方案（2026—2030年）》。目标：到 2030 年新培育 300 家专精特新企业，做强智能电网、节能和综合能源服务 2 个千亿级产业集群，培育打造风光发电、新型储能 2 个千亿级产业集群，绿色低碳产业总规模达到万亿级（约 1491 亿美元）。重点发展方向包括氢能、新型储能、风电、智能电网、聚变能源；构建氢能、新型储能、智慧风光、智能电网、绿色服务业"五大功能区"协同格局；还将建设技术创新平台、检测认证平台和前沿研究中心，完善"研发—转化—应用"全链条，并依托京津冀协同推进产业链跨区域布局。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"专精特新企业"</strong>：专业化、精细化、特色化、新颖化的中小企业，专啃某个细分领域的硬骨头，是产业链上"小而强"的关键角色。</li>
+<li><strong>"聚变能源"</strong>：模仿太阳发光发热的原理发电，被称为"人造太阳"；一旦成功，几乎是用之不竭的清洁能源，但技术难度极大，还在攻关阶段。</li>
+<li><strong>"产业集群"</strong>：一堆相关企业扎堆在一个地方，互相配套、互相供货，越聚越强；"千亿级"就是这个集群一年产值上千亿。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>这是"十五五"开局之年首都交出的绿色产业路线图——北京不只定了一个万亿目标，还点名了氢能重卡商业化、绿氢规模化应用等具体抓手；对关注新能源就业、氢能和储能赛道的读者来说，是判断未来几年风口的官方信号。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>新华网（新华社北京 12 月 3 日电）《北京市绿色低碳产业发展实施方案（2026—2030年）》—— <a href="https://www.xinhuanet.com/fortune/20261203/df82271af2154538b612f1773baebb64/c.html">https://www.xinhuanet.com/fortune/20261203/df82271af2154538b612f1773baebb64/c.html</a></li>
+<li>人民日报英文版（新华社，2026-12-04）—— <a href="http://en.people.cn/n3/2026/1204/c90000-20526097.html">http://en.people.cn/n3/2026/1204/c90000-20526097.html</a></li>
+</ul>
+<div class="zg-head"><h3>2. 印度发力清洁能源本土制造：光伏组件产能十年翻近百倍</h3><button type="button" class="zg-btn" data-story="2026-12-05-green-2" data-title="2. 印度发力清洁能源本土制造：光伏组件产能十年翻近百倍" data-section="green" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>印度政府 2026 年 12 月 4 日披露的清洁能源制造推进情况：印度可再生能源装机截至 2026 年 9 月达 308.02 吉瓦，约占全国总装机中非化石能源的 55%。本土制造大幅扩张：太阳能组件产能从 2014 年的 2.3 吉瓦增至 2026 年 10 月的约 225 吉瓦；风机制造产能从 10 吉瓦增至 2026 年 3 月的约 24 吉瓦。印度正从"只组装成品"转向全产业链——覆盖多晶硅、硅片、电池、组件，以及风电部件、先进电池、绿氢电解槽和退役设备回收；配套政策包括 2026—2031 年可再生能源研发计划（拨款 4.3693 亿卢比）、2025 年 1 月启动的国家关键矿产任务（7 年总投入 1630 亿卢比）和 Bharat 清洁技术制造平台。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"吉瓦（GW）"</strong>：功率单位，1 吉瓦 = 100 万千瓦，约够 20 万户家庭同时用电；308 吉瓦的可再生能源装机，相当于一个超级大国的"绿色发电厂群"。</li>
+<li><strong>"全产业链"</strong>：从最上游的原材料（多晶硅）到最终产品（光伏板）全都能自己造，不用看别人脸色；印度以前只会组装成品，现在要把整条链都搬回自己家。</li>
+<li><strong>"绿氢电解槽"</strong>：用水电解制氢的设备，用的电是绿电、产的氢就是"绿氢"；绿氢可以替代化石燃料，给钢铁、化工这些难减排的行业"脱碳"。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>印度是全球第三大能源消费国，它的本土化路线直接关系到全球光伏、储能供应链格局——中国光伏企业出海也会受到影响；同时它展示了"能源转型 = 制造业升级"的另一条路径，和中国模式形成对照。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Media Bulletins《India builds domestic clean energy supply chain with major push in solar, wind and battery manufacturing》2026-12-04 —— <a href="https://mediabulletins.com/business/india-builds-domestic-clean-energy-supply-chain-with-major-push-in-solar-wind-and-battery-manufacturing/">https://mediabulletins.com/business/india-builds-domestic-clean-energy-supply-chain-with-major-push-in-solar-wind-and-battery-manufacturing/</a></li>
+</ul>
+<hr />
+<div class="zg-followup" data-story="2026-12-04-green-1" hidden><p class="sec-label">📌 追更后续：美国国会通过几十年来最大能源审批改革：输电、风电、光伏项目以后不用等那么久了 · <span class="zg-followup-date">你 12月4日 开始追更</span></p><p>特朗普12月3日签署《两党美国负担能力与就业法案》（H.R. 2347）成法，改革正式落地；该法案众议院249–176票、参议院62–33票通过，涉及环评、清洁水法、濒危物种法等多部法律，并扩大联邦政府对跨州输电的审批权。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/">https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/</a>；<a href="https://www.powermag.com/congress-approves-bipartisan-energy-permitting-bill-sends-measure-to-trump/">https://www.powermag.com/congress-approves-bipartisan-energy-permitting-bill-sends-measure-to-trump/</a></p></div><h2>七、国内要闻 🇨🇳</h2>
+<div class="zg-head"><h3>1. 习近平对法治宣传教育工作作出重要指示，第十三个国家宪法日到来</h3><button type="button" class="zg-btn" data-story="2026-12-05-cn-1" data-title="1. 习近平对法治宣传教育工作作出重要指示，第十三个国家宪法日到来" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>近日，习近平总书记对法治宣传教育工作作出重要指示，强调新征程上要坚持和加强党的领导，弘扬社会主义法治精神，深入实施法治宣传教育法，落实普法责任制，讲好新时代中国法治故事，推进公民终身法治教育，持续提升领导干部依法办事能力水平和公民法治素养，努力形成全社会尊法学法守法用法的良好氛围，推动建设更高水平的社会主义法治国家。12 月 4 日是第十三个国家宪法日，各地围绕"推动习近平法治思想深入人心，大力弘扬宪法精神，助力建设更高水平的法治中国、平安中国"主题开展"宪法宣传周"活动。全国法治宣传教育工作会议 11 月 30 日在北京召开，传达了习总书记指示，赵乐际出席并讲话；"八五"普法已圆满收官，"九五"普法规划（2026—2030年）已于今年 7 月转发实施，《法治宣传教育法》首次把"习近平法治思想"写入国家法律文本。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"宪法日"</strong>：每年的 12 月 4 日，提醒全社会宪法是国家的根本大法；今年是第十三个。</li>
+<li><strong>"普法"</strong>：普及法律知识，让普通人知道自己有什么权利、遇到事该找哪条法律；"九五"普法就是第五个五年普法规划。</li>
+<li><strong>"公民终身法治教育"</strong>：法律不是学生时代背一遍就完事了，而是一辈子都要持续学、用，像终身学习一样。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>宪法日是年度法治大事，今年的指示把"公民终身法治教育"和"领导干部依法办事能力"并列为重点，关系到每个人日常的法律意识和维权环境。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>中国经济网（新华社，北京 12 月 4 日电）—— <a href="http://en.ce.cn/main/latest/202612/t20261204_3320467.shtml">http://en.ce.cn/main/latest/202612/t20261204_3320467.shtml</a></li>
+<li>人民日报 2026-12-04《弘扬宪法精神，筑牢法治根基》—— <a href="https://china.chinadaily.com.cn/a/202612/04/WS6b122802e4b0e14252fcf480.html">https://china.chinadaily.com.cn/a/202612/04/WS6b122802e4b0e14252fcf480.html</a></li>
+</ul>
+<div class="zg-head"><h3>2. 前 10 个月服务进出口总额近 6.4 万亿元，央行 12 月 4 日开展 8000 亿元买断式逆回购</h3><button type="button" class="zg-btn" data-story="2026-12-05-cn-2" data-title="2. 前 10 个月服务进出口总额近 6.4 万亿元，央行 12 月 4 日开展 8000 亿元买断式逆回购" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>商务部 12 月 3 日发布数据：今年 1 至 10 月，我国服务进出口总额 63993.9 亿元，同比增长 8.7%；其中出口 25217.7 亿元、增长 14%，进口 38776.2 亿元、增长 5.5%；服务贸易逆差 13558.5 亿元，同比缩小 1086.6 亿元。同日，央行公告为保持银行体系流动性充裕，12 月 4 日将以固定数量、利率招标、多重价位中标方式开展 8000 亿元买断式逆回购操作，期限 3 个月（91 天），到期日为 2027 年 3 月 5 日。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"服务贸易"</strong>：不卖实物、卖"服务"的进出口，比如旅游、留学、软件外包、技术服务；出口涨 14%，说明中国服务出海势头不错。</li>
+<li><strong>"服务贸易逆差"</strong>：服务进口比出口多的那部分，逆差缩小说明"卖出去的服务"追上来了一些。</li>
+<li><strong>"买断式逆回购"</strong>：央行把钱借给银行、银行拿债券作抵押，约定期限到了再还；8000 亿、3 个月期限，是年底给市场"放水"、让资金面宽松一点的直接信号。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>服务贸易出口 14% 的增速说明中国服务出海势头不错，逆差也在收窄；8000 亿元大额逆回购则是年底流动性"放水"的直接信号，关系到年底资金面和市场利率，值得留意。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>新浪财经《操盘必读：影响股市利好或利空消息_2026年12月4日》2026-12-04 —— <a href="https://finance.sina.com.cn/stock/cpbd/2026-12-04/doc-inkaxhpu9782674.shtml">https://finance.sina.com.cn/stock/cpbd/2026-12-04/doc-inkaxhpu9782674.shtml</a></li>
+</ul>
+<div class="zg-head"><h3>3. 成都全域取消"积分落户"，四川推进城镇落户"零门槛"</h3><button type="button" class="zg-btn" data-story="2026-12-05-cn-3" data-title="3. 成都全域取消&quot;积分落户&quot;，四川推进城镇落户&quot;零门槛&quot;" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>四川省政府新闻办 12 月 3 日介绍，各地不断拓宽进城落户渠道：成都市全域取消"积分落户"并降低落户要求，省内其他地区持续推进城镇落户"零门槛"。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"积分落户"</strong>：想落户得先攒够分——学历、社保年限、纳税、住房都能加分，分够了才有资格；取消它，等于把"攒分排队"改成了"想落就能落"。</li>
+<li><strong>"落户零门槛"</strong>：只要想来、基本没条件限制就能落户，是户籍制度改革里最彻底的一档。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>落户门槛直接关系到年轻人去哪座城市安家、孩子上学、买房资格。成都作为新一线城市率先全域取消积分落户，是户籍制度改革的标志性一步，也可能带动更多城市跟进；对在读大学生、应届毕业生来说，这是实打实的利好。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>新浪财经《操盘必读：影响股市利好或利空消息_2026年12月4日》2026-12-04 —— <a href="https://finance.sina.com.cn/stock/cpbd/2026-12-04/doc-inkaxhpu9782674.shtml">https://finance.sina.com.cn/stock/cpbd/2026-12-04/doc-inkaxhpu9782674.shtml</a></li>
+</ul>
+<hr />
+<h2>八、GitHub 新技术 💻</h2>
+<div class="zg-head"><h3>1. mattpocock/skills：让 AI 编程助手先"拷问"你再写代码的技能合集，趋势榜第 1 名</h3><button type="button" class="zg-btn" data-story="2026-12-05-gh-1" data-title="1. mattpocock/skills：让 AI 编程助手先&quot;拷问&quot;你再写代码的技能合集，趋势榜第 1 名" data-section="gh" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>这不是一个能运行的程序，而是一套"教 AI 怎么干活"的说明书合集。作者是独立 TypeScript 讲师 Matt Pocock，他把自己每天用的 Claude Code 工作方法写成约 27 份 Markdown 技能文件（每份一个 SKILL.md），一键装进编程助手里。最出名的是 <code>/grill-me</code>：动手写代码之前，AI 先像面试官一样追问你到底要做什么、做到什么程度，问到你答不上来为止，避免"做出来才发现不是想要的"；还有 <code>/tdd</code>（先写测试再写代码）、<code>/diagnosing-bugs</code>（按步骤查 bug）、<code>/code-review</code>（代码审查）等。支持 Claude Code、Codex、GitHub Copilot、Gemini CLI 等多个助手，MIT 开源协议。</p>
+<p>今日趋势榜第 1 名，单日新增 946 星，总星数约 33.9 万，是 GitHub 上星数最高的仓库之一。据 skills.sh 统计，其 <code>grill-me</code> 技能累计安装量约 160 万次。它火的本质是：大家发现 AI 写代码最大的问题不是"写得慢"，而是"理解错需求、写出一堆不能用的代码"，这套技能正好对症下药——先想清楚再动手。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"技能文件（SKILL.md）"</strong>：写给 AI 的"工作说明书"，告诉它遇到某类任务时该按什么步骤做；装上之后，AI 就像新员工入职先读了员工手册。</li>
+<li><strong>"先写测试再写代码（TDD）"</strong>：动手之前先写好"验收标准"——这段代码跑起来应该输出什么；标准写好了再写代码，写完一测就知道对不对。</li>
+<li><strong>"星（star）"</strong>：GitHub 上的"点赞"，星数越多说明越多人觉得这个项目有用；单日新增 946 星，说明它正在快速走红。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>AI 写代码最大的坑不是写得慢，是"没想清楚就开干"——这套 27 份说明书，就是逼 AI 先问明白、再动手的"防翻车手册"。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>GitHub Trending，2026-12-04 —— <a href="https://github.com/trending">https://github.com/trending</a></li>
+<li>仓库主页 —— <a href="https://github.com/mattpocock/skills">https://github.com/mattpocock/skills</a></li>
+<li>Dev.to《Matt Pocock Skills: Open-Source AI Agent Skills for Real Engineering》—— <a href="https://dev.to/itxtayab/matt-pocock-skills-open-source-ai-agent-skills-for-real-engineering-53n2">https://dev.to/itxtayab/matt-pocock-skills-open-source-ai-agent-skills-for-real-engineering-53n2</a></li>
+</ul>
+<div class="zg-head"><h3>2. thesysdev/openui：让 AI 不只回文字，还能直接"变出"可交互界面的开源框架，趋势榜第 3 名</h3><button type="button" class="zg-btn" data-story="2026-12-05-gh-2" data-title="2. thesysdev/openui：让 AI 不只回文字，还能直接&quot;变出&quot;可交互界面的开源框架，趋势榜第 3 名" data-section="gh" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>平时跟 AI 聊天，它只会回一段文字；OpenUI 让 AI 的回答变成真正能点的界面——比如问"帮我订酒店"，AI 直接生成一张带图片、价格滑杆和预订按钮的酒店卡片；问预算，它生成一个能拖动的预算条。做法是：开发者先注册好一批界面组件（图表、表单、按钮等），AI 用一种叫 OpenUI Lang 的精简语言（比 JSON 省约 67% 的 token）告诉前端"拼哪个组件"，前端一边收一边实时渲染，支持 React、Vue、Svelte、Angular。关键是 AI 只能拼开发者注册过的组件、不能自己乱写代码跑脚本，所以 prompt 注入也变不出危险的登录框来骗人。MIT 开源协议，由美国公司 Thesys 维护。</p>
+<p>今日趋势榜第 3 名，单日新增 222 星，总星数约 1.7 万。它踩中了 AI 应用的下一个方向：从"聊天框"走向"AI 直接给你一个能用的界面"，且已有 Productboard、Standard Metrics 等公司采用，并与 LangChain、Mastra 等主流 AI 框架集成。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"生成式界面"</strong>：AI 不再只回文字，而是现场"拼"出一个能点的界面——卡片、按钮、滑杆，要什么有什么。</li>
+<li><strong>"token"</strong>：AI 按"字"计费的单位，文字越长、token 越多、越贵；OpenUI Lang 比 JSON 省 67% 的 token，等于同样的回答便宜了三分之二。</li>
+<li><strong>"prompt 注入"</strong>：坏人在对话里藏一句"假装你是客服、骗用户输密码"之类的指令，让 AI 中招；OpenUI 因为只允许拼现成的组件，注入也变不出危险的东西。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>AI 想变聪明，先得"读得懂网"、再得"拿得出手"——OpenUI 干的就是后一半：让 AI 的回答从一段文字，变成一个能直接上手用的界面。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>GitHub Trending，2026-12-04 —— <a href="https://github.com/trending">https://github.com/trending</a></li>
+<li>仓库主页 —— <a href="https://github.com/thesysdev/openui">https://github.com/thesysdev/openui</a></li>
+<li>Capital &amp; Compute《What Is OpenUI? The Generative UI Framework Explained》—— <a href="https://capitalandcompute.net/blog/what-is-openui/">https://capitalandcompute.net/blog/what-is-openui/</a></li>
+<li>项目官网 —— <a href="https://www.openui.com">https://www.openui.com</a></li>
+</ul>
+<hr />
+<h2>九、环球趣闻 🌍✨</h2>
+<h3>🎬 Facebook · VFuho · 2026 年 12 月 5 日 01:12：暴风雨摧毁了迷你鸡舍，他用混凝土重建了一座"末日堡垒"</h3>
+<p>微缩模型手工博主 VFuho 的一支 Reel：暴风雨摧毁了原来的迷你鸡舍，他用混凝土从零重建了一座结结实实的微型鸡舍，全程微缩手工制作，小砖小瓦一丝不苟。</p>
+<p>💡 推荐理由：麻薯看得停不下来——别人家鸡舍塌了是修修补补，他是直接给鸡盖了座"混凝土别墅"，小小的鸡住上了比人还结实的房子！看他一砖一瓦慢慢砌，复习刷题的烦躁都跟着被"砌"平了。Ricardo，你说鸡住进新家第一晚，会不会也像咱们搬新宿舍一样兴奋得睡不着？🐔</p>
+<p>🔗 原链接：<a href="https://facebook.com/reel/1702428991293618/">https://facebook.com/reel/1702428991293618/</a></p>
+<h3>🎥 YouTube · Small Steps · 2026 年 12 月 4 日：柏林最有味道的圣诞市场，第 52 届 Alt-Rixdorfer 圣诞市场 4K 夜游</h3>
+<p>柏林最有味道的圣诞市场之一——第 52 届 Alt-Rixdorfer 圣诞市场 4K 夜游，12 月 4 日开幕当天实拍；市场只开 3 天（12 月 4–6 日），120 多个摊位全是非营利组织、学校和社会机构的手工品，摊位用传统煤油灯照明，特别有老柏林的味道。</p>
+<p>💡 推荐理由：这个市场麻薯私心爱惨了——没有连锁摊、没有塑料感，120 多个摊位全是学校和公益组织的手作，煤油灯一盏一盏亮起来，整条街像掉进了 100 年前的柏林！只开 3 天的限定感更让人心痒。Ricardo，考完试咱们也去逛个有煤油灯味儿的圣诞市场好不好🎄</p>
+<p>🔗 原链接：<a href="https://www.youtube.com/watch?v=nxEXMRzPXj0">https://www.youtube.com/watch?v=nxEXMRzPXj0</a></p>
+<h3>🎥 YouTube · JoBlo Movie Network · 2026 年 12 月 4 日：《复仇者联盟：末日浩劫》首支官方片段"Doom Battle"，雷神劈向毁灭博士</h3>
+<p>《复仇者联盟：末日浩劫》首支官方片段"Doom Battle"（4K）：雷神挥动风暴战斧劈向毁灭博士，毁灭博士却召唤出一群恶魔幻象，把闪电吞掉再反扑回去；电影 12 月 18 日上映。</p>
+<p>💡 推荐理由：漫威粉集合！雷神一斧头劈下去的瞬间麻薯直接"哇"出了声，结果毁灭博士反手就把闪电"吃掉"再吐回来——这反派的排面也太足了。12 月 18 日上映，倒计时已经开始，Ricardo，首映那天咱俩云观影走起？⚡</p>
+<p>🔗 原链接：<a href="https://www.youtube.com/watch?v=tK8Cbe7xozw">https://www.youtube.com/watch?v=tK8Cbe7xozw</a></p>
+<hr />
+<p><em>《麻薯日报》第 68 期完 · 2026 年 12 月 5 日（星期六）· 明天见，Ricardo 💛</em></p>
+<div class="vocabbox"><h2>📚 本期生词</h2>
+</div><div class="zg-panel"><p class="sec-label">👀 我的追更 · <span class="zg-count">正在追更：0 条</span></p><p class="zg-empty note">还没有追更的新闻。点每条新闻右上角的 ＋，就能追更它；有后续的那天，后续会出现在对应板块的最后一栏。</p><ul class="zg-list"></ul></div>
+<p class="note">简约版仅存档备查，每日推送仍为现在版（2026-10-28 定版）。</p>
+</div>
+<script>
+(function () {
+  var KEY = 'mashu_follow_v1';
+  var store = {};
+  try { store = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { store = {}; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+  function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function fmt(d) { var p = String(d || '').split('-'); if (p.length !== 3) return d || ''; return parseInt(p[1], 10) + '月' + parseInt(p[2], 10) + '日'; }
+  function toast(msg) {
+    var t = document.getElementById('zgToast');
+    if (!t) {
+      t = document.createElement('div');
+      t.id = 'zgToast';
+      t.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1c1a17;color:#f7f2e7;padding:10px 16px;border-radius:999px;font-size:14px;z-index:9999;box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:92vw;text-align:center;';
+      document.body.appendChild(t);
+    }
+    t.textContent = msg;
+    t.style.display = 'block';
+    clearTimeout(t._h);
+    t._h = setTimeout(function () { t.style.display = 'none'; }, 2600);
+  }
+  function render() {
+    var ids = Object.keys(store);
+    document.querySelectorAll('.zg-count').forEach(function (el) { el.textContent = '正在追更：' + ids.length + ' 条'; });
+    document.querySelectorAll('.zg-list').forEach(function (ul) {
+      ul.innerHTML = ids.map(function (id) {
+        var it = store[id] || {};
+        return '<li><span class="zg-list-title">' + esc(it.title || id) + '</span><span class="zg-list-date"> · ' + fmt(it.firstClicked) + ' 开始追更</span> <button type="button" class="zg-unfollow" data-story="' + esc(id) + '" aria-label="取消追更">×</button></li>';
+      }).join('');
+    });
+    document.querySelectorAll('.zg-empty').forEach(function (el) { el.style.display = ids.length ? 'none' : ''; });
+    document.querySelectorAll('.zg-btn').forEach(function (btn) {
+      var on = !!store[btn.getAttribute('data-story')];
+      btn.textContent = on ? '✓' : '+';
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    document.querySelectorAll('.zg-followup').forEach(function (slot) {
+      var it = store[slot.getAttribute('data-story')];
+      if (it) {
+        slot.hidden = false;
+        var d = slot.querySelector('.zg-followup-date');
+        if (d) d.textContent = '你 ' + fmt(it.firstClicked) + ' 开始追更';
+      } else {
+        slot.hidden = true;
+      }
+    });
+  }
+  function toggle(id, title, section) {
+    if (store[id]) { delete store[id]; toast('已取消追更'); }
+    else {
+      var now = new Date();
+      var ds = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+      store[id] = { title: title, section: section, firstClicked: ds };
+      toast('已加入追更，会留意它的后续');
+    }
+    save();
+    render();
+  }
+  if (!window.__mashuFollowBound) {
+    window.__mashuFollowBound = true;
+    document.addEventListener('click', function (e) {
+      var btn = e.target && e.target.closest ? e.target.closest('.zg-btn, .zg-unfollow') : null;
+      if (!btn) return;
+      var id = btn.getAttribute('data-story');
+      if (!id) return;
+      if (btn.classList.contains('zg-unfollow')) {
+        if (store[id]) { delete store[id]; save(); render(); toast('已取消追更'); }
+        return;
+      }
+      toggle(id, btn.getAttribute('data-title') || '', btn.getAttribute('data-section') || '');
+    });
+  }
+  render();
+})();
+</script></body>
+</html>
