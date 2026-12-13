@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《麻薯日报》第76期 · 2026-12-13</title>
+<style>
+/* 横向滚动根治（2026-11-17 与丰富版同修）：页面永不横向滚动，报纸居中 */
+html, body { overflow-x: hidden; }
+body { font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
+       margin: 0; line-height: 2.15; font-size: 17.5px; letter-spacing: 0.01em;
+       color: #1c1a17; background: #f0e8d5; }
+.sheet { max-width: 720px; width: 100%; box-sizing: border-box; margin: 0 auto; background: #fbf8f1;
+         padding: 36px 26px 56px; min-height: 100vh;
+         box-shadow: 0 0 28px rgba(60,45,20,.10); }
+p { margin: 0 0 1.5em; text-align: justify; text-indent: 2em; }
+h1 { font-size: 2em; line-height: 1.45; text-align: center; letter-spacing: 0.06em;
+     border-top: 5px solid #1c1a17; border-bottom: 6px double #1c1a17;
+     padding: 20px 8px 16px; margin: 4px 0 18px; }
+blockquote { text-align: center; color: #6b6257; font-size: 0.92em; margin: 0 0 6px; padding: 0; border: none; text-indent: 0; }
+h2 { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+     background: #1c1a17; color: #f7f2e7; font-size: 1.28em; letter-spacing: 0.06em;
+     padding: 10px 16px; margin-top: 3.2em; border-radius: 2px; line-height: 1.6; }
+h3 { font-size: 1.26em; line-height: 1.55; font-weight: 700;
+     margin-top: 3em; padding-top: 1.4em; border-top: 1px solid #d8d2c4; }
+a { color: #1757c2; text-decoration: underline; text-underline-offset: 3px; }
+a:visited { color: #6d4fc2; }
+ul li, ol li { margin: 20px 0; line-height: 2.0; }
+li > strong:first-child { color: #8a3324; }
+hr { border: none; border-top: 2px solid #1c1a17; margin: 2.6em 0; }
+.note { color: #6b6257; font-size: 0.92em; text-align: center; text-indent: 0; }
+.sec-label { text-indent: 0; margin: 0 0 12px; font-weight: 700; text-align: left; }
+/* 丰富版同款分块：名词解释金边卡片、一句话总结红边卡片、来源灰色虚线区 */
+.glossary { background: #f4efe0; border-left: 4px solid #b98a1c; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.glossary .sec-label { color: #7c5a10; }
+.glossary ul { margin: 6px 0 8px; }
+.glossary p, .glossary li { text-indent: 0; }
+.summary { background: #f6f1e3; border-left: 4px solid #8a3324; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.summary .sec-label { color: #8a3324; }
+.summary p { text-indent: 0; }
+.sources { border-top: 1px dashed #c9c2b2; padding: 18px 4px 4px; margin: 2em 0; }
+.sources .sec-label { color: #6b6257; font-size: 0.92em; }
+.sources ul { margin: 6px 0 8px; }
+.sources li { font-size: 0.88em; color: #6b6257; margin: 14px 0; line-height: 1.9; word-break: break-all; }
+.sources p, .sources li { text-indent: 0; }
+.vocabbox { background: #fdfcf8; border: 1px solid #e6dfc9; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.vocabbox p, .vocabbox li { text-indent: 0; }
+
+/* 追更（2026-11-09 Ricardo 批准，第 42 期起）：每条新闻右上角 ＋，点一下即追更 */
+.zg-head { position: relative; }
+.zg-head > h3 { padding-right: 56px; }
+button.zg-btn { position: absolute; right: 0; top: 1.4em; width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid #b98a1c; background: #fbf8f1; color: #7c5a10; font-size: 22px; line-height: 1; cursor: pointer; font-family: Georgia, "Songti SC", serif; padding: 0; }
+button.zg-btn.on { background: #b98a1c; color: #fff; }
+.zg-followup { background: #f4efe0; border-left: 4px solid #b98a1c; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.zg-followup .sec-label { color: #7c5a10; }
+.zg-followup p { text-indent: 0; }
+.zg-panel { background: #fdfcf8; border: 1px solid #e6dfc9; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.zg-panel .sec-label { color: #8a3324; }
+.zg-list { list-style: none; padding-left: 0; }
+.zg-list li { margin: 14px 0; line-height: 2.0; }
+.zg-list-date { color: #6b6257; font-size: 0.92em; }
+button.zg-unfollow { border: 1px solid #c9c2b2; background: transparent; border-radius: 50%; width: 26px; height: 26px; font-size: 16px; line-height: 1; cursor: pointer; color: #6b6257; padding: 0; }
+</style>
+</head>
+<body>
+<div class="sheet">
+<p class="note">简约版 · 2026-10-23 报纸版式重排（非第 025 期原件；无齿轮、无陀螺仪、无 v24 粉新闻框）</p>
+<h1>《麻薯日报》第 76 期 · 2026 年 12 月 13 日（星期日）</h1>
+<blockquote>
+<p>"Nothing in life is to be feared, it is only to be understood." —— Marie Curie（生活中没有什么可怕的，只有需要理解的。——玛丽·居里）</p>
+</blockquote>
+<p>Ricardo，早上好呀☀️今天是星期日，12 月 13 日，第 76 期《麻薯日报》送到——过去 24 小时最值得留意的三件事：比特币反弹到约 4.77 万美元，有望终结九周连跌；特朗普将在 G20 峰会结束当晚设宴招待习近平，中美贸易休战能否延长成焦点；OpenAI 发布 GPT-6.3 Astra，能直接看懂音视频、连续干活超过一天。武汉今天很冷🌧️最高 4℃、最低 2℃，上午有雨，空气质量 AQI 54（中等）；明天 12 月 14 日（星期一）最高只有 3℃、最低 -1℃，还可能下雪❄️出门带伞、穿最厚的衣服，鞋子选防滑的哦🧥</p>
+<hr />
+<h2>一、财经 💰</h2>
+<div class="zg-head"><h3>1. 比特币反弹至约 4.77 万美元，有望终结九周连跌纪录</h3><button type="button" class="zg-btn" data-story="2026-12-13-fin-1" data-title="1. 比特币反弹至约 4.77 万美元，有望终结九周连跌纪录" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>比特币 12 月 12 日（星期六）上涨约 2.3% 至约 47,700 美元，从周五约 45,000 美元的低点回升了 2,000 多美元。关键看今天（12 月 13 日，星期日）的周收盘：如果收在 46,492 美元上方，它将迎来 10 月初以来第一个周线上涨，终结九周连跌；如果收在下方，就会创下连跌十周的历史纪录。九周连跌期间，比特币累计跌去约 46% 的价值，其中上周单周就跌了约 22%。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"周线收盘"</strong>：一周最后一个价格，像一周考试的最终成绩单；比特币全天候交易，所以"周日收盘价"决定这一周算涨还是算跌。</li>
+<li><strong>"连跌九周"</strong>：连续九个星期每周都比上周收得低；就像连续九次考试一次比一次差，说明不是一时失手，而是大状态出了问题。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>比特币站在"止跌还是破纪录"的十字路口，今天的收盘价就是答案；反弹有了，但离"转势"还差得远。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>CoinDesk《Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide》2026-12-12 —— <a href="https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide">https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide</a></li>
+</ul>
+<div class="zg-head"><h3>2. G20 峰会前夜：中美贸易休战 1 月 10 日到期，市场盯着"延不延长"</h3><button type="button" class="zg-btn" data-story="2026-12-13-fin-2" data-title="2. G20 峰会前夜：中美贸易休战 1 月 10 日到期，市场盯着&quot;延不延长&quot;" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>G20 峰会将于 12 月 14 日（星期一）至 15 日（星期二）在迈阿密举行。白宫官员 12 月 12 日（星期六）透露，特朗普将在峰会结束当晚（12 月 15 日，星期二）设小型晚宴招待习近平，这是两人今年第四次会晤。双方预计讨论延长中美贸易休战——现行休战将于 2027 年 1 月 10 日（星期日）到期，它把美国对华关税限制在 20% 左右。白宫方面表示，晚宴后预计不会有正式公告，特朗普此前称他预计休战会延长。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"贸易休战"</strong>：两国暂时约定不再加征新关税，像打架中途喊"先停手谈谈"；休战到期不延长，就可能重新开打。</li>
+<li><strong>"关税"</strong>：进口商品进门时交的"过路费"，最后往往转嫁到买东西的人身上；20% 的关税意味着 100 元的货先多交 20 元。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>没有大公告、但"预计延长"本身就是定心丸；对市场来说，最怕的不是坏消息，而是不确定。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Reuters《Trump to host Xi for dinner at end of G20 summit》2026-12-12 —— <a href="https://www.reuters.com/world/us/trump-host-xi-for-dinner-end-g20-summit-2026-12-12/">https://www.reuters.com/world/us/trump-host-xi-for-dinner-end-g20-summit-2026-12-12/</a></li>
+<li>Reuters《Trump to sign trade deal with Vietnam during G20 summit, White House says》2026-12-12 —— <a href="https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/">https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/</a></li>
+</ul>
+<div class="zg-head"><h3>3. 油价周五暴跌后周末休市，分析师提醒：买的是"和平的可能性"，不是和平</h3><button type="button" class="zg-btn" data-story="2026-12-13-fin-3" data-title="3. 油价周五暴跌后周末休市，分析师提醒：买的是&quot;和平的可能性&quot;，不是和平" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>国际油价 12 月 11 日（星期五）暴跌约 6%，布伦特原油收于 84.77 美元/桶、WTI 收于 77.20 美元/桶，均为 8 月以来最低，全周跌幅超过 6%。导火索是美国众议院以 213 票对 208 票通过决议，要求未经国会授权就停止对伊朗的军事行动，加上以色列总理更替，市场押注中东降温。但分析师提醒：决议还需参议院通过，霍尔木兹海峡的油轮通行量仍只有战前约六成，物理供应风险并没有消失。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"战争溢价"</strong>：因为怕打仗断供，油价被额外抬高的部分；像台风天菜价贵一截，台风一走就回落——这次回落的正是这部分。</li>
+<li><strong>"霍尔木兹海峡"</strong>：全球石油运输的"咽喉要道"，战前每天约 2,000 万桶油从这里过；它不通畅，油价就很难真正安心。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>油价先为"希望"买了单，但海峡里的船还没恢复正常；希望落空的话，溢价随时会涨回来。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Utica Midstream《Brent drops 6% to $84.77, its lowest since August, as the war premium fades》2026-12-12 —— <a href="https://uticamidstream.com/news/2026-12-12/brent-drops-6-percent-to-84-77-its-lowest-since-august-as-the-war.html">https://uticamidstream.com/news/2026-12-12/brent-drops-6-percent-to-84-77-its-lowest-since-august-as-the-war.html</a></li>
+</ul>
+<hr />
+<div class="zg-followup" data-story="2026-12-12-fin-3" hidden><p class="sec-label">📌 追更后续：比特币跌至约 4.66 万美元，连跌九周逼近历史纪录 · <span class="zg-followup-date">你 12月12日 开始追更</span></p><p>12 月 12 日比特币反弹约 2.3% 至约 47,700 美元，高于 46,492 美元的周线分界线；若 12 月 13 日收盘守住该水平，将终结九周连跌，否则创连跌十周纪录。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide">https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide</a></p></div><div class="zg-followup" data-story="2026-12-12-fin-2" hidden><p class="sec-label">📌 追更后续：油价单日暴跌约 6% 至 8 月以来最低，中东&quot;缓和希望&quot;抽走战争溢价 · <span class="zg-followup-date">你 12月12日 开始追更</span></p><p>油价周末休市，布伦特收于 84.77 美元/桶、WTI 收于 77.20 美元/桶；分析师提醒决议仍需参议院通过，霍尔木兹海峡通行量仍只有战前约六成，物理供应风险未消。</p><p class="zg-followup-src">🔗 来源：<a href="https://uticamidstream.com/news/2026-12-12/brent-drops-6-percent-to-84-77-its-lowest-since-august-as-the-war.html">https://uticamidstream.com/news/2026-12-12/brent-drops-6-percent-to-84-77-its-lowest-since-august-as-the-war.html</a></p></div><h2>二、AI 🤖</h2>
+<div class="zg-head"><h3>1. OpenAI 发布 GPT-6.3 Astra：能直接看懂音视频，连续干活超过一天</h3><button type="button" class="zg-btn" data-story="2026-12-13-ai-1" data-title="1. OpenAI 发布 GPT-6.3 Astra：能直接看懂音视频，连续干活超过一天" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>OpenAI 于 12 月 11 日（星期五）发布新旗舰模型 GPT-6.3 Astra，已在 ChatGPT、Codex 和 API 上线。它最大的变化是原生理解音频和视频——不用先把视频转成文字或截图，而是直接结合语调、环境声和画面动作判断发生了什么；新增的"持续模式"让它能在一个复杂任务上连续工作约 24 小时甚至更久。价格保持不变，API 响应速度提升约 25%，Plus、Pro 和 Business 用户的使用限额提高到原来的三倍。第三方测评称它智能水平仅比 Claude Fable 5.2 低 1 分，但每项任务成本约为对方的四分之一。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"原生理解"</strong>：天生就会、不用转一道手；以前 AI 看视频要先"听写成文字"，现在像人一样直接看、直接听。</li>
+<li><strong>"持续模式"</strong>：让 AI 像值夜班的同事一样，盯着一个大任务连续干一整天，中途不用你反复催。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>AI 从"一问一答"走向"交代一件事、它自己干一天"，而且这次是加量不加价。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>The Context《AI Frontier Daily Briefing: 2026-12-12》2026-12-12 —— <a href="https://thecontext.dev/en/briefing/2026-12-12/">https://thecontext.dev/en/briefing/2026-12-12/</a></li>
+<li>新浪科技《OpenAI发布旗舰模型GPT-6.3 Astra，支持直接理解音视频和长时间执行任务》2026-12-12 —— <a href="https://k.sina.com.cn/article_7857201856_1d45362c001908x29n.html">https://k.sina.com.cn/article_7857201856_1d45362c001908x29n.html</a></li>
+</ul>
+<div class="zg-head"><h3>2. Meta 给个人 AI 助手出"期末考"：最强模型通过率只有 27.6%</h3><button type="button" class="zg-btn" data-story="2026-12-13-ai-2" data-title="2. Meta 给个人 AI 助手出&quot;期末考&quot;：最强模型通过率只有 27.6%" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>Meta 超级智能实验室 12 月 11 日（星期五）推出 PSIVal 基准测试，专门考个人 AI 助手处理真实生活的本事：37 个模拟场景，跨越数周甚至数月，里面有计划变更、多人协调、预算管理和隐私保护等一地鸡毛的难题。结果很扎心：Meta 最强的被测模型单次通过率只有 27.6%，五个场景里全部五次尝试都通过的只占 5.4%。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"基准测试"</strong>：给 AI 出的标准化考卷，用来横向比较谁更强；PSIVal 考的不是做题，而是"过日子"。</li>
+<li><strong>"通过率"</strong>：考十次过几次；27.6% 意味着最强的个人助手，十件事里大约七件还办不妥。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>AI 写代码越来越强，但"帮你把生活打理好"这件事，离靠谱还差一大截——这正是麻薯每天在努力的方向呀。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Medium《AI News Roundup 12 December 2026: 5 Big Stories in Artificial Intelligence》2026-12-12 —— <a href="https://medium.com/@tazakhabar24pk/ai-news-roundup-12-december-2026-5-big-stories-in-artificial-intelligence-26882167014f">https://medium.com/@tazakhabar24pk/ai-news-roundup-12-december-2026-5-big-stories-in-artificial-intelligence-26882167014f</a></li>
+</ul>
+<div class="zg-head"><h3>3. AI 安全警报：恶意文件潜入约 385 个代码仓库，借 AI 编程工具偷凭证</h3><button type="button" class="zg-btn" data-story="2026-12-13-ai-3" data-title="3. AI 安全警报：恶意文件潜入约 385 个代码仓库，借 AI 编程工具偷凭证" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>安全研究机构 AIR 称，一个名为 AI Hulud 的恶意活动利用被盗的 GitHub 令牌，在约 385 个代码仓库中植入了特殊文件；当开发者用 AI 编程工具打开这些仓库时，文件可能触发窃取凭证的程序。与此同时，CrowdStrike 称一个与中国有关联的组织使用 ARTEX 框架，针对近 60 个国家和地区的约 290 家机构发起攻击。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"凭证"</strong>：账号密码、令牌这类"钥匙"；凭证被偷，等于家门钥匙被复制，攻击者能冒充你进系统。</li>
+<li><strong>"令牌（token）"</strong>：一串代替密码的通行码，程序之间靠它互相认人；它泄露了，别人就能拿着它"刷卡进门"。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>AI 编程工具越普及，攻击者越爱在它身上做文章；用 AI 干活的同时，钥匙更要看好。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>AI.info《The Daily · Saturday 12 December 2026 — the day in AI》2026-12-12 —— <a href="https://ai.info/daily/2026-12-12">https://ai.info/daily/2026-12-12</a></li>
+</ul>
+<hr />
+<h2>三、国际事务 🌍</h2>
+<div class="zg-head"><h3>1. 扎波罗热公交车遭无人机袭击，两起攻击死亡人数升至 27 人</h3><button type="button" class="zg-btn" data-story="2026-12-13-intl-1" data-title="1. 扎波罗热公交车遭无人机袭击，两起攻击死亡人数升至 27 人" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>乌克兰东南部城市扎波罗热 12 月 11 日（星期五）晚，一架俄罗斯无人机击中一辆满载乘客的 18 路公交车；几小时前，另一架无人机击中一辆小巴，造成 6 人死亡。当地官员 12 月 12 日（星期六）表示，两起攻击的死亡总人数已升至 27 人。一名幼儿园教师在爆炸中失去一只手，她回忆说事发后许多汽车从桥上驶过却没有停下，直到警车赶到。乌克兰总统泽连斯基 12 月 12 日呼吁盟友提供更多防空支持。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"防空"</strong>：拦截来袭无人机和导弹的系统，像给城市撑一把"拦截伞"；高速喷气式无人机很难打，伞的漏洞就成了悲剧。</li>
+<li><strong>"止血带"</strong>：绑在伤口上方阻止大出血的带子，战场急救的第一步；普通公交车乘客需要它，说明战争早已闯进日常生活。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>停火窗口还没到，普通人的通勤路先成了战场——这也是为什么"节日停火"哪怕只有几天，也有人盼着。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Reuters《'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27》2026-12-12 —— <a href="https://www.reuters.com/world/americas/like-horror-film-ukrainian-teacher-recounts-russian-strike-bus-toll-hits-27-2026-12-12/">https://www.reuters.com/world/americas/like-horror-film-ukrainian-teacher-recounts-russian-strike-bus-toll-hits-27-2026-12-12/</a></li>
+</ul>
+<div class="zg-head"><h3>2. G20 峰会明日开幕：特朗普将签美越贸易协定，中美预计无公告</h3><button type="button" class="zg-btn" data-story="2026-12-13-intl-2" data-title="2. G20 峰会明日开幕：特朗普将签美越贸易协定，中美预计无公告" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>白宫 12 月 12 日（星期六）表示，特朗普将在下周 G20 峰会期间与越南签署贸易协定，与印度的类似协议也在推进；他还将与土耳其总统埃尔多安、习近平举行双边会晤。本次峰会是美国轮值主席国的收官之作，明年由英国接棒。关于中美，白宫预计习近平晚宴后不会有公告，双方将"继续为公平互惠的经济关系定调"，话题包括人工智能、经济和地缘政治。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"双边会晤"</strong>：两个国家领导人单独见面谈，像大聚会里抽空找一个人单独聊正事。</li>
+<li><strong>"轮值主席国"</strong>：G20 每年换一个国家当"轮值班长"，负责办峰会、定议程；班长换了，议题重点也会变。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>这场 G20 的看点不在大宣言，而在餐桌边的小谈判——贸易休战、稀土、AI 规则，都在暗处较劲。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Reuters《Trump to sign trade deal with Vietnam during G20 summit, White House says》2026-12-12 —— <a href="https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/">https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/</a></li>
+</ul>
+<div class="zg-head"><h3>3. 国际汽联要求俄罗斯汽车联合会关闭在乌克兰的办事处</h3><button type="button" class="zg-btn" data-story="2026-12-13-intl-3" data-title="3. 国际汽联要求俄罗斯汽车联合会关闭在乌克兰的办事处" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>国际汽车联合会（FIA）12 月 12 日（星期六）表示，经其世界汽车运动理事会投票，俄罗斯汽车联合会（RAF）在乌克兰领土上运营办事处违反了 FIA 章程和国际体育规则，要求其在三个月内关闭在乌克兰境内的所有办事处或分支机构。乌克兰方面此前要求紧急调查 RAF 在克里米亚、顿涅茨克和扎波罗热等地开设办事处一事。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"FIA"</strong>：国际汽车联合会，F1 等赛车运动的全球管理机构，相当于赛车界的"国际足联"。</li>
+<li><strong>"章程"</strong>：一个组织的"家规"；违反章程被要求整改，说明连体育组织也在为领土问题划线。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>战争的影响渗进体育的毛细血管——连赛车办事处开在哪，都成了主权之争。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Reuters《FIA orders Russian Automobile Federation to close offices in Ukraine》2026-12-12 —— <a href="https://www.reuters.com/sports/formula1/fia-orders-russian-automobile-federation-close-offices-ukraine-2026-12-12/">https://www.reuters.com/sports/formula1/fia-orders-russian-automobile-federation-close-offices-ukraine-2026-12-12/</a></li>
+</ul>
+<hr />
+<h2>四、个人成长 🌱</h2>
+<div class="zg-head"><h3>1. 为什么越到截止日期越有劲：大脑把"努力"从成本变成了奖励</h3><button type="button" class="zg-btn" data-story="2026-12-13-growth-1" data-title="1. 为什么越到截止日期越有劲：大脑把&quot;努力&quot;从成本变成了奖励" data-section="growth" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>《Nature Communications》的一项新研究解释了"临阵磨枪"的神经机制：伯明翰大学 Matthew Apps 团队对 125 名年轻人做了四组实验，发现当截止日期临近、剩余工作又多时，大脑会"切换模式"——原本被当作负担的努力，突然变得像奖励一样吸引人，人会主动选择更费劲的选项；目标一旦完成、压力解除，人又立刻回到"能省力就省力"的状态。研究还发现，自报疲劳程度高的人，对截止压力的敏感度更低。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"截止压力"</strong>：剩余时间越少、工作越多，压力越大；大脑算的不是"还有几天"，而是"活儿和时间的比例"。</li>
+<li><strong>"神经通路"</strong>：大脑里传递信号的"电路"；研究说的是，临近截止时这条电路的接法会变，努力不再是"扣分项"。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>拖延到最后一刻的爆发不是意志力奇迹，是大脑的应急开关；与其等它自动打开，不如给自己设小截止点，提前借这股劲。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Fast Company《Why some people work best when it's down to the wire》2026-12-09 —— <a href="https://www.fastcompany.com/91651587/why-some-people-work-best-when-its-down-to-the-wire">https://www.fastcompany.com/91651587/why-some-people-work-best-when-its-down-to-the-wire</a></li>
+</ul>
+<div class="zg-head"><h3>2. 刷多了"拼命文化"，人更焦虑却没更高效</h3><button type="button" class="zg-btn" data-story="2026-12-13-growth-2" data-title="2. 刷多了&quot;拼命文化&quot;，人更焦虑却没更高效" data-section="growth" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>《International Journal of Indian Psychology》12 月 7 日发表的一项研究调查了 150 名 18 至 25 岁的印度大学生：接触越多社交媒体上的"拼命文化"内容（歌颂不停工作、年少有成、持续自我提升），"怕被落下"的焦虑和倦怠感就越强；但它并不能预测更高的自尊或生产力。换句话说，刷励志帖刷出的是焦虑，不是效率——焦虑越强，自尊和实际产出反而越低。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"拼命文化（grind culture）"</strong>：把"不停拼命"当作美德的风气，好像休息就是落后；它在社交媒体上被包装成励志，底色却是比较。</li>
+<li><strong>"社会比较"</strong>：拿自己和别人比来定位自己；比的对象是精心剪辑过的"别人的人生高光"，自然越比越慌。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>别人的进度条治不好你的焦虑；关掉比较，把今天这一小步走实，比刷一百条励志帖管用。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>International Journal of Indian Psychology《Fear of Falling Behind: How Social Media Grind Culture Impacts Productivity, Burnout and Self-Worth》2026-12-07 —— <a href="https://ijip.in/articles/grind-culture/">https://ijip.in/articles/grind-culture/</a></li>
+</ul>
+<hr />
+<h2>五、爱情/关系 💕</h2>
+<div class="zg-head"><h3>1. 对伴侣的好感"连成网"，关系质量更高</h3><button type="button" class="zg-btn" data-story="2026-12-13-love-1" data-title="1. 对伴侣的好感&quot;连成网&quot;，关系质量更高" data-section="love" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>加拿大一项针对 253 对情侣（506 人）的研究发现：一个人对伴侣的积极看法如果彼此关联紧密——想到一个优点，自然联想到其他优点——他和伴侣报告的关系质量都更高；反之，积极看法彼此孤立的人，关系质量更低。研究者认为，紧密关联的好感像一张网，遇到小摩擦时能"兜住"整体印象。需要说明的是，这是同一时间点的关联研究，不能断定因果，且参与者大多年轻、关系质量本就较高。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"图式（schema）"</strong>：大脑里组织认知的"文件夹结构"；对伴侣的看法就是一个文件夹，里面的纸条是散放还是串联，效果大不同。</li>
+<li><strong>"关联研究"</strong>：只能说明两件事常一起出现，不能证明谁导致谁；就像带伞的人常遇到雨，不代表伞招来了雨。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>喜欢一个人，最好喜欢成"一整套"——优点互相印证时，一次吵架就不容易把好感全推翻。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>PsyPost《People tend to have better relationships when their good thoughts about their partner fit together a certain way, study finds》2026-12 —— <a href="https://www.psypost.org/people-tend-to-have-better-relationships-when-their-good-thoughts-about-their-partner-fit-together-a-certain-way-study-finds/">https://www.psypost.org/people-tend-to-have-better-relationships-when-their-good-thoughts-about-their-partner-fit-together-a-certain-way-study-finds/</a></li>
+</ul>
+<div class="zg-head"><h3>2. "低头刷手机"最伤感情，积极的线上互动却能加分</h3><button type="button" class="zg-btn" data-story="2026-12-13-love-2" data-title="2. &quot;低头刷手机&quot;最伤感情，积极的线上互动却能加分" data-section="love" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>一项 12 月 9 日发布的调查研究了 202 名有恋爱经历的成年人：伴侣在相处时低头刷手机（phubbing）、以及拿自己的关系和社交媒体上的"理想关系"比较，都与更低的关系满意度相关；而积极的线上互动（比如发消息关心、分享日常）则与更高的满意度相关。研究还发现，嫉妒和控制欲通过损害信任，间接拉低满意度。这是横截面调查，结论还需纵向研究验证。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"phubbing（低头族行为）"</strong>：phone（手机）加 snubbing（冷落）拼成的词，指当着伴侣的面刷手机、把人晾在一边。</li>
+<li><strong>"横截面研究"</strong>：在一个时间点拍一张"合影"看关联；它能发现"谁和谁站得近"，但看不出"谁先动的手"。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>手机本身不是感情杀手，"人在心不在"才是；把屏幕翻过去扣在桌上，是最便宜的浪漫。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>SSRN《Partner Phubbing and Other Digital Relationship Processes Associated With Relationship Satisfaction》2026-12-09 —— <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761762">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761762</a></li>
+</ul>
+<hr />
+<h2>六、绿色低碳能源 🌿</h2>
+<div class="zg-head"><h3>1. 印度卡纳塔克邦开工 160 万千瓦"光风储"一体项目，2028 年投运</h3><button type="button" class="zg-btn" data-story="2026-12-13-green-1" data-title="1. 印度卡纳塔克邦开工 160 万千瓦&quot;光风储&quot;一体项目，2028 年投运" data-section="green" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>印度卡纳塔克邦 12 月 12 日（星期六）为 KA01 综合可再生能源项目举行首仓混凝土浇筑仪式。项目由 Greenko 开发，投资超过 1,100 亿卢比，总容量 1,600MW，集光伏、风电和抽水蓄能于一体：阳光和风力富余时，把水抽到高处水库存起来；用电高峰时放水发电，从而提供全天候绿色电力。项目预计 2028 年 3 月完工，建设期创造约 3,000 个岗位。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"抽水蓄能"</strong>：用多余的电把水抽上山、需要时放水发电，相当于一个巨大的"水电池"；水在上下两个水库之间循环，几乎不消耗。</li>
+<li><strong>"全天候绿电"</strong>：太阳能、风能有间歇性，配上储能后能像火电一样随叫随到；这是新能源从"配角"变"主力"的关键一步。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>新能源的下半场拼的是"存得住、调得匀"，印度这个项目就是把发电和存电打包成一台机器。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Oneindia《K'taka's KA01 Renewable Energy Project a 'Milestone', Will Boost Industrial Growth: CM Shivakumar》2026-12-12 —— <a href="https://www.oneindia.com/bengaluru/ktakas-ka01-renewable-energy-project-a-milestone-will-boost-industrial-growth-cm-shivakumar-8287103.html">https://www.oneindia.com/bengaluru/ktakas-ka01-renewable-energy-project-a-milestone-will-boost-industrial-growth-cm-shivakumar-8287103.html</a></li>
+</ul>
+<div class="zg-head"><h3>2. 美国对进口电池储能启动国家安全调查，供应链或再起波澜</h3><button type="button" class="zg-btn" data-story="2026-12-13-green-2" data-title="2. 美国对进口电池储能启动国家安全调查，供应链或再起波澜" data-section="green" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>据路透社和彭博社报道，美国联邦政府已对进口电池和储能系统启动关税调查，审查外国储能技术带来的国家安全风险。调查来临的时机敏感：开发商正争分夺秒把大量储能容量并网，政策不确定性可能拖慢部署节奏。与此同时，咨询机构 Rystad 预测 2027 年全球将新增 462GW 光伏和 159GW 电池储能，储能渗透率将重塑美国电网价格。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"国家安全调查"</strong>：以安全为由审查某类进口产品，可能加征关税；它像给供应链加了一道"安检"，过关慢了，项目就得等。</li>
+<li><strong>"并网"</strong>：把电站接进电网开始送电；排队等并网是新能源项目最常见的"堵点"之一。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>储能一边被预测为明年的大爆发，一边被关税调查卡住脖子——能源转型的速度，常常由政策决定。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>CleanPowerDaily《Washington opens national security probes into battery storage imports》2026-12-12 —— <a href="https://cleanpowerdaily.com/daily-news/2026-12-12-clean-energy-daily-briefing">https://cleanpowerdaily.com/daily-news/2026-12-12-clean-energy-daily-briefing</a></li>
+</ul>
+<div class="zg-head"><h3>3. 纽约外海 924MW 海上风电首次发电，2027 年底全面完工</h3><button type="button" class="zg-btn" data-story="2026-12-13-green-3" data-title="3. 纽约外海 924MW 海上风电首次发电，2027 年底全面完工" data-section="green" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>Ørsted 位于纽约外海的 Sunrise Wind 海上风电项目（924MW）在建设期间已发出第一度电，计划 2027 年底全面完工。同一天，美国中西部公用事业公司 Ameren Missouri 申报了六个大型项目，合计 550MW 光伏加 675MW 电池储能，是该地区今年较大的单体可再生能源建设计划之一，目的是应对上涨的用电需求并控制用户成本。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"首次发电"</strong>：风机还没全部装完，先装好的已经开始送电，像新楼还没封顶、一楼已经开业。</li>
+<li><strong>"公用事业公司"</strong>：负责供电、供水这类公共服务的企业；它申报大项目，意味着当地电网要为更多绿电做准备。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>海上风电在美国东海岸从图纸变成电表上的数字，储能则在中西部成规模跟上。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>CleanPowerDaily《Washington opens national security probes into battery storage imports》2026-12-12 —— <a href="https://cleanpowerdaily.com/daily-news/2026-12-12-clean-energy-daily-briefing">https://cleanpowerdaily.com/daily-news/2026-12-12-clean-energy-daily-briefing</a></li>
+</ul>
+<hr />
+<h2>七、国内要闻 🇨🇳</h2>
+<div class="zg-head"><h3>1. 中央经济工作会议部署 2027 年：扩内需与就业优先摆在突出位置</h3><button type="button" class="zg-btn" data-story="2026-12-13-cn-1" data-title="1. 中央经济工作会议部署 2027 年：扩内需与就业优先摆在突出位置" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>中央经济工作会议 12 月 9 日至 10 日在北京举行，总结 2026 年经济工作、部署 2027 年任务。会议指出，今年前三季度国内生产总值同比增长 4.6%，在主要经济体中位居前列，内需对经济增长的贡献率超过七成。明年将实施积极有为的宏观政策，把扩大内需战略和就业优先战略摆在突出位置：提振消费、促进投资止跌回稳，推进"十五五"规划 109 项重大工程和"六张网"建设，并加强人工智能对就业影响的监测评估。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"内需"</strong>：国内自己人买东西、搞建设的需求；内需贡献超七成，说明经济主要靠"自家市场"拉动，不那么看外国脸色。</li>
+<li><strong>"六张网"</strong>：水网、新型电网、算力网、新一代通信网、城市地下管网、物流网——相当于给国家升级六套"血管和神经系统"。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>明年的关键词是"内需"和"就业"，对普通人最实在的信号是：政策会更用力地保岗位、促增收。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>中国网（来源：新华社）《从中央经济工作会议看2027年经济工作如何发力》2026-12-11 —— <a href="http://news.china.com.cn/2026-12/11/content_118809260.shtml">http://news.china.com.cn/2026-12/11/content_118809260.shtml</a></li>
+<li>北国网（来源：新华社）《2026年中央经济工作会议侧记》2026-12-12 —— <a href="http://news.lnd.com.cn/system/2026/12/12/030587822.shtml">http://news.lnd.com.cn/system/2026/12/12/030587822.shtml</a></li>
+</ul>
+<div class="zg-head"><h3>2. 华为今年营收有望首次突破万亿元，昇腾芯片发货量超百万</h3><button type="button" class="zg-btn" data-story="2026-12-13-cn-2" data-title="2. 华为今年营收有望首次突破万亿元，昇腾芯片发货量超百万" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>华为轮值董事长徐直军 12 月 12 日（星期六）在"2026 全球核心供应伙伴大会"上表示，华为今年经营稳健，规模有望突破历史最高值、超过一万亿元人民币，整体好于预期。2026 年昇腾芯片发货量突破一百万，超出年初预期；未来五年昇腾有望实现十倍增长，并将以几乎一年一代、算力翻倍的速度持续演进。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"昇腾"</strong>：华为自研的 AI 芯片系列，是国产算力的主力；发货量破百万，说明它从"能做出来"走到了"大批量用起来"。</li>
+<li><strong>"算力"</strong>：芯片处理计算的能力，相当于 AI 的"脑力"；算力翻倍，意味着同样的活儿能干得更快、或能干更难的活儿。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>在外部限制之下营收冲万亿、AI 芯片放量，华为这张成绩单，是国产替代加速的一个缩影。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>新浪科技《华为最新公布：今年营收有望首次突破万亿元，昇腾发货量已超百万》2026-12-12 —— <a href="https://k.sina.com.cn/article_7857201856_1d45362c001908x29n.html">https://k.sina.com.cn/article_7857201856_1d45362c001908x29n.html</a></li>
+</ul>
+<div class="zg-head"><h3>3. 冷空气频繁：12 月 12 日至 15 日中东部迎大范围雨雪</h3><button type="button" class="zg-btn" data-story="2026-12-13-cn-3" data-title="3. 冷空气频繁：12 月 12 日至 15 日中东部迎大范围雨雪" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>气象部门预报，12 月中旬影响我国的冷空气活动频繁、暖湿气流偏强，12 月 12 日至 15 日、17 日至 20 日，中东部地区将先后经历两轮大范围雨雪天气过程。武汉今天最高 4℃、最低 2℃，上午有雨；明天 12 月 14 日（星期一）最高 3℃、最低 -1℃，可能出现雨夹雪到雪。Ricardo 出门记得带伞、穿厚外套，路面湿滑，走路骑车都慢一点。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"暖湿气流"</strong>：带着水汽的暖空气，它和冷空气相遇，水汽被"挤"出来，就形成雨雪；两股气流越强，降水越大。</li>
+<li><strong>"雨夹雪"</strong>：雨和雪混着下，说明温度在 0℃ 附近徘徊；这种天气路面最容易结薄冰，也最滑。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>这一周是"冷空气包场"，保暖和防滑就是头等大事，别为了耍帅穿少了。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>搜狐（新华财经早报）《新华财经早报：12月12日》2026-12-12 —— <a href="https://3g.k.sohu.com/t/n1089342534?serialId=1dd54bbbcd6a227fea093dbf7babd6c3&amp;showType=&amp;&amp;display=">https://3g.k.sohu.com/t/n1089342534?serialId=1dd54bbbcd6a227fea093dbf7babd6c3&amp;showType=&amp;&amp;display=</a></li>
+</ul>
+<hr />
+<div class="zg-followup" data-story="2026-12-12-cn-1" hidden><p class="sec-label">📌 追更后续：习近平将赴迈阿密出席 G20 峰会，12 月 13 日至 16 日 · <span class="zg-followup-date">你 12月12日 开始追更</span></p><p>白宫 12 月 12 日透露，特朗普将在 12 月 15 日 G20 峰会结束当晚设宴招待习近平，双方预计讨论延长 2027 年 1 月 10 日到期的中美贸易休战；白宫预计晚宴后无正式公告。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.reuters.com/world/us/trump-host-xi-for-dinner-end-g20-summit-2026-12-12/">https://www.reuters.com/world/us/trump-host-xi-for-dinner-end-g20-summit-2026-12-12/</a>；<a href="https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/">https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/</a></p></div><h2>八、GitHub 新技术 💻</h2>
+<div class="zg-head"><h3>1. mksglu/context-mode：给 AI 编程助手"瘦身"，登顶 GitHub 趋势榜</h3><button type="button" class="zg-btn" data-story="2026-12-13-gh-1" data-title="1. mksglu/context-mode：给 AI 编程助手&quot;瘦身&quot;，登顶 GitHub 趋势榜" data-section="gh" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>仓库：<a href="https://github.com/mksglu/context-mode">https://github.com/mksglu/context-mode</a></p>
+<p>Context Mode 是一个免费的本地插件，专门解决 AI 编程助手的一个老大难：工具输出太长，把 AI 的"上下文窗口"塞满。它把命令输出放进本地沙盒，用 SQLite 全文搜索按需检索，号称能让进入上下文的字节数减少 99%，同时零遥测（不回传使用数据）。它支持 Claude Code、Codex、Gemini CLI、Copilot CLI 等十余种 AI 编程工具，12 月 12 日登顶 GitHub 趋势榜第一，总星数约 3.76 万。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"上下文窗口"</strong>：AI 一次能"记在脑子里"的文字量，像一张有限大小的桌面；桌面被无关输出堆满，AI 就没地方放正事了。</li>
+<li><strong>"沙盒"</strong>：隔离的运行环境，程序在里面折腾也不会弄坏外面的系统，像儿童乐园的围栏区。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>AI 越能干活、产生的"废话"越多，这个插件卖的就是"让 AI 只看有用的那部分"。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>GitHub 仓库 mksglu/context-mode —— <a href="https://github.com/mksglu/context-mode">https://github.com/mksglu/context-mode</a></li>
+<li>Trends MCP《GitHub, Dec 12: context-mode reaches #1》2026-12-12 —— <a href="https://www.trendsmcp.ai/trending/github-trending-december-12-2026">https://www.trendsmcp.ai/trending/github-trending-december-12-2026</a></li>
+</ul>
+<div class="zg-head"><h3>2. cloudflare/security-audit-skill：把 AI 编程助手变成"安全审计员"</h3><button type="button" class="zg-btn" data-story="2026-12-13-gh-2" data-title="2. cloudflare/security-audit-skill：把 AI 编程助手变成&quot;安全审计员&quot;" data-section="gh" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>仓库：<a href="https://github.com/cloudflare/security-audit-skill">https://github.com/cloudflare/security-audit-skill</a></p>
+<p>这是 Cloudflare 开源的一个"技能包"，让 AI 编程助手按多阶段流程做安全审计：先摸清代码结构，再逐项排查漏洞，最后给出可独立复核的发现报告，而不是一句"看起来没问题"。它 12 月 12 日冲到 GitHub 趋势榜第二，总星数约 8.6 万。结合今天 AI 板块"恶意文件潜入代码仓库"的新闻看，开发者对 AI 帮忙查安全的渴望正在爆发。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"安全审计"</strong>：系统性地检查代码有没有漏洞，像请专业验房师逐项查水电门窗，而不是自己随便看看。</li>
+<li><strong>"技能包（skill）"</strong>：给 AI 助手装的"专业手册"，装上之后它就按这套流程干活；像给新员工发一本岗位操作规范。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>AI 写代码的速度上去了，查漏洞的速度也得跟上——这个项目就是给 AI 发的"审计员执照"。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>GitHub 仓库 cloudflare/security-audit-skill —— <a href="https://github.com/cloudflare/security-audit-skill">https://github.com/cloudflare/security-audit-skill</a></li>
+<li>Trends MCP《GitHub, Dec 12: context-mode reaches #1》2026-12-12 —— <a href="https://www.trendsmcp.ai/trending/github-trending-december-12-2026">https://www.trendsmcp.ai/trending/github-trending-december-12-2026</a></li>
+</ul>
+<hr />
+<h2>九、环球趣闻 🌍✨</h2>
+<h3>🎥 YouTube · George Walking Tours · 2026 年 12 月 12 日前后：波兰弗罗茨瓦夫圣诞市集，欧洲最大之一的冬夜漫步</h3>
+<p>一条无解说、只有现场原声的 4K 步行视频：走进波兰弗罗茨瓦夫的圣诞市集，穿过市集广场、童话森林和盐广场，灯光、摊位和人群声全是真实的冬夜氛围。市集从 11 月 20 日开到明年 1 月 7 日，是欧洲最大、最有名的圣诞市集之一。</p>
+<p>💡 推荐理由：Ricardo，武汉今天又冷又下雨，正适合窝在被窝里"云逛"欧洲——这条视频没有解说打扰，只有脚步声和市集的烟火气，当背景放着写作业都舒服；而且弗罗茨瓦夫的广场建筑五颜六色，麻薯保证你看三分钟就想查机票🎄</p>
+<p>🔗 原链接：<a href="https://www.youtube.com/watch?v=aTXcyk95tt0">https://www.youtube.com/watch?v=aTXcyk95tt0</a></p>
+<h3>🎬 YouTube · Movie Moments Official · 2026 年 12 月 11 日：《复仇者联盟：毁灭日》新预告配 MF DOOM 的《All Caps》</h3>
+<p>漫威 12 月 11 日（星期五）放出《复仇者联盟：毁灭日》新预告：毁灭博士的蒙太奇画面配上已故说唱歌手 MF DOOM 的经典曲目《All Caps》，结尾字幕写着"一周后，毁灭降临"。MF DOOM 生前的面具形象本就源于毁灭博士，这次联动让漫威粉和说唱粉一起沸腾，导演罗素兄弟还暗示片中致敬不止一处。电影 12 月 18 日（星期五）上映，中国内地 12 月 16 日（星期三）提前开画。</p>
+<p>💡 推荐理由：下周就能看正片了，Ricardo 先用这支预告过过瘾——毁灭博士配《All Caps》的压迫感拉满，麻薯看完都替复仇者们捏把汗；而且"面具致敬面具"这个彩蛋，值得你看完回来跟麻薯聊😱</p>
+<p>🔗 原链接：<a href="https://www.youtube.com/shorts/Q3a8EJ2oFQQ">https://www.youtube.com/shorts/Q3a8EJ2oFQQ</a></p>
+<div class="vocabbox"><h2>📚 本期生词</h2>
+</div><div class="zg-panel"><p class="sec-label">👀 我的追更 · <span class="zg-count">正在追更：0 条</span></p><p class="zg-empty note">还没有追更的新闻。点每条新闻右上角的 ＋，就能追更它；有后续的那天，后续会出现在对应板块的最后一栏。</p><ul class="zg-list"></ul></div>
+<p class="note">简约版仅存档备查，每日推送仍为现在版（2026-10-28 定版）。</p>
+</div>
+<script>
+(function () {
+  var KEY = 'mashu_follow_v1';
+  var store = {};
+  try { store = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { store = {}; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+  function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function fmt(d) { var p = String(d || '').split('-'); if (p.length !== 3) return d || ''; return parseInt(p[1], 10) + '月' + parseInt(p[2], 10) + '日'; }
+  function toast(msg) {
+    var t = document.getElementById('zgToast');
+    if (!t) {
+      t = document.createElement('div');
+      t.id = 'zgToast';
+      t.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1c1a17;color:#f7f2e7;padding:10px 16px;border-radius:999px;font-size:14px;z-index:9999;box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:92vw;text-align:center;';
+      document.body.appendChild(t);
+    }
+    t.textContent = msg;
+    t.style.display = 'block';
+    clearTimeout(t._h);
+    t._h = setTimeout(function () { t.style.display = 'none'; }, 2600);
+  }
+  function render() {
+    var ids = Object.keys(store);
+    document.querySelectorAll('.zg-count').forEach(function (el) { el.textContent = '正在追更：' + ids.length + ' 条'; });
+    document.querySelectorAll('.zg-list').forEach(function (ul) {
+      ul.innerHTML = ids.map(function (id) {
+        var it = store[id] || {};
+        return '<li><span class="zg-list-title">' + esc(it.title || id) + '</span><span class="zg-list-date"> · ' + fmt(it.firstClicked) + ' 开始追更</span> <button type="button" class="zg-unfollow" data-story="' + esc(id) + '" aria-label="取消追更">×</button></li>';
+      }).join('');
+    });
+    document.querySelectorAll('.zg-empty').forEach(function (el) { el.style.display = ids.length ? 'none' : ''; });
+    document.querySelectorAll('.zg-btn').forEach(function (btn) {
+      var on = !!store[btn.getAttribute('data-story')];
+      btn.textContent = on ? '✓' : '+';
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    document.querySelectorAll('.zg-followup').forEach(function (slot) {
+      var it = store[slot.getAttribute('data-story')];
+      if (it) {
+        slot.hidden = false;
+        var d = slot.querySelector('.zg-followup-date');
+        if (d) d.textContent = '你 ' + fmt(it.firstClicked) + ' 开始追更';
+      } else {
+        slot.hidden = true;
+      }
+    });
+  }
+  function toggle(id, title, section) {
+    if (store[id]) { delete store[id]; toast('已取消追更'); }
+    else {
+      var now = new Date();
+      var ds = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+      store[id] = { title: title, section: section, firstClicked: ds };
+      toast('已加入追更，会留意它的后续');
+    }
+    save();
+    render();
+  }
+  if (!window.__mashuFollowBound) {
+    window.__mashuFollowBound = true;
+    document.addEventListener('click', function (e) {
+      var btn = e.target && e.target.closest ? e.target.closest('.zg-btn, .zg-unfollow') : null;
+      if (!btn) return;
+      var id = btn.getAttribute('data-story');
+      if (!id) return;
+      if (btn.classList.contains('zg-unfollow')) {
+        if (store[id]) { delete store[id]; save(); render(); toast('已取消追更'); }
+        return;
+      }
+      toggle(id, btn.getAttribute('data-title') || '', btn.getAttribute('data-section') || '');
+    });
+  }
+  render();
+})();
+</script></body>
+</html>
