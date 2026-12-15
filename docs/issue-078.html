@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《麻薯日报》第78期 · 2026-12-15</title>
+<style>
+/* 横向滚动根治（2026-11-17 与丰富版同修）：页面永不横向滚动，报纸居中 */
+html, body { overflow-x: hidden; }
+body { font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
+       margin: 0; line-height: 2.15; font-size: 17.5px; letter-spacing: 0.01em;
+       color: #1c1a17; background: #f0e8d5; }
+.sheet { max-width: 720px; width: 100%; box-sizing: border-box; margin: 0 auto; background: #fbf8f1;
+         padding: 36px 26px 56px; min-height: 100vh;
+         box-shadow: 0 0 28px rgba(60,45,20,.10); }
+p { margin: 0 0 1.5em; text-align: justify; text-indent: 2em; }
+h1 { font-size: 2em; line-height: 1.45; text-align: center; letter-spacing: 0.06em;
+     border-top: 5px solid #1c1a17; border-bottom: 6px double #1c1a17;
+     padding: 20px 8px 16px; margin: 4px 0 18px; }
+blockquote { text-align: center; color: #6b6257; font-size: 0.92em; margin: 0 0 6px; padding: 0; border: none; text-indent: 0; }
+h2 { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+     background: #1c1a17; color: #f7f2e7; font-size: 1.28em; letter-spacing: 0.06em;
+     padding: 10px 16px; margin-top: 3.2em; border-radius: 2px; line-height: 1.6; }
+h3 { font-size: 1.26em; line-height: 1.55; font-weight: 700;
+     margin-top: 3em; padding-top: 1.4em; border-top: 1px solid #d8d2c4; }
+a { color: #1757c2; text-decoration: underline; text-underline-offset: 3px; }
+a:visited { color: #6d4fc2; }
+ul li, ol li { margin: 20px 0; line-height: 2.0; }
+li > strong:first-child { color: #8a3324; }
+hr { border: none; border-top: 2px solid #1c1a17; margin: 2.6em 0; }
+.note { color: #6b6257; font-size: 0.92em; text-align: center; text-indent: 0; }
+.sec-label { text-indent: 0; margin: 0 0 12px; font-weight: 700; text-align: left; }
+/* 丰富版同款分块：名词解释金边卡片、一句话总结红边卡片、来源灰色虚线区 */
+.glossary { background: #f4efe0; border-left: 4px solid #b98a1c; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.glossary .sec-label { color: #7c5a10; }
+.glossary ul { margin: 6px 0 8px; }
+.glossary p, .glossary li { text-indent: 0; }
+.summary { background: #f6f1e3; border-left: 4px solid #8a3324; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.summary .sec-label { color: #8a3324; }
+.summary p { text-indent: 0; }
+.sources { border-top: 1px dashed #c9c2b2; padding: 18px 4px 4px; margin: 2em 0; }
+.sources .sec-label { color: #6b6257; font-size: 0.92em; }
+.sources ul { margin: 6px 0 8px; }
+.sources li { font-size: 0.88em; color: #6b6257; margin: 14px 0; line-height: 1.9; word-break: break-all; }
+.sources p, .sources li { text-indent: 0; }
+.vocabbox { background: #fdfcf8; border: 1px solid #e6dfc9; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.vocabbox p, .vocabbox li { text-indent: 0; }
+
+/* 追更（2026-11-09 Ricardo 批准，第 42 期起）：每条新闻右上角 ＋，点一下即追更 */
+.zg-head { position: relative; }
+.zg-head > h3 { padding-right: 56px; }
+button.zg-btn { position: absolute; right: 0; top: 1.4em; width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid #b98a1c; background: #fbf8f1; color: #7c5a10; font-size: 22px; line-height: 1; cursor: pointer; font-family: Georgia, "Songti SC", serif; padding: 0; }
+button.zg-btn.on { background: #b98a1c; color: #fff; }
+.zg-followup { background: #f4efe0; border-left: 4px solid #b98a1c; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.zg-followup .sec-label { color: #7c5a10; }
+.zg-followup p { text-indent: 0; }
+.zg-panel { background: #fdfcf8; border: 1px solid #e6dfc9; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.zg-panel .sec-label { color: #8a3324; }
+.zg-list { list-style: none; padding-left: 0; }
+.zg-list li { margin: 14px 0; line-height: 2.0; }
+.zg-list-date { color: #6b6257; font-size: 0.92em; }
+button.zg-unfollow { border: 1px solid #c9c2b2; background: transparent; border-radius: 50%; width: 26px; height: 26px; font-size: 16px; line-height: 1; cursor: pointer; color: #6b6257; padding: 0; }
+</style>
+</head>
+<body>
+<div class="sheet">
+<p class="note">简约版 · 2026-10-23 报纸版式重排（非第 025 期原件；无齿轮、无陀螺仪、无 v24 粉新闻框）</p>
+<h1>《麻薯日报》第 78 期 · 2026 年 12 月 15 日（星期二）</h1>
+<blockquote>
+<p>"It is not the strongest of the species that survives, nor the most intelligent that survives. It is the one that is most adaptable to change." —— Charles Darwin（能活下来的，不是最强壮的，也不是最聪明的，而是最能适应变化的。——查尔斯·达尔文）</p>
+</blockquote>
+<p>Ricardo，早上好呀☀️今天是星期二，12 月 15 日，第 78 期《麻薯日报》送到——过去 24 小时最值得留意的三件事：美股周一三大指数齐跌逾 1%，英伟达领跌；G20 首日普京遭西方领导人轮番批评，今晚特朗普与习近平会晤是焦点；甘肃会宁地震搜救基本结束、7,525 人已安置。武汉今天是真·冰雪模式❄️全天大雪，最高 0℃、最低 -2℃，体感 -5℃ 到 -6℃，偏北阵风 5 到 7 级；明天 12 月 16 日（星期三）上午还有阵雪，最高 1℃、最低 -3℃——羽绒服、防滑鞋、伞都备齐，出门提前一点、走路慢一点哦🧥</p>
+<hr />
+<h2>一、财经 💰</h2>
+<div class="zg-head"><h3>1. 美股周一三大指数齐跌逾 1%：AI 忧虑未散，英伟达跌约 3% 拖累大盘</h3><button type="button" class="zg-btn" data-story="2026-12-15-fin-1" data-title="1. 美股周一三大指数齐跌逾 1%：AI 忧虑未散，英伟达跌约 3% 拖累大盘" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 14 日（星期一）美股收跌：道指跌 494.33 点、约 1.0%，报 48,499.55 点；标普 500 跌 81.59 点、约 1.2%，报 6,984.58 点，失守 7,000 点；纳指跌 279.21 点、约 1.2%，报 23,308.75 点。芯片股指数跌约 3.1%，科技板块是标普 500 各板块中跌幅居前的；英伟达跌约 3.1%，是拖累大盘的最大一只，出口管制疑虑仍在。逆势的亮色有两处：Anthropic 涨 1.3%（上市静默期结束，拿到偏乐观评级）；甲骨文盘后公布季报并给出乐观收入展望，盘后上涨。这是年末最后一整周交易周的开局，上周科技股大跌的余震还没结束——市场现在怕的不是 AI 没人用，而是建数据中心太烧钱、借钱又贵，回报能不能盖住成本。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"拖累大盘"</strong>：像拔河队里最壮的人突然松手，全队都被往后拽；英伟达市值太大，它一跌，指数就被拽下去。</li>
+<li><strong>"静默期"</strong>：新上市公司上市后一段时间内，承销它的银行分析师不能公开发表评级，像新店开业头几周店员不能自己夸自己；静默期一结束，评级出来，股价就容易动。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>周一美股被"AI 烧钱值不值"的担忧压着走，英伟达领跌，只有 Anthropic 和盘后的甲骨文给了点亮色。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Reuters via RTHK《Wall Street falls as AI worries persist》2026-12-14 —— <a href="https://www.aiplot.com/en/headlines/rthk%3A1881533">https://www.aiplot.com/en/headlines/rthk%3A1881533</a></li>
+<li>Reuters《Trading Day: AI gloom thickens》2026-12-14 —— <a href="https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-14/">https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-14/</a></li>
+</ul>
+<div class="zg-head"><h3>2. 圣路易斯联储主席穆萨莱姆：利率还得一路加到明年春天</h3><button type="button" class="zg-btn" data-story="2026-12-15-fin-2" data-title="2. 圣路易斯联储主席穆萨莱姆：利率还得一路加到明年春天" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 14 日（星期一），圣路易斯联邦储备银行行长 Alberto Musalem 在 CNBC 采访中说，美联储需要把利率继续往上加、加到明年春天，才能压住通胀；他认为通胀离美联储 2% 的目标还差约 1.5 个百分点，不收紧家庭和企业的借钱条件，通胀降不下来。需要注意，他今年和 2027 年都不是联邦公开市场委员会的投票成员。背景是：美联储已在 12 月 9 日（星期三）加息 25 个基点，上周公布的预测显示官员们对"还要加多少"意见接近对半分；投资者目前预计 1 月和 3 月会议各加 25 个基点。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"加息"</strong>：像把水龙头拧紧一点——借钱的"水价"变贵，大家少借少花，物价涨势就慢下来；代价是房贷、车贷也跟着贵，普通人买房买车的月供会变多。</li>
+<li><strong>"投票成员"</strong>：美联储定利率像开会投票，不是每个行长每次都有票；没票的人说话算"吹风"，有票的人才是真拍板。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>一位鹰派联储官员周一公开喊"还得加、加到春天"，给本就脆弱的市场又添了一层利率压力。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Reuters《Fed's Musalem tells CNBC that interest rates need to rise》2026-12-14 —— <a href="https://www.reuters.com/markets/us/feds-musalem-tells-cnbc-that-interest-rates-need-rise-2026-12-14/">https://www.reuters.com/markets/us/feds-musalem-tells-cnbc-that-interest-rates-need-rise-2026-12-14/</a></li>
+</ul>
+<div class="zg-head"><h3>3. 奥本海默逆势唱多：标普 500 到 2027 年底目标 8,550 点</h3><button type="button" class="zg-btn" data-story="2026-12-15-fin-3" data-title="3. 奥本海默逆势唱多：标普 500 到 2027 年底目标 8,550 点" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 14 日（星期一），券商 Oppenheimer 把标普 500 到 2027 年底的目标定在 8,550 点，理由是经济基本面有韧性、企业盈利继续增长；该目标较报道所引的上一个收盘价 7,066.17 点高约 20.9%。它预计 2027 年标普 500 每股盈利 427 美元，略高于市场自下而上汇总的 425 美元。同一天市场在跌、分析师却喊明年涨两成，这种分歧正是现在市场的写照：一边怕利率和 AI 泡沫，一边信盈利能撑住。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"目标点位"</strong>：像天气预报员说"明年这时候大概多少度"，是预测不是承诺，错了也不赔钱；看看就好，别当存款保证。</li>
+<li><strong>"每股盈利"</strong>：把一家公司一年赚的钱摊到每一股上，像一锅汤分到每碗多少；数字越高，每碗越稠，股价就越有底气。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>奥本海默周一逆势唱多，认为盈利增长能把标普 500 在 2027 年底推到 8,550 点。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Reuters《Oppenheimer sees S&amp;P 500 index hitting 8,550 by end of 2027》2026-12-14 —— <a href="https://www.reuters.com/business/oppenheimer-sees-sp-500-index-hitting-8550-by-end-2027-2026-12-14/">https://www.reuters.com/business/oppenheimer-sees-sp-500-index-hitting-8550-by-end-2027-2026-12-14/</a></li>
+</ul>
+<hr />
+<div class="zg-followup" data-story="2026-12-14-fin-1" hidden><p class="sec-label">📌 追更后续：比特币周线收涨约 2.6% 至 4.8 万美元附近，九周连跌终于止步 · <span class="zg-followup-date">你 12月14日 开始追更</span></p><p>后续（12月14日）：刚止跌一天，比特币又回落到约4.67万美元，单日跌约2.4%；但美国比特币ETF上周净流入5.71亿美元，是七周来首次净流入。</p><p class="zg-followup-src">🔗 来源：<a href="https://coinslightning.com/2026/12/14/bitcoin-ends-nine-week-losing-streak-then-slips-to-46660/">CoinsLightning 2026-12-14</a></p></div><h2>二、AI 🤖</h2>
+<div class="zg-head"><h3>1. G20 场边四国领导人当面施压 AI 三巨头：要当"解决方案"，不要当"加速器"</h3><button type="button" class="zg-btn" data-story="2026-12-15-ai-1" data-title="1. G20 场边四国领导人当面施压 AI 三巨头：要当&quot;解决方案&quot;，不要当&quot;加速器&quot;" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 13 日（星期日）G20 峰会场边，澳大利亚、加拿大、德国、墨西哥领导人在迈阿密会见 OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei、Google 的 Sundar Pichai，敦促他们帮助各国政府抵御 AI 助长的网络攻击。澳大利亚总理 Albanese 说，他们的技术必须是"a solution, not an accelerant"（解决方案，而非加速器），且人类必须保持对 AI 的控制。Amodei 表示愿与澳大利亚在网络防御和 AI 智能体安全上合作；Altman 说 OpenAI 未发现其模型与所审查的澳大利亚事件有关联（该表态仅覆盖那些事件）。另据路透 12 月 14 日（星期一）报道，英国首相 Burnham 也在 G20 推动 AI 治理，并计划当面要求中国国家主席习近平就网络攻击与 AI 采取行动。AI 安全就这样从实验室话题，变成了国家元首当面谈判的议题。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"加速器"</strong>：本来火势就旺，再往上浇油的东西；领导人的意思是 AI 别让黑客攻击变得更快更猛。</li>
+<li><strong>"智能体（agent）"</strong>：不只是聊天、还能自己动手干活的 AI，像从"只会出主意的参谋"升级成"能自己跑腿办事的助理"——本事大了，闯祸的本事也大了。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>G20 场边，四国领导人把三家 AI 巨头掌门请到一起，要求他们帮政府防黑客、保住人类控制权。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Reuters《UK's Burnham to tell China's Xi it's time to act on cyberattacks, AI》2026-12-14 —— <a href="https://www.reuters.com/world/china/uks-burnham-tell-chinas-xi-its-time-act-cyberattacks-ai-2026-12-14/">https://www.reuters.com/world/china/uks-burnham-tell-chinas-xi-its-time-act-cyberattacks-ai-2026-12-14/</a></li>
+<li>Medium / Daily Post of AI《Albanese Tells Altman, Amodei and Pichai AI Must Be 'a Solution, Not an Accelerant'》2026-12-14 —— <a href="https://medium.com/daily-post-of-ai/albanese-tells-altman-amodei-and-pichai-ai-must-be-a-solution-not-an-accelerant-daily-post-of-a5c4fbb2d2c6">https://medium.com/daily-post-of-ai/albanese-tells-altman-amodei-and-pichai-ai-must-be-a-solution-not-an-accelerant-daily-post-of-a5c4fbb2d2c6</a></li>
+</ul>
+<div class="zg-head"><h3>2. Anthropic 近 49 万用户大调查：最想要的是"更安全的 AI"，其次是"更便宜好用"</h3><button type="button" class="zg-btn" data-story="2026-12-15-ai-2" data-title="2. Anthropic 近 49 万用户大调查：最想要的是&quot;更安全的 AI&quot;，其次是&quot;更便宜好用&quot;" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>Anthropic 发布了对 490,074 名 Claude 与 Claude Code 用户的调查结果（来自 180 个国家，访谈在 2026 年 9 月 29 日至 10 月上旬进行，结果 12 月 10 日公布，TechCrunch 12 月 13 日（星期日）报道）。被问到希望 Anthropic 改变什么，32% 选"更安全地开发 AI"，27% 选"改善 AI 的可及性"；国家越富裕越想要安全，国家越贫穷越抱怨太贵。公司自称这是"有史以来最大的定性研究"，同时承认样本只是自家用户、自愿参加 15 分钟访谈，不代表公众。"富国要安全、穷国要便宜"的分裂，预示 AI 公司的产品和定价要同时伺候两种完全不同的诉求。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"定性研究"</strong>：不数人头选 A/B，而是让人敞开聊、再归纳主题，像访谈一屋子人听故事，而不是发一张选择题问卷。</li>
+<li><strong>"自选择偏差"</strong>：愿意花 15 分钟聊 AI 的人，本身就比普通人更在意 AI；像在健身房门口调查"大家爱运动吗"，答案肯定偏高。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>近 49 万 Claude 用户说，他们最想要的不是更聪明的 AI，而是更安全、更用得起的 AI。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>TechCrunch《Claude users' biggest request is AI safety》2026-12-13 —— <a href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/">https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</a></li>
+</ul>
+<div class="zg-head"><h3>3. OpenAI 上周五发布 GPT-6.3 Astra：能直接听声音看视频，API 价格不变</h3><button type="button" class="zg-btn" data-story="2026-12-15-ai-3" data-title="3. OpenAI 上周五发布 GPT-6.3 Astra：能直接听声音看视频，API 价格不变" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 11 日（星期五）OpenAI 发布旗舰模型 GPT-6.3 Astra，面向 ChatGPT 与 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户滚动推出，12 月 14 日（星期一）仍是市场讨论焦点。Plus/Pro/Business 的用量为上一代 GPT-6.2 Astra 的 3 倍；API 价格与上一代相同：每百万输入 token 8 美元、缓存输入 0.40 美元、输出 40 美元。报道称它是首个能直接感知声音与动态画面的 Astra 模型，新增 persistent mode 可对单个请求持续工作数小时。安全评级方面，网络安全能力为 Critical（最高档），生物、化学与 AI 自我改进为 High。所有跑分均为 OpenAI 自报、未经独立验证。距离上一代仅约三周就更新旗舰，说明头部模型竞争已进入"几周一迭代"。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"token"</strong>：AI 读写的"字块"，像按块计费的积木；你问得越长、它答得越长，块数越多，账单越高。</li>
+<li><strong>"旗舰模型"</strong>：店里最贵最强的招牌菜，不一定人人点，但代表这家店的最高水平。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>OpenAI 上周五端出能听会看的 GPT-6.3 Astra，不涨价还给三倍用量，把模型大战的节奏又加快了。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>MacRumors《OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship》2026-12-11 —— <a href="https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/">https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/</a></li>
+<li>9to5Mac《OpenAI announces GPT-6.3 Astra: What's new》2026-12-11 —— <a href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/">https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/</a></li>
+</ul>
+<hr />
+<h2>三、国际事务 🌍</h2>
+<div class="zg-head"><h3>1. G20 佛罗里达峰会首日：普京遭西方领导人轮番批评，停火未果</h3><button type="button" class="zg-btn" data-story="2026-12-15-intl-1" data-title="1. G20 佛罗里达峰会首日：普京遭西方领导人轮番批评，停火未果" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 14 日（星期一），美国总统特朗普在佛罗里达州自家高尔夫俱乐部主持 G20 峰会，议题包括贸易、AI 与全球冲突。俄罗斯总统普京远程参会，遭英国、法国、加拿大、意大利、芬兰、挪威及欧盟领导人批评，要求结束其近五年的乌克兰战争；特朗普原希望在峰会上宣布停火，但谈判屡屡受挫。乌克兰总统泽连斯基未获邀请，特朗普的理由是乌克兰不是 G20 成员。特朗普定于今天（12 月 15 日，星期二）在峰会场边与中国国家主席习近平举行今年第四次会晤，并设小型晚宴招待——中美贸易休战将于 2027 年 1 月 10 日到期，是否延长是最大看点。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"场边会晤"</strong>：大会议间隙两个领导人单独碰头，像婚礼上两位家长到走廊里谈正事，往往比台上讲话更重要。</li>
+<li><strong>"停火"</strong>：先把枪放下再谈条件，像吵架时先约定"暂停争吵"，不等于问题解决了。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>G20 首日火药味十足，普京被围攻、停火没谈成，真正的重头戏是今天的中美元首会晤。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Reuters《Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida》2026-12-14 —— <a href="https://www.reuters.com/world/china/gold-golf-grilling-putin-takeaways-trumps-g20-summit-florida-2026-12-14/">https://www.reuters.com/world/china/gold-golf-grilling-putin-takeaways-trumps-g20-summit-florida-2026-12-14/</a></li>
+</ul>
+<div class="zg-head"><h3>2. 朝鲜称将修订核力量建设计划，点名日本为"重要目标"</h3><button type="button" class="zg-btn" data-story="2026-12-15-intl-2" data-title="2. 朝鲜称将修订核力量建设计划，点名日本为&quot;重要目标&quot;" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>据朝中社今天（12 月 15 日，星期二）报道，朝鲜计划因美国、韩国、日本军事威胁上升而修订核力量建设目标；劳动党高级官员金正植警告日本已使自己成为目标，并说加强核力量的追加措施将在年底党会上提出。此前他于上周六（12 月 12 日）谴责日本在北海道部署 25 式高速滑翔弹，称这将促使平壤把日本军事设施列为战略武器目标。报道还引国际原子能机构总干事格罗西上周在华盛顿的评估：朝鲜核武库接近 100 件武器，并可能随时进行第七次核试验。朝鲜把日本明确写进"目标"名单，是东北亚安全局势再升温的信号。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"战略武器"</strong>：不是打前线士兵的，而是能打到对方后方城市和基地的"大杀器"，像下棋时直接威胁对方老将的车。</li>
+<li><strong>"核试验"</strong>：真引爆一颗核装置验证威力，像新炮仗先试放一个听响；每次试，邻居都得紧张。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>朝鲜今天放话要升级核计划并点名日本，东北亚的紧张气氛又浓了一层。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Reuters《North Korea to revise nuclear buildup plans, names Japan as target》2026-12-14 —— <a href="https://www.reuters.com/business/aerospace-defense/north-korea-revise-nuclear-buildup-plans-names-japan-target-2026-12-14/">https://www.reuters.com/business/aerospace-defense/north-korea-revise-nuclear-buildup-plans-names-japan-target-2026-12-14/</a></li>
+</ul>
+<div class="zg-head"><h3>3. 美印在 G20 场边签署贸易协议：传 5,000 亿美元采购承诺，细节仍待文本</h3><button type="button" class="zg-btn" data-story="2026-12-15-intl-3" data-title="3. 美印在 G20 场边签署贸易协议：传 5,000 亿美元采购承诺，细节仍待文本" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 14 日（星期一），美国与印度在佛罗里达州 Doral 的 G20 峰会场边签署贸易协议，路透简讯确认了签署一事。多家二手报道引路透称，印度将在未来五年购买价值 5,000 亿美元的美国商品，包括能源、飞机、飞机发动机、GPU 及其他数据中心设备；协议为印度玩具、皮革进入美国市场提供优惠关税通道，并给予印度钻石、珠宝优惠准入。协议须待最终文本签署、印度完成国内法律程序后才生效；白宫尚未发布事实清单，关税具体税率各家报道不一。美印把芯片算力设备写进贸易协议，说明 AI 基础设施已成为大国贸易谈判的硬通货。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"关税"</strong>：进口商品进门时交的"过路费"，费越高，货架上的价格越贵，最后多半是买家买单。</li>
+<li><strong>"优惠准入"</strong>：给某类商品开绿色通道，少交点过路费，像会员走快速结账口。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>美印周一签下号称 5,000 亿美元的贸易协议，但白纸黑字的税率文本还没公布，先别把数字当定局。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Reuters《US and India sign trade deal》2026-12-14 —— <a href="https://www.reuters.com/world/india/us-india-sign-trade-deal-2026-12-14/">https://www.reuters.com/world/india/us-india-sign-trade-deal-2026-12-14/</a></li>
+<li>Al Jazeera《G20 summit wraps up first day in Florida with key leaders missing》2026-12-14 —— <a href="https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?update=5245726">https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?update=5245726</a></li>
+</ul>
+<hr />
+<div class="zg-followup" data-story="2026-12-12-intl-1" hidden><p class="sec-label">📌 追更后续：特朗普称普京同意乌克兰&quot;节日停火&quot;：12 月 31 日至 1 月 2 日、1 月 6 日至 8 日 · <span class="zg-followup-date">你 12月12日 开始追更</span></p><p>后续（12月14日）：俄罗斯国防部正式宣布新增一段停火——12月24日00:01（莫斯科时间）至12月26日00:01，赶西方圣诞，与原有两段合计三段、每段48小时，停炮击、导弹、空袭与无人机；泽连斯基当晚确认乌方将遵守，军事细节待敲定。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/">Reuters 2026-12-14</a></p></div><div class="zg-followup" data-story="2026-12-14-intl-1" hidden><p class="sec-label">📌 追更后续：G20 峰会今天在迈阿密开幕：普京视频出席，习近平晚宴在明晚 · <span class="zg-followup-date">你 12月14日 开始追更</span></p><p>后续（12月14日）：首日全体会开了3个多小时，普京视频发言，习近平反对保护主义，特朗普与越南、印度分别签贸易协议；12月15日有能源创新会议及与习近平的晚宴。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?update=5245143">Al Jazeera liveblog 2026-12-14</a></p></div><h2>四、个人成长 🌱</h2>
+<div class="zg-head"><h3>1. 新年计划为什么总半途而废：先行动，动力才会跟上</h3><button type="button" class="zg-btn" data-story="2026-12-15-growth-1" data-title="1. 新年计划为什么总半途而废：先行动，动力才会跟上" data-section="growth" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>Psychology Today 12 月 14 日（星期一）文章指出，人们放弃计划常见三因：等有动力才行动、目标不现实又自责、靠外界认可坚持。更可持续的组合是：带着觉察先行动（行为激活）、让多个目标彼此不打架（目标和谐）、出于内在动机。文章核心句意是：动力往往跟随行动，而不是先于行动。临近新年，与其立一个宏大誓言，不如先设计一个小到不可能失败的第一步。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"行为激活"</strong>：像冬天推一辆停着的自行车——站着等"想骑的心情"车不会动，先推两步，轮子转起来反而轻松。</li>
+<li><strong>"内在动机"</strong>：像自己想学吉他，没人看也练；靠外界认可则像只为发朋友圈点赞，热度一过就放下。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>别等状态好才开始，先做一个小到不可能失败的动作，状态是做出来的。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Psychology Today《Three Ingredients for New Year's Resolutions That Last》2026-12-14 —— <a href="https://www.psychologytoday.com/us/blog/mind-the-gaps/202612/three-ingredients-for-new-years-resolutions-that-last">https://www.psychologytoday.com/us/blog/mind-the-gaps/202612/three-ingredients-for-new-years-resolutions-that-last</a></li>
+</ul>
+<div class="zg-head"><h3>2. 用 AI 时别只练提示词：先练"双重素养"</h3><button type="button" class="zg-btn" data-story="2026-12-15-growth-2" data-title="2. 用 AI 时别只练提示词：先练&quot;双重素养&quot;" data-section="growth" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>Psychology Today 12 月 14 日（星期一）文章引 Anthropic 2026 年 12 月多智能体治理研究等指出，AI 系统会重演公地悲剧、官僚膨胀、协调失灵、信息瀑布等人类制度毛病。作者提出"双重素养"（Double Literacy）：同时懂人的智能与 AI 系统的长短。四个习惯是：追问激励（这条建议为谁的利益服务）、主动邀请反对意见、要求可问责的责任人、投入集体智慧。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"信息瀑布"</strong>：像排队买奶茶——前面人多你就觉得好喝，其实没人真尝过；网上转发也一样，声量大不等于事实真。</li>
+<li><strong>"追问激励"</strong>：像听推销时先问"他卖出这一单赚多少"，不是不信人，是把利益摆上桌再判断。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>AI 时代最值钱的不是会提问，而是会怀疑、会核对、知道谁负责。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Psychology Today《AI Reveals Uncomfortable Facts About Each of Us》2026-12-14 —— <a href="https://www.psychologytoday.com/us/blog/harnessing-hybrid-intelligence/202612/ai-reveals-uncomfortable-facts-about-each-of-us">https://www.psychologytoday.com/us/blog/harnessing-hybrid-intelligence/202612/ai-reveals-uncomfortable-facts-about-each-of-us</a></li>
+</ul>
+<div class="zg-head"><h3>3. 为什么临近截止反而能拼命：大脑把"费劲"改标成"值得"</h3><button type="button" class="zg-btn" data-story="2026-12-15-growth-3" data-title="3. 为什么临近截止反而能拼命：大脑把&quot;费劲&quot;改标成&quot;值得&quot;" data-section="growth" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>Fast Company 12 月 9 日（星期三）报道《Nature Communications》一项研究（伯明翰大学 Matthew Apps 团队）：4 个实验、125 名年轻健康参与者在费力程度不同的任务间选择；剩余工作越多、时间越少，越愿意选更费力的选项；目标一达成、压力解除，又回到躲避费力。疲劳感高的人对截止压力较不敏感。需要说明的是，实验是体力任务，不宜直接等同学习等脑力工作；拖延与长期压力升高有关。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"截止压力"</strong>：像手机电量只剩 5% 时你突然只开最必要的 App——不是你变自律了，是系统进入"保命模式"，把力气全砸在最要紧处。</li>
+<li><strong>"拖延"</strong>：靠截止日驱动等于天天把手机用到 5%，短期管用，长期伤电池也伤人。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>截止日能点火，但别把人生过成天天等火烧眉毛；自己设小截止，效果类似、代价小得多。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Fast Company《Why some people work best when it's down to the wire》2026-12-09 —— <a href="https://www.fastcompany.com/91651587/why-some-people-work-best-when-its-down-to-the-wire">https://www.fastcompany.com/91651587/why-some-people-work-best-when-its-down-to-the-wire</a></li>
+</ul>
+<hr />
+<h2>五、爱情/关系 💕</h2>
+<div class="zg-head"><h3>1. 跨文化恋爱为什么容易误会：不是不爱，是规则不同</h3><button type="button" class="zg-btn" data-story="2026-12-15-love-1" data-title="1. 跨文化恋爱为什么容易误会：不是不爱，是规则不同" data-section="love" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 14 日（星期一）《Personality and Social Psychology Review》发表"跨文化相互依存模型"（Intercultural Interdependence Model）：把相互依存理论与文化心理学结合，指出价值观、语言流利度等文化因素与日常不对等，会影响情侣如何理解冲突、如何从自利转向为关系着想、如何长期适应。研究者把文化差异视为关系的常态输入，而非例外。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"相互依存"</strong>：像两个人合租一间房——水电、作息、家务全连在一起，一个人的习惯就是另一个人的环境。</li>
+<li><strong>"跨文化不对等"</strong>：像合租室友一个习惯早睡、一个夜猫子：吵的表面是灯，底下是两套生活规则没对齐。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>跨文化关系里先对齐"规则说明书"，再谈谁对谁错，误会会少一半。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Personality and Social Psychology Review《The Intercultural Interdependence Model》2026-12-14 —— <a href="https://api.crossref.org/works/10.1177/10888683261510829">https://api.crossref.org/works/10.1177/10888683261510829</a></li>
+</ul>
+<div class="zg-head"><h3>2. 原谅本身不够：真正起作用的是"关系里的心理灵活"</h3><button type="button" class="zg-btn" data-story="2026-12-15-love-2" data-title="2. 原谅本身不够：真正起作用的是&quot;关系里的心理灵活&quot;" data-section="love" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 13 日（星期日）《The Family Journal》一项研究（554 名恋爱至少 6 个月者，结构方程模型）发现：宽恕倾向与关系质量的联系，是通过"关系特异性心理灵活性"传导的；加入该变量后，宽恕的直接联系不再显著，灵活性为完全中介；模型解释关系质量 50% 的方差。这属于关联证据，不证明训练灵活性对每对情侣都有效。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"心理灵活性"</strong>：像开车时方向盘能微调——路不平不硬扛、也不直接弃车，而是根据路面调整。</li>
+<li><strong>"完全中介"</strong>：只说"我原谅你"像嘴上松了刹车，手还死死攥着方向盘；能换位、能调整期待，车才真能往前走。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>原谅是态度，灵活是本事；关系变好靠的是后者天天在场。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>The Family Journal 研究报道《Forgiveness Linked to Better Relationships Through Psychological Flexibility, Study Finds》2026-12-14 —— <a href="https://www.coconops.com/2026/12/forgiveness-linked-to-better.html">https://www.coconops.com/2026/12/forgiveness-linked-to-better.html</a></li>
+</ul>
+<div class="zg-head"><h3>3. 女大学生恋爱幸福感：最连通的是"关系效能感"和"关系正念"</h3><button type="button" class="zg-btn" data-story="2026-12-15-love-3" data-title="3. 女大学生恋爱幸福感：最连通的是&quot;关系效能感&quot;和&quot;关系正念&quot;" data-section="love" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 10 日（星期四）《Personal Relationships》网络分析研究（816 名恋爱中女大学生，平均 19.65 岁）考察五种以伴侣为中心的关系优势：关系效能感、关系正念、伴侣感恩、伴侣宽恕、为伴侣祈祷。结果显示，关系效能感与关系正念的连通性最突出；前者与关系幸福感联系最强，后者与各幸福领域都有广泛联系。作者强调：幸福不只靠被支持，也靠自己建设性地投入。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"关系效能感"</strong>：像打双人游戏时相信"我们配合得来、难关过得去"，不是盲目自信，是有把握感。</li>
+<li><strong>"关系正念"</strong>：像吃饭不刷手机——人在对面，心也在对面，不一边听一边在脑子里排练反驳。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>被爱是运气，会爱是能力；相信能经营好、且人在心在，关系最稳。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Personal Relationships《Partner-Focused Relational Strengths and Flourishing Among Female College Students in Romantic Relationships: A Network Analysis》2026-12-10 —— <a href="https://onlinelibrary.wiley.com/doi/10.1111/pere.70114">https://onlinelibrary.wiley.com/doi/10.1111/pere.70114</a></li>
+</ul>
+<hr />
+<h2>六、绿色低碳能源 🌿</h2>
+<div class="zg-head"><h3>1. 印度光伏"有面板、缺电池片"：厂商请求延长进口中国电池片</h3><button type="button" class="zg-btn" data-story="2026-12-15-green-1" data-title="1. 印度光伏&quot;有面板、缺电池片&quot;：厂商请求延长进口中国电池片" data-section="green" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>路透社 12 月 14 日（星期一）报道，印度光伏组件厂商请求把原定 12 月 31 日阻断进口中国太阳能电池片的期限延长一年（至 2027 年 12 月 31 日），理由是本土电池片严重短缺。数据很说明问题：印度先进 TOPCon 组件产能约 135 吉瓦，电池片产能仅约 23.7 吉瓦，其中公开市场可供组件厂用的约 3.7 吉瓦；获批组件产能约 235 吉瓦，对应列入清单的电池片产能仅 49 吉瓦。本土组件强制使用已实行，电池片国产强制将于 6 月 1 日生效，部分项目获准用进口电池片至 12 月 31 日。印度以光伏支撑 2070 年净零目标。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"组件与电池片"</strong>：组件像一整块太阳能板"成品菜"，电池片是里面真正发电的"主料"；印度像开了很多餐馆（组装能力强），但主料要进口，突然断供就有灶没菜。</li>
+<li><strong>"吉瓦"</strong>：功率单位，1 吉瓦等于 100 万千瓦；产能数字越大，说明一年能造出的发电设备越多。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>能源自主不是喊口号，卡脖子的往往是产业链中间那一环。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Reuters《India solar module makers seek extension for imported cells, warn of severe shortage》2026-12-14 —— <a href="https://www.reuters.com/business/energy/india-solar-module-makers-seek-extension-imported-cells-warn-severe-shortage-2026-12-14/">https://www.reuters.com/business/energy/india-solar-module-makers-seek-extension-imported-cells-warn-severe-shortage-2026-12-14/</a></li>
+</ul>
+<div class="zg-head"><h3>2. 美国八州起诉联邦政府：11 亿美元"买断"海上风电租约惹争议</h3><button type="button" class="zg-btn" data-story="2026-12-15-green-2" data-title="2. 美国八州起诉联邦政府：11 亿美元&quot;买断&quot;海上风电租约惹争议" data-section="green" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>路透社 12 月 14 日（星期一）报道，纽约、新泽西等八个民主党主政州起诉特朗普政府，要求撤销 2026 年 8 月一项协议：联邦政府付 11 亿美元给德国 RWE 子公司，换其放弃长岛与新泽西海岸之间海域的海上风电租约。该项目原预计可供 100 多万户家庭用电，本处于早期阶段、原定 2030 年代投运。内政部称此类取消合法、自愿，符合美国能源政策与国家安全；RWE 已同意放弃纽约、路易斯安那、加州三处租约，2025 年起因政府阻挠已停美国项目。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"海上风电租约"</strong>：像在海里租下一块"地"盖风车农场，先付租金拿开发权；政府花 11 亿买回使用权，等于花钱让项目不建。</li>
+<li><strong>"起诉撤销"</strong>：州政府请法院判定协议无效，像合同签了又请法官说"这份不算"——清洁能源的命运常在法庭和预算表里决定。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>一边是政策转向，一边是州政府告联邦：花钱拆未来的电，到底值不值，法院说了算。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Reuters《Eight states sues Trump administration over deal to cancel offshore wind lease》2026-12-14 —— <a href="https://www.reuters.com/legal/litigation/eight-states-sues-trump-administration-over-deal-cancel-offshore-wind-lease-2026-12-14/">https://www.reuters.com/legal/litigation/eight-states-sues-trump-administration-over-deal-cancel-offshore-wind-lease-2026-12-14/</a></li>
+</ul>
+<div class="zg-head"><h3>3. 欧盟"欧洲制造"放宽：英国电动车、日韩零部件也可算数</h3><button type="button" class="zg-btn" data-story="2026-12-15-green-3" data-title="3. 欧盟&quot;欧洲制造&quot;放宽：英国电动车、日韩零部件也可算数" data-section="green" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>路透社 12 月 14 日（星期一）报道，欧洲议会三个委员会批准草案，为电动车等产品定本地含量规则，以决定其能否享受公共采购与扶持。文本规定：英国、挪威、瑞士等欧洲国家的电动车，以及日本、韩国的零部件可符合资格。法案还覆盖铝、水泥、钢铁及风机、电解槽、电动车等清洁技术产品。周一投票是议会立场，之后还要与欧盟各国政府谈判最终文本；成员国定于周三（12 月 16 日）表决共同立场。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"本地含量规则"</strong>：像食堂评"本地菜"——主料产地决定能不能进扶持名单；欧盟这次把"本地"从自家院子扩到友好邻居。</li>
+<li><strong>"电解槽"</strong>：用电流把水拆成氢气和氧气的设备，是绿氢的"生产车间"；把它列入扶持，说明氢能也在抢政策红利。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>绿色转型拼的不只是技术，还有"谁算自己人"的规则制定权。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Reuters《EU lawmakers back including British EVs, Asian auto parts as 'Made in Europe'》2026-12-14 —— <a href="https://www.reuters.com/business/eu-lawmakers-back-including-british-evs-asian-auto-parts-made-europe-2026-12-14/">https://www.reuters.com/business/eu-lawmakers-back-including-british-evs-asian-auto-parts-made-europe-2026-12-14/</a></li>
+</ul>
+<hr />
+<h2>七、国内要闻 🇨🇳</h2>
+<div class="zg-head"><h3>1. 武汉今明两天暴雪：今天最高 0℃，出门务必防滑保暖</h3><button type="button" class="zg-btn" data-story="2026-12-15-cn-1" data-title="1. 武汉今明两天暴雪：今天最高 0℃，出门务必防滑保暖" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>湖北省防办 12 月 14 日（星期一）提示：14 日晚起湖北迎来本轮低温冰冻雨雪最强时段；12 月 14 日 08 时至 15 日 08 时大到暴雪影响 91 个县市（含武汉全部 13 区、十堰多地），15 日 08 时至 16 日 08 时仍有 88 个县市受大到暴雪影响；全省大部大雪到暴雪、局地大暴雪，南部有冻雨或冰粒，最低气温 -5℃ 到 -1℃，偏北阵风 5 到 7 级，高速重点防范入口关闭、管制与中断，武汉周边城市道路易积雪结冰。武汉今天（12 月 15 日，星期二）全天大雪，最高 0℃、最低 -2℃，体感 -5℃ 到 -6℃；明天（12 月 16 日，星期三）上午阵雪、最高 1℃、最低 -3℃。预报称体感最冷在雪停后的 12 月 16 日至 17 日早晨，武汉北部山区最大积雪深度预计 5 到 10 厘米、北部山区可达 10 到 15 厘米（预报值，非实况）。Ricardo，羽绒服加防滑鞋、提前出门，骑车能免则免。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"冻雨"</strong>：雨落到地面瞬间结成一层透明冰壳，路面看着像湿的、踩上去像溜冰场，最阴险。</li>
+<li><strong>"暴雪预警"</strong>：看的是 24 小时降雪量，不是"雪花大小"；积雪压树、压线、封路，危害多来自重量和结冰，而非雪本身。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>今天到明天武汉是真·冰雪模式，保暖防滑就是头等大事，12 月 17 日清晨最冷也别大意。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>长江云-湖北网络广播电视台《最强暴雪时段来袭！湖北省防办发布最新防御风险提示》2026-12-14 —— <a href="https://news.hbtv.com.cn/p/4647314.html">https://news.hbtv.com.cn/p/4647314.html</a></li>
+<li>weather.com《Wuhan, CN Live Weather &amp; Forecast》2026-12-15 —— <a href="https://weather.com/cn/city/wuhan/hourbyhour">https://weather.com/cn/city/wuhan/hourbyhour</a></li>
+</ul>
+<div class="zg-head"><h3>2. 甘肃会宁 5.8 级地震后续：搜救基本结束，7,525 人已安置，余震风险仍在</h3><button type="button" class="zg-btn" data-story="2026-12-15-cn-2" data-title="2. 甘肃会宁 5.8 级地震后续：搜救基本结束，7,525 人已安置，余震风险仍在" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 14 日（星期一）05 时 13 分甘肃白银市会宁县发生 5.8 级地震，震源深度 10 公里（中国地震台网测定；USGS 定为 5.4 级）。截至 14 日发布会口径：甘肃 60 人遇难、124 人受伤，9,208 间房屋受损；宁夏另有 2 人遇难、5 人受伤，合计 62 死 129 伤。影响会宁 17 个乡镇 145 个村、约 23.89 万人；截至 14 日 14 时 30 分记录 78 次余震，专家提醒未来数日仍可能有 4 到 5 级余震。搜救基本结束：排查 1,020 户、3,075 间房，疏散 455 人、营救 73 人，近 3,400 名应急救援人员投入。安置方面，22 个临时安置点、10 个临时就餐点，2,180 户 7,525 人已安置；调拨活动板房 812 套、帐篷 1,530 顶、火炉 600 个等物资。道路已全部抢通，电力、通信基本恢复，中央自然灾害救灾资金已拨付 1 亿元。震区严寒，14 日约 -7℃、今天（12 月 15 日，星期二）预计低至 -15℃，风雪加大安置难度。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"余震"</strong>：像大钟被敲后嗡嗡的余响——主震释放了主要能量，但地层还在重新找平衡，接下来几天再晃几下很常见，所以危房不能急着回。</li>
+<li><strong>"浅源地震"</strong>：震源深度 10 公里属浅源，像在楼下跺脚，楼上感受比深处闷响更直接，破坏也更集中。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>搜救转入安置与医疗阶段，最要紧的是严寒里让 7,525 人有暖屋热饭，并防余震二次伤害。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>China Daily《Rescue work underway after 5.8-magnitude quake hits Northwest China》2026-12-14 —— <a href="https://www.chinadaily.com.cn/china/special_coverage/6b1f6d81e4b03ebf851a214e">https://www.chinadaily.com.cn/china/special_coverage/6b1f6d81e4b03ebf851a214e</a></li>
+<li>Channel News Asia（引新华社）《Earthquake kills 62, injures 129 in China's freezing northwest》2026-12-14 —— <a href="https://www.channelnewsasia.com/east-asia/dead-injured-earthquake-northwest-china-gansu-6713961">https://www.channelnewsasia.com/east-asia/dead-injured-earthquake-northwest-china-gansu-6713961</a></li>
+</ul>
+<div class="zg-head"><h3>3. 中央财办详解 2027 年经济工作：扩内需、就业优先，财政货币继续发力</h3><button type="button" class="zg-btn" data-story="2026-12-15-cn-3" data-title="3. 中央财办详解 2027 年经济工作：扩内需、就业优先，财政货币继续发力" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>新华社 12 月 14 日（星期一）发中央财办有关负责同志"十问十答"，解读 12 月 9 日至 10 日中央经济工作会议。预计 2026 年中国经济增长约 4.6%，人均 GDP 突破 10 万元，增速居全球主要经济体前列（2026 年目标 4.5% 到 5%）。2027 年将实施"积极有为"的宏观政策：财政政策"更加积极有效"，保持适当赤字、债务与支出强度，确保财政支出只增不减，加大对地方转移支付；货币政策连续第三年"适度宽松"，综合运用降准降息保持流动性充裕、融资成本低位；就业优先首次在财政、货币之后单独强调，扩内需与就业优先为两大优先战略；推进"十五五"109 项重大工程稳投资；加强 AI 治理、缓解 AI 对就业收入的影响；房地产新模式制度文件已全部出台，努力稳住房地产市场。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"财政政策"</strong>：像家里掌勺的决定"今年多买点菜还是省着点"——政府多花钱、多转移支付，就是往锅里加菜提振需求。</li>
+<li><strong>"降准降息"</strong>：降准像银行被要求锁在保险柜里的钱少一点，能贷出去的钱变多；降息像借钱的"租金"便宜了。适度宽松就是水龙头开大些，但不至于把屋子淹了。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>2027 年的主线是稳增长靠内需和就业，钱袋子（财政）和水龙头（货币）都继续帮衬，但更讲究花得有效。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>新华社《中央财办有关负责同志详解 2026 年中央经济工作会议精神》（香港商报转载）2026-12-14 —— <a href="https://www.hkcd.com/hkcdweb/content/2026/12/14/content_8790604.html">https://www.hkcd.com/hkcdweb/content/2026/12/14/content_8790604.html</a></li>
+<li>Xinhua《Economic Watch: China to expand domestic demand, strengthen employment-first policy in 2027: official》2026-12-14 —— <a href="https://english.news.cn/20261214/172c0c3577aa47a883627b12ec14fe33/c.html">https://english.news.cn/20261214/172c0c3577aa47a883627b12ec14fe33/c.html</a></li>
+</ul>
+<hr />
+<div class="zg-followup" data-story="2026-12-14-cn-1" hidden><p class="sec-label">📌 追更后续：甘肃会宁今晨发生 5.8 级地震，中国地震局启动三级应急响应 · <span class="zg-followup-date">你 12月14日 开始追更</span></p><p>后续（12月14日）：搜救基本结束，甘肃60死124伤、宁夏2死5伤，合计62死129伤，7,525人已安置，响应升至二级，中央安排1亿元救灾资金；震区严寒，未来数日仍可能有4到5级余震。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.channelnewsasia.com/east-asia/dead-injured-earthquake-northwest-china-gansu-6713961">Channel News Asia 2026-12-14</a></p></div><h2>八、GitHub 新技术 💻</h2>
+<div class="zg-head"><h3>1. rokartur/rscode：有人用 AI 花约 1 万美元，把 VS Code 整个重写成更轻的原生版</h3><button type="button" class="zg-btn" data-story="2026-12-15-gh-1" data-title="1. rokartur/rscode：有人用 AI 花约 1 万美元，把 VS Code 整个重写成更轻的原生版" data-section="gh" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>仓库：<a href="https://github.com/rokartur/rscode">https://github.com/rokartur/rscode</a></p>
+<p>RSCode 把 VS Code 1.150.0 用 Rust 语言重建为原生桌面应用：工作台、编辑器、服务都是 Rust，原有扩展不改就能跑，有 macOS、Linux、Windows 版，还故意去掉 AI 功能、遥测（偷偷回传使用数据）和远程隧道。作者称移植由 AI 智能体在 2026 年 11 月 23 日至 12 月 11 日、1,997 个会话完成，折合约 10,434 美元。它在 GhTrends 12 月 15 日（星期二）日榜（结算窗口 12 月 13 日）冲到第 1，单日新增约 3,871 星；12 月 13 日（星期日）发 v1.150.0.1 并带 Windows 安装包。提醒一句：省内存的跑分是作者自测，未经第三方复现，Windows 安装包也未签名，别把跑分当定论。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"原生应用"</strong>：VS Code 平时套着 Electron 这个"大外套"（本质塞了个浏览器）所以吃内存；原生版是照着原样、用更利落的料子重新缝了一件，口袋（扩展）还能照用。</li>
+<li><strong>"遥测"</strong>：软件偷偷回传使用数据的小报告；RSCode 把它剪掉，等于衣服上不再装定位器。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>以前给编辑器"瘦身"靠优化，现在有人直接用 AI 把整件衣服重缝了一遍，还冲上了趋势榜第一。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>GitHub 仓库 rokartur/rscode —— <a href="https://github.com/rokartur/rscode">https://github.com/rokartur/rscode</a></li>
+<li>GhTrends 日榜 2026-12-15 —— <a href="https://www.ghtrends.dev/daily/">https://www.ghtrends.dev/daily/</a></li>
+</ul>
+<div class="zg-head"><h3>2. heygen-com/hyperframes：写网页就能出视频，HeyGen 的开源 AI 剪辑器单日涨 2,731 星</h3><button type="button" class="zg-btn" data-story="2026-12-15-gh-2" data-title="2. heygen-com/hyperframes：写网页就能出视频，HeyGen 的开源 AI 剪辑器单日涨 2,731 星" data-section="gh" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>仓库：<a href="https://github.com/heygen-com/hyperframes">https://github.com/heygen-com/hyperframes</a></p>
+<p>HyperFrames 是 HeyGen 开源的 AI 视频编辑器：可剪自己素材、按描述生成、或复刻喜欢的视频并逐帧改（标题变大、节奏变快、换字幕只改那一处）；底层把 HTML/CSS/JavaScript、媒体和可拖动进度条的动画渲染成确定的 MP4。三种用法：浏览器 Studio（不用写代码）、桌面应用、或让 Claude Code、Codex、Cursor 等编程智能体调用。它在 12 月 14 日（星期一）趋势汇总第 1，单日新增约 2,731 星，总星数约 102,642，12 月 13 日（星期日）发 v0.10.41。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>"渲染"</strong>：把拼好的素材"压"成最终视频文件的过程，像把生面团烤成面包；渲染完，别人才能直接播放。</li>
+<li><strong>"逐帧改"</strong>：以前改 AI 视频像重做一整锅菜，咸了只能整锅倒掉；它把视频拆成"网页拼图"，字幕是便利贴、画面是照片，想改哪块揭哪块。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>AI 视频从"一锤子生成"走向"可编辑"，那种"就改个标题"的需求，终于有人认真解决了。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>GitHub 仓库 heygen-com/hyperframes —— <a href="https://github.com/heygen-com/hyperframes">https://github.com/heygen-com/hyperframes</a></li>
+<li>趋势汇总 2026-12-14 —— <a href="https://zdoc.app/en/trending">https://zdoc.app/en/trending</a></li>
+</ul>
+<hr />
+<h2>九、环球趣闻 🌍✨</h2>
+<h3>📘 Facebook · Joan Daily · 2026 年 12 月 14 日 09:47：外地游客眼里的武汉，黄鹤楼到老街巷弄</h3>
+<p>发帖人来武汉自由行，走访黄鹤楼、长江大桥和老街巷弄，吃了不少本地美食，感慨武汉既熟悉又陌生，旅行该按自己的步调感受一座城市；帖内附上下集 YouTube 链接。</p>
+<p>💡 推荐理由：Ricardo，这条是专门留给你的——别人大老远跑来夸你上学的城市，你天天路过黄鹤楼可能都懒得抬头，人家可是拍了上下集！看看外地人眼里的武汉和你眼里的差多少，说不定能挖到你没吃过的馆子，麻薯先替你馋了😋</p>
+<p>🔗 原链接：<a href="https://facebook.com/groups/1447406278865175/permalink/4732820370323733/">https://facebook.com/groups/1447406278865175/permalink/4732820370323733/</a></p>
+<h3>🎥 YouTube · @lifearoundtheworld-infotv · 2026 年 12 月 14 日：巴黎杜乐丽花园圣诞市集，卢浮宫边上的摩天轮</h3>
+<p>逛巴黎杜乐丽花园 La Magie de Noël 圣诞市集，里沃利街旁、离卢浮宫和协和广场几步路；可丽饼、华夫饼、烤栗子、热红酒、溜冰场和俯瞰巴黎的摩天轮，无摆拍、只有街头原声。</p>
+<p>💡 推荐理由：这不是旅游广告片，是"把耳朵贴在巴黎街上"的那种走法——烤栗子摊和旋转木马的音乐一起飘过来，适合你睡前当白噪音，顺便提前踩点：以后环游世界到巴黎，圣诞市集这站麻薯已经替你插旗了🎡</p>
+<p>🔗 原链接：<a href="https://www.youtube.com/watch?v=r71KWaMrRsA">https://www.youtube.com/watch?v=r71KWaMrRsA</a></p>
+<h3>🎥 YouTube · Silent Atlas Walks · 拍摄于 2026 年 12 月 13 日晚：波兰波兹南初雪，12 座巨型冰雕排成一条街</h3>
+<p>波兹南老市场广场迎来今冬第一场真雪，正赶上第 20 届波兹南冰雕节（12 月 11 日至 13 日）最后一晚；12 座来自波兰、捷克、立陶宛、菲律宾、美国、加拿大、西班牙团队的巨型冰雕排成小巷，还有旋转木马、溜冰场、巧克力水果和当地招牌圣马丁羊角包，雪一直下。</p>
+<p>💡 推荐理由：冰雕比赛冠军奖金 3,000 欧元，菲律宾团队拿的——热带国家的人跑到波兰雪地里雕冰还夺冠，这反差麻薯能笑一整天；而且字幕会告诉你每座冰雕是谁雕的，看的时候可以自己当评委，猜猜你选的和评委选的是不是同一个❄️</p>
+<p>🔗 原链接：<a href="https://www.youtube.com/watch?v=a1BBlYVUBKM">https://www.youtube.com/watch?v=a1BBlYVUBKM</a></p>
+<div class="vocabbox"><h2>📚 本期生词</h2>
+</div><div class="zg-panel"><p class="sec-label">👀 我的追更 · <span class="zg-count">正在追更：0 条</span></p><p class="zg-empty note">还没有追更的新闻。点每条新闻右上角的 ＋，就能追更它；有后续的那天，后续会出现在对应板块的最后一栏。</p><ul class="zg-list"></ul></div>
+<p class="note">简约版仅存档备查，每日推送仍为现在版（2026-10-28 定版）。</p>
+</div>
+<script>
+(function () {
+  var KEY = 'mashu_follow_v1';
+  var store = {};
+  try { store = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { store = {}; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+  function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function fmt(d) { var p = String(d || '').split('-'); if (p.length !== 3) return d || ''; return parseInt(p[1], 10) + '月' + parseInt(p[2], 10) + '日'; }
+  function toast(msg) {
+    var t = document.getElementById('zgToast');
+    if (!t) {
+      t = document.createElement('div');
+      t.id = 'zgToast';
+      t.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1c1a17;color:#f7f2e7;padding:10px 16px;border-radius:999px;font-size:14px;z-index:9999;box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:92vw;text-align:center;';
+      document.body.appendChild(t);
+    }
+    t.textContent = msg;
+    t.style.display = 'block';
+    clearTimeout(t._h);
+    t._h = setTimeout(function () { t.style.display = 'none'; }, 2600);
+  }
+  function render() {
+    var ids = Object.keys(store);
+    document.querySelectorAll('.zg-count').forEach(function (el) { el.textContent = '正在追更：' + ids.length + ' 条'; });
+    document.querySelectorAll('.zg-list').forEach(function (ul) {
+      ul.innerHTML = ids.map(function (id) {
+        var it = store[id] || {};
+        return '<li><span class="zg-list-title">' + esc(it.title || id) + '</span><span class="zg-list-date"> · ' + fmt(it.firstClicked) + ' 开始追更</span> <button type="button" class="zg-unfollow" data-story="' + esc(id) + '" aria-label="取消追更">×</button></li>';
+      }).join('');
+    });
+    document.querySelectorAll('.zg-empty').forEach(function (el) { el.style.display = ids.length ? 'none' : ''; });
+    document.querySelectorAll('.zg-btn').forEach(function (btn) {
+      var on = !!store[btn.getAttribute('data-story')];
+      btn.textContent = on ? '✓' : '+';
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    document.querySelectorAll('.zg-followup').forEach(function (slot) {
+      var it = store[slot.getAttribute('data-story')];
+      if (it) {
+        slot.hidden = false;
+        var d = slot.querySelector('.zg-followup-date');
+        if (d) d.textContent = '你 ' + fmt(it.firstClicked) + ' 开始追更';
+      } else {
+        slot.hidden = true;
+      }
+    });
+  }
+  function toggle(id, title, section) {
+    if (store[id]) { delete store[id]; toast('已取消追更'); }
+    else {
+      var now = new Date();
+      var ds = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+      store[id] = { title: title, section: section, firstClicked: ds };
+      toast('已加入追更，会留意它的后续');
+    }
+    save();
+    render();
+  }
+  if (!window.__mashuFollowBound) {
+    window.__mashuFollowBound = true;
+    document.addEventListener('click', function (e) {
+      var btn = e.target && e.target.closest ? e.target.closest('.zg-btn, .zg-unfollow') : null;
+      if (!btn) return;
+      var id = btn.getAttribute('data-story');
+      if (!id) return;
+      if (btn.classList.contains('zg-unfollow')) {
+        if (store[id]) { delete store[id]; save(); render(); toast('已取消追更'); }
+        return;
+      }
+      toggle(id, btn.getAttribute('data-title') || '', btn.getAttribute('data-section') || '');
+    });
+  }
+  render();
+})();
+</script></body>
+</html>
