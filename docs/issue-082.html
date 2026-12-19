@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《麻薯日报》第82期 · 2026-12-19</title>
+<style>
+/* 横向滚动根治（2026-11-17 与丰富版同修）：页面永不横向滚动，报纸居中 */
+html, body { overflow-x: hidden; }
+body { font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
+       margin: 0; line-height: 2.15; font-size: 17.5px; letter-spacing: 0.01em;
+       color: #1c1a17; background: #f0e8d5; }
+.sheet { max-width: 720px; width: 100%; box-sizing: border-box; margin: 0 auto; background: #fbf8f1;
+         padding: 36px 26px 56px; min-height: 100vh;
+         box-shadow: 0 0 28px rgba(60,45,20,.10); }
+p { margin: 0 0 1.5em; text-align: justify; text-indent: 2em; }
+h1 { font-size: 2em; line-height: 1.45; text-align: center; letter-spacing: 0.06em;
+     border-top: 5px solid #1c1a17; border-bottom: 6px double #1c1a17;
+     padding: 20px 8px 16px; margin: 4px 0 18px; }
+blockquote { text-align: center; color: #6b6257; font-size: 0.92em; margin: 0 0 6px; padding: 0; border: none; text-indent: 0; }
+h2 { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+     background: #1c1a17; color: #f7f2e7; font-size: 1.28em; letter-spacing: 0.06em;
+     padding: 10px 16px; margin-top: 3.2em; border-radius: 2px; line-height: 1.6; }
+h3 { font-size: 1.26em; line-height: 1.55; font-weight: 700;
+     margin-top: 3em; padding-top: 1.4em; border-top: 1px solid #d8d2c4; }
+a { color: #1757c2; text-decoration: underline; text-underline-offset: 3px; }
+a:visited { color: #6d4fc2; }
+ul li, ol li { margin: 20px 0; line-height: 2.0; }
+li > strong:first-child { color: #8a3324; }
+hr { border: none; border-top: 2px solid #1c1a17; margin: 2.6em 0; }
+.note { color: #6b6257; font-size: 0.92em; text-align: center; text-indent: 0; }
+.sec-label { text-indent: 0; margin: 0 0 12px; font-weight: 700; text-align: left; }
+/* 丰富版同款分块：名词解释金边卡片、一句话总结红边卡片、来源灰色虚线区 */
+.glossary { background: #f4efe0; border-left: 4px solid #b98a1c; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.glossary .sec-label { color: #7c5a10; }
+.glossary ul { margin: 6px 0 8px; }
+.glossary p, .glossary li { text-indent: 0; }
+.summary { background: #f6f1e3; border-left: 4px solid #8a3324; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.summary .sec-label { color: #8a3324; }
+.summary p { text-indent: 0; }
+.sources { border-top: 1px dashed #c9c2b2; padding: 18px 4px 4px; margin: 2em 0; }
+.sources .sec-label { color: #6b6257; font-size: 0.92em; }
+.sources ul { margin: 6px 0 8px; }
+.sources li { font-size: 0.88em; color: #6b6257; margin: 14px 0; line-height: 1.9; word-break: break-all; }
+.sources p, .sources li { text-indent: 0; }
+.vocabbox { background: #fdfcf8; border: 1px solid #e6dfc9; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.vocabbox p, .vocabbox li { text-indent: 0; }
+
+/* 追更（2026-11-09 Ricardo 批准，第 42 期起）：每条新闻右上角 ＋，点一下即追更 */
+.zg-head { position: relative; }
+.zg-head > h3 { padding-right: 56px; }
+button.zg-btn { position: absolute; right: 0; top: 1.4em; width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid #b98a1c; background: #fbf8f1; color: #7c5a10; font-size: 22px; line-height: 1; cursor: pointer; font-family: Georgia, "Songti SC", serif; padding: 0; }
+button.zg-btn.on { background: #b98a1c; color: #fff; }
+.zg-followup { background: #f4efe0; border-left: 4px solid #b98a1c; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.zg-followup .sec-label { color: #7c5a10; }
+.zg-followup p { text-indent: 0; }
+.zg-panel { background: #fdfcf8; border: 1px solid #e6dfc9; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.zg-panel .sec-label { color: #8a3324; }
+.zg-list { list-style: none; padding-left: 0; }
+.zg-list li { margin: 14px 0; line-height: 2.0; }
+.zg-list-date { color: #6b6257; font-size: 0.92em; }
+button.zg-unfollow { border: 1px solid #c9c2b2; background: transparent; border-radius: 50%; width: 26px; height: 26px; font-size: 16px; line-height: 1; cursor: pointer; color: #6b6257; padding: 0; }
+</style>
+</head>
+<body>
+<div class="sheet">
+<p class="note">简约版 · 2026-10-23 报纸版式重排（非第 025 期原件；无齿轮、无陀螺仪、无 v24 粉新闻框）</p>
+<h1>《麻薯日报》第 82 期 · 2026 年 12 月 19 日（星期六）</h1>
+<blockquote>
+<p>"In seed time learn, in harvest teach, in winter enjoy." —— William Blake（播种时学习，收获时传授，冬天里好好享受。——威廉·布莱克）</p>
+</blockquote>
+<p>Ricardo，早上好呀☀️今天是星期六，12 月 19 日，第 82 期《麻薯日报》送到——过去 24 小时最值得留意的三件事：日本央行加息至 1.5%、创 31 年新高，美股连涨第三天；日本通过 66.3 万亿日元五年防卫计划，乌克兰与欧盟六大入盟谈判集群全部开启；武汉今天小雪转多云、最高约 2℃、最低约 -3℃，上午降雪概率高、偏北风 3～4 级，积雪叠加路面易结冰。Ricardo 出门优先地铁公交，羽绒服围巾手套裹严实，远离屋檐坠冰，麻薯陪你💪</p>
+<hr />
+<h2>一、财经 💰</h2>
+<div class="zg-head"><h3>1. 日本央行加息至 1.5%，创 31 年新高，还暗示继续加</h3><button type="button" class="zg-btn" data-story="2026-12-19-fin-1" data-title="1. 日本央行加息至 1.5%，创 31 年新高，还暗示继续加" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 18 日（星期五），日本央行以 7 比 2 把政策利率上调 0.25 个百分点至 1.5%，是 1995 年以来最高，也是今年第三次加息。日本 11 月核心通胀升至 2.6%，高于 2% 目标；日元一度跌至四个月低位，行长植田和男强调汇率会影响物价与政策。加息后日元约报 161.15 日元兑 1 美元，仍很弱。日本长期近乎免费借钱的时代，正在一步步结束。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「政策利率」</strong>：央行给全社会借钱定的「批发租金」。它涨了，房贷、企业贷款的零售租金通常跟着涨，大家花钱就会更谨慎。</li>
+<li><strong>「核心通胀」</strong>：剔除食物、能源等忽上忽下价格后看的物价涨幅，像称体重时先脱掉厚外套，看的是真胖了还是衣服重。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>日本一边怕物价失控、一边怕日元太弱，只能把借钱的租金继续往上调。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Channel News Asia（转述 Reuters）2026-12-18 —— <a href="https://www.channelnewsasia.com/east-asia/bank-japan-hikes-interest-rates-31-year-high-6724716">https://www.channelnewsasia.com/east-asia/bank-japan-hikes-interest-rates-31-year-high-6724716</a></p></div>
+<div class="zg-head"><h3>2. 美股连涨第三天：标普 500 涨 1.5%，7.6 万亿美元期权同日到期</h3><button type="button" class="zg-btn" data-story="2026-12-19-fin-2" data-title="2. 美股连涨第三天：标普 500 涨 1.5%，7.6 万亿美元期权同日到期" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>这是第 81 期周四暴涨的后续新进展：12 月 18 日（星期五）美股再涨，标普 500 涨 1.5%、全板块收绿，本周累计涨超 3%；纳斯达克 100 涨 1.5%，本周涨约 5.8%。投资者忽略了美光令人失望的展望，继续买 AI 相关股票；美国 12 月消费者信心升至 10 个月高位。同日约 7.6 万亿美元期权到期，为史上最大。涨势很热，但 10 年期美债收益率仍在 4.99% 附近，借钱成本并未松动。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「期权到期」</strong>：一批「未来按约定价买卖」的合约同日结算，像全校团购券同一天过期，商家要集中备货，市场容易被买卖动作推着晃。</li>
+<li><strong>「国债收益率」</strong>：借钱给美国政府能拿的利息。收益率接近 5%，像无风险存款利息很高，股票就得涨得更努力才显得划算。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>AI 热情把美股连推三天，但高利率这根缰绳还紧紧攥在市场手里。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Bloomberg（经 Swissinfo 转载）2026-12-18 —— <a href="https://www.swissinfo.ch/eng/us-stocks-rally-on-ai-ebullience;-dollar-advances:-markets-wrap/92564074">https://www.swissinfo.ch/eng/us-stocks-rally-on-ai-ebullience;-dollar-advances:-markets-wrap/92564074</a></p></div>
+<div class="zg-head"><h3>3. 纽约联储主席威廉姆斯：AI 投资推高需求，利率可能还要更高</h3><button type="button" class="zg-btn" data-story="2026-12-19-fin-3" data-title="3. 纽约联储主席威廉姆斯：AI 投资推高需求，利率可能还要更高" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 18 日（星期五），纽约联储主席约翰·威廉姆斯在 CNBC 表示，美国通胀正从供给冲击转向需求冲击，部分来自激进的 AI 投资，因此利率可能需要比原本更高、政策更紧。他还把通胀回到 2% 的预期从 2028 年推迟到 2029 年。美联储 12 月 9 日刚把利率升至 4%–4.25%，官员预计明年再加 0.5 个百分点。AI 越热，央行反而越不敢放松。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「供给冲击 / 需求冲击」</strong>：供给冲击像菜市场突然没菜，价格被缺货推高；需求冲击像大家突然都抢着买菜，价格被抢购推高。后者用加息降温更管用。</li>
+<li><strong>「紧缩政策」</strong>：央行故意把借钱变贵、给经济踩刹车，像把空调温度调低，防止房间热过头。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>AI 投资太旺正在推高物价，美联储的刹车恐怕还得再踩一阵。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters 2026-12-18 —— <a href="https://www.reuters.com/business/finance/feds-williams-says-demand-driven-inflation-calls-tighter-monetary-policy-cnbc-2026-12-18/">https://www.reuters.com/business/finance/feds-williams-says-demand-driven-inflation-calls-tighter-monetary-policy-cnbc-2026-12-18/</a></p></div>
+<hr />
+<div class="zg-followup" data-story="2026-12-13-fin-2" hidden><p class="sec-label">📌 追更后续：G20 峰会前夜：中美贸易休战 1 月 10 日到期，市场盯着&quot;延不延长&quot; · <span class="zg-followup-date">你 12月13日 开始追更</span></p><p>后续（12月18日）：中美元首晚宴谈了芯片、伊朗与AI护栏，贸易休战是否延长仍未确认；美国贸易代表格里尔表示有信心延长、且偏好较短延期。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.japantimes.co.jp/news/2026/12/17/world/politics/china-trump-chips-xi-dinner/">Japan Times 2026-12-17</a>；<a href="https://www.newsgram.com/usa/2026/12/18/trump-xi-g20-meeting-projects-harmony-skirts-tough-issues">NewsGram 2026-12-18</a></p></div><h2>二、AI 🤖</h2>
+<div class="zg-head"><h3>1. OpenAI发布GPT-Live-1.2：ChatGPT语音第一次能边看边聊</h3><button type="button" class="zg-btn" data-story="2026-12-19-ai-1" data-title="1. OpenAI发布GPT-Live-1.2：ChatGPT语音第一次能边看边聊" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 18 日（星期五），OpenAI推出GPT-Live-1.2，成为Plus、Pro、Business和Enterprise用户语音模式的默认模型，手机上可开摄像头或共享屏幕，让它边听边说边看画面；免费和Go用户用轻量版Quip。新增15种声音，含普通话。开发者也可通过API接入。OpenAI提醒它仍可能漏看快速动作、看错小字。值得关注是因为语音助手从“打电话”变成“视频通话陪看”，更适合修东西、认路和无障碍陪护。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「全双工（full-duplex）」</strong>：像两个人面对面聊天，能同时听和说，不用像对讲机那样轮流按住说话。</li>
+<li><strong>「API」</strong>：像餐厅的点餐窗口，别的软件按规则“点单”，就能把这个能力装进自己的App。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>ChatGPT语音长出了眼睛，能陪你看着现实世界聊天了。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>TechCrunch 2026-12-18 —— <a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</a></li>
+</ul>
+<div class="zg-head"><h3>2. Google发布Gemini Helium：同价更快，专干大批量活</h3><button type="button" class="zg-btn" data-story="2026-12-19-ai-2" data-title="2. Google发布Gemini Helium：同价更快，专干大批量活" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 18 日（星期五），Google发布Gemini Helium，替代一个多月前上线的Hydrogen，面向大批量任务、并行子智能体和复杂日常工作。Google称它在默认思考档就能达到Hydrogen的最高智能分，输出token却少40%以上；价格不变，每百万输入token 1.50美元、输出7.50美元，上下文100万token，已进入Gemini应用、API、AI Studio和Antigravity。值得关注是因为AI竞争不只拼最聪明，也拼谁干活又快又省钱。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「token」</strong>：AI切分文字的小块，像把一句话拆成乐高颗粒，颗粒越多通常越贵、越慢。</li>
+<li><strong>「子智能体（subagent）」</strong>：像组长派出去查资料、改文件的小助手，多个一起干活，主模型负责统筹。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>Helium是Google给“量大活急”场景准备的快手模型。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>9to5Google 2026-12-18 —— <a href="https://9to5google.com/2026/12/18/gemini-helium/">https://9to5google.com/2026/12/18/gemini-helium/</a></li>
+</ul>
+<div class="zg-head"><h3>3. Anthropic拿出最高1亿美元，请科学家验证Claude的生物猜想</h3><button type="button" class="zg-btn" data-story="2026-12-19-ai-3" data-title="3. Anthropic拿出最高1亿美元，请科学家验证Claude的生物猜想" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>Anthropic公开Claude Conjectures目录：数千个Claude智能体分析公开基因组与蛋白质数据后，科学家筛选出数百条尚未经实验确认的生物学猜想，覆盖细菌、病毒、植物和动物；公司自有实验室称已有4条获得初步实验支持。Anthropic提供最高1亿美元资助，邀请高校和非营利研究者逐条做实验验证，2027年1月第一周开始评审。值得关注是因为AI开始不只回答问题，还主动提出值得花钱验证的新问题。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「猜想（conjecture）」</strong>：像侦探根据线索提出的嫌疑人名单，有证据指向，但没抓到现行就不能算定案。</li>
+<li><strong>「基因组」</strong>：一个生物全部遗传说明书，里面写着它如何生长和运转。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>Claude负责大胆猜，科学家负责用实验验真假。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Engadget 2026-12-18 —— <a href="https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/">https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/</a></li>
+</ul>
+<hr />
+<h2>三、国际事务 🌍</h2>
+<div class="zg-head"><h3>1. 日本通过 66.3 万亿日元五年防卫计划，2031 年军费或达 GDP 的 3%</h3><button type="button" class="zg-btn" data-story="2026-12-19-intl-1" data-title="1. 日本通过 66.3 万亿日元五年防卫计划，2031 年军费或达 GDP 的 3%" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 18 日（星期五），日本内阁批准修订国家安全保障战略等三份文件：2027 至 2031 财年防卫费达 66.3 万亿日元（约 4115 亿美元），为上一计划的 1.5 倍；加上其他部门相关支出约 90 万亿日元，2031 财年年度支出约 20 万亿日元、约占 GDP 的 3%。文件还提出在 2027 财年末前决定是否引进核动力潜艇，并准备 AI 与无人机战争。这是日本战后最大规模的军事扩张之一。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「GDP 占比」</strong>：军费占全国一年总收入的比例，像一个家庭把年收入的 3% 花在防盗门和保险上，比例越高，说明越舍得为安全花钱。</li>
+<li><strong>「核动力潜艇」</strong>：用核反应堆供电的潜艇，续航极长，像不用频繁充电的电动车；它不等于带核武器，但政治敏感度很高。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>日本提前改写安全战略，防卫预算五年大涨五成，地区军备节奏明显加快。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>The Asahi Shimbun 2026-12-18 —— <a href="https://www.asahi.com/ajw/articles/17145373">https://www.asahi.com/ajw/articles/17145373</a></p></div>
+<div class="zg-head"><h3>2. 乌克兰与欧盟六大谈判集群全部开启，法治改革成关键</h3><button type="button" class="zg-btn" data-story="2026-12-19-intl-2" data-title="2. 乌克兰与欧盟六大谈判集群全部开启，法治改革成关键" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 18 日（星期五），欧盟在布鲁塞尔正式开启与乌克兰最后两个入盟谈判集群，涉及农业、环境等议题，至此六大集群全部打开。欧盟扩大事务委员玛尔塔·科斯说，明年春天对乌克兰至关重要，下一步须在司法独立、反腐和基本权利上达标，才能在 2027 年开始关闭谈判章节。欧盟没有给出入盟时间表，入盟仍需全体成员国一致同意。战火未停，乌克兰的欧洲之路先在谈判桌上全线铺开。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「谈判集群 / 章节」</strong>：入盟要逐项对齐欧盟规则，像转学要补齐六大类课程；集群是课程组，章节是具体科目，全部修完才谈毕业。</li>
+<li><strong>「法治改革」</strong>：让法院独立判案、官员不能贪腐、公民权利有保障，像先把比赛规则和裁判弄公正，再谈加入联赛。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>乌克兰入盟谈判的六扇门都开了，但能不能走进去，取决于法治改革交不交得出答卷。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters 2026-12-18 —— <a href="https://www.reuters.com/world/rule-law-key-advancing-ukraines-eu-membership-talks-commissioner-says-2026-12-18/">https://www.reuters.com/world/rule-law-key-advancing-ukraines-eu-membership-talks-commissioner-says-2026-12-18/</a></p></div>
+<div class="zg-head"><h3>3. 八国外长柏林发声：要求霍尔木兹与曼德海峡自由通航</h3><button type="button" class="zg-btn" data-story="2026-12-19-intl-3" data-title="3. 八国外长柏林发声：要求霍尔木兹与曼德海峡自由通航" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>这是第 81 期油轮遇袭的新进展：12 月 18 日（星期五），德国、法国、英国、意大利、埃及、巴基斯坦、沙特阿拉伯和土耳其八国外长在柏林会晤，发表声明要求霍尔木兹海峡与曼德海峡实现自由、无阻、安全通航，呼吁伊朗停止袭击民用基础设施和商船。此前 24 小时中东至少 8 艘油轮遇袭，为战争以来单日最多。八国约定 2027 年初在埃及再聚。海峡堵一天，全球能源与食品价格就紧一天。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「自由通航」</strong>：各国商船能按国际法安全通过海峡，像公共马路不能被一家堵住收过路费，更不能对过往车辆动手。</li>
+<li><strong>「曼德海峡」</strong>：红海南端的窄门，连接印度洋与苏伊士运河航线；它和霍尔木兹一南一北，都是全球贸易的咽喉。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>欧洲与地区八国联手向封堵海峡说不，但声明之后还要看船能不能真的安全通过。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Arab News（With Reuters）2026-12-18 —— <a href="https://www.arabnews.com/world/eight-nations-including-saudi-arabia-call-for-freedom-of-navigation-in-hormuz-and-bab-al-mandeb-3016963">https://www.arabnews.com/world/eight-nations-including-saudi-arabia-call-for-freedom-of-navigation-in-hormuz-and-bab-al-mandeb-3016963</a></p></div>
+<hr />
+<div class="zg-followup" data-story="2026-12-12-intl-1" hidden><p class="sec-label">📌 追更后续：特朗普称普京同意乌克兰&quot;节日停火&quot;：12 月 31 日至 1 月 2 日、1 月 6 日至 8 日 · <span class="zg-followup-date">你 12月12日 开始追更</span></p><p>后续（12月18日）：泽连斯基确认三段停火自12月24日、12月31日和1月6日起，覆盖乌克兰全境及黑海水域；他提议延至1月8日之后，但称尚未收到俄方积极信号。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.ukrinform.net/rubric-polytics/4196821-zelensky-confirms-agreement-on-ceasefire-for-christmas-and-new-year-holidays.html">Ukrinform 2026-12-18</a>；<a href="https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/">Kyiv Independent 2026-12-18</a></p></div><div class="zg-followup" data-story="2026-12-17-intl-2" hidden><p class="sec-label">📌 追更后续：伊朗称霍尔木兹海峡 4 艘油轮起火，宣布「新阶段管控」 · <span class="zg-followup-date">你 12月17日 开始追更</span></p><p>后续（12月18日）：截至12月17日的24小时内海峡及周边至少8艘油轮受损，为本轮冲突单日最多，伊朗宣布航行管理进入「新阶段」；相关说法尚未获独立证实。</p><p class="zg-followup-src">🔗 来源：<a href="http://www.excite.co.jp/news/article/Global_news_asia_12371/">Reuters 经 Excite 2026-12-18</a></p></div><h2>四、个人成长 🌱</h2>
+<div class="zg-head"><h3>1. 睡不好，心理压力翻三倍：815名大学师生体检式调查敲警钟</h3><button type="button" class="zg-btn" data-story="2026-12-19-growth-1" data-title="1. 睡不好，心理压力翻三倍：815名大学师生体检式调查敲警钟" data-section="growth" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>俄罗斯 ITMO 大学对815名学生与教职工做了一次“健康大摸底”：61%有心理困扰、50%睡眠差、54%运动不足。最扎眼的是，睡不好的人出现心理困扰的几率约为睡得好者的3.1倍，不快乐的几率约3.2倍。研究提醒，大学正是终身习惯定型的阶段，睡眠不是熬夜赶工的零头，而是地基。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>心理困扰（psychological distress）</strong>——像手机后台开了太多程序，焦虑、疲惫、低落一起耗电，还没到“坏机”程度，但已经卡顿。</li>
+<li><strong>比值比（odds ratio）</strong>——比较两组“中招几率”的倍数，3.1就是约三倍多，不是说61%的人都因此生病。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>想提升状态，先把觉睡够，它比硬撑更像真正的自律。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>PLOS ONE，2026-12-18 —— <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364450">https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364450</a></li>
+</ul>
+<div class="zg-head"><h3>2. 定制小游戏练脑：年轻人老年人都变敏捷，效果能留几个月</h3><button type="button" class="zg-btn" data-story="2026-12-19-growth-2" data-title="2. 定制小游戏练脑：年轻人老年人都变敏捷，效果能留几个月" data-section="growth" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>西北师范大学团队让140名年轻与年长参与者玩专门设计的训练游戏，结果工作记忆、信息更新和抑制冲动反应都有改善，部分收益在训练结束后数月仍在。也就是说，大脑可塑性不只属于年轻人；关键不是随便刷游戏，而是任务要精准对准想练的能力，像健身房按肌群训练。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>工作记忆（working memory）</strong>——大脑的临时记事板，边听电话号码边拨号靠的就是它，容量小、易被打断。</li>
+<li><strong>执行功能（executive function）</strong>——大脑的“项目经理”，负责专注、切换任务、忍住不乱点。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>练脑和练肌肉一样，针对性训练比漫无目的刷屏有用。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>PsyPost（报道 Learning and Individual Differences 研究），2026-12-18 —— <a href="https://www.psypost.org/custom-video-games-improve-mental-sharpness-in-both-young-and-older-adults/">https://www.psypost.org/custom-video-games-improve-mental-sharpness-in-both-young-and-older-adults/</a></li>
+</ul>
+<div class="zg-head"><h3>3. 越认真越容易沉迷 ChatGPT？中国大学生研究：焦虑是中间那根线</h3><button type="button" class="zg-btn" data-story="2026-12-19-growth-3" data-title="3. 越认真越容易沉迷 ChatGPT？中国大学生研究：焦虑是中间那根线" data-section="growth" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>对180名中国大学生的三波追踪发现，尽责性本身与后来强迫性使用 ChatGPT 没有显著直接关系，但会经由学业焦虑间接关联：越想把事做完美、越怕落后，越可能反复求助 AI、不用就坐立不安。作者强调这不证明因果，真正要管的可能是焦虑，而不是简单没收工具。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>尽责性（conscientiousness）</strong>——做事有条理、守承诺、追求完成度的人格倾向，像自带待办清单。</li>
+<li><strong>强迫性使用（compulsive use）</strong>——明知耽误事还是停不下来，不用就烦躁，像忍不住刷短视频。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>AI 用得停不下来时，先看看是不是焦虑在推着你跑。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Frontiers in Psychology（经 Scienmag 报道），2026-12-18 —— <a href="https://scienmag.com/conscientiousness-academic-anxiety-and-compulsive-chatgpt-use-among-chinese-university-students-a-three-wave-prospective-study/">https://scienmag.com/conscientiousness-academic-anxiety-and-compulsive-chatgpt-use-among-chinese-university-students-a-three-wave-prospective-study/</a></li>
+</ul>
+<hr />
+<h2>五、爱情/关系 💗</h2>
+<div class="zg-head"><h3>1. 有孩子不会让日常更快乐，真正抬升心情的是伴侣关系</h3><button type="button" class="zg-btn" data-story="2026-12-19-love-1" data-title="1. 有孩子不会让日常更快乐，真正抬升心情的是伴侣关系" data-section="love" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>10个国家5,556名成年人的调查发现，把“有没有伴侣”算进去后，父母与非父母的日常快乐、悲伤和生活满意度几乎没差别；孩子带来的是短暂强烈的喜悦和更强的意义感，女性尤其明显。研究者说这不是劝人不生，而是别把伴侣带来的幸福错记在孩子头上。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>中性悖论（neutrality paradox）</strong>——孩子既带来高光时刻也带来疲惫琐碎，两边抵消，日常平均心情变化不大。</li>
+<li><strong>意义感（meaning in life）</strong>——觉得日子有分量、有方向，不等于每天都笑呵呵。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>长久的日常幸福，更像来自并肩的人，而非某个身份标签。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>PsyPost（报道 Evolutionary Psychology 研究），2026-12-18 —— <a href="https://www.psypost.org/psychology-says-having-kids-likely-wont-lift-your-everyday-mood-researchers-found-the-joy-arrives-differently/">https://www.psypost.org/psychology-says-having-kids-likely-wont-lift-your-everyday-mood-researchers-found-the-joy-arrives-differently/</a></li>
+</ul>
+<div class="zg-head"><h3>2. 2,900万人的“伴侣挤压”：越年轻一代，未婚男性越多</h3><button type="button" class="zg-btn" data-story="2026-12-19-love-2" data-title="2. 2,900万人的“伴侣挤压”：越年轻一代，未婚男性越多" data-section="love" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>维也纳大学学者分析11国逾2,900万人的普查记录发现，越晚出生的一代，到中年从未结婚的比例越高，且男性上升更快；即便把同居算上，差距仍在扩大。这一变化与女性受教育程度上升同步出现，但研究只能描述趋势，不能断定谁“导致”了谁，更不是反对女性读书工作。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>伴侣挤压（partnership squeeze）</strong>——婚恋市场上某类人明显更难找到伴侣，像热门餐厅座位有限、排队的人却越来越多。</li>
+<li><strong>出生队列（birth cohort）</strong>——同一年代出生的一群人，用来比较不同世代的人生轨迹。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>婚恋难不只是个人问题，背后有教育与经济结构的大潮。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>PsyPost（报道 Biodemography and Social Biology 研究），2026-12-18 —— <a href="https://www.psypost.org/study-of-29-million-people-points-to-a-growing-partnership-squeeze-for-men-across-the-western-world/">https://www.psypost.org/study-of-29-million-people-points-to-a-growing-partnership-squeeze-for-men-across-the-western-world/</a></li>
+</ul>
+<div class="zg-head"><h3>3. 童年常难过，长大恋爱更不顺？关键在现在过得好不好</h3><button type="button" class="zg-btn" data-story="2026-12-19-love-3" data-title="3. 童年常难过，长大恋爱更不顺？关键在现在过得好不好" data-section="love" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>英国217名18–25岁年轻人的调查显示，回忆中童年越悲伤，成年后恋爱满意度越低；最主要的桥梁是当下的心理幸福感——现在状态越差，关系越容易吃力。研究是同一时点自报、女性占82%，不能证明因果；好消息是，桥梁在“现在”，而现在是可以改变的。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>亚临床悲伤（subclinical sadness）</strong>——没达到抑郁诊断标准、却长期存在的难过，像小雨一直下、容易被大人一句“长大就好”带过。</li>
+<li><strong>情绪失调（emotional dysregulation）</strong>——情绪像音量旋钮失灵，一点小事就放大、久久降不下来。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>童年不是判决书，照顾好现在的自己，就是在修关系的地基。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>PsyPost（报道 The Journal of Psychology 研究），2026-12-17 —— <a href="https://www.coconops.com/2026/12/remembered-childhood-sadness-linked-to.html（注：PsyPost">https://www.coconops.com/2026/12/remembered-childhood-sadness-linked-to.html（注：PsyPost</a> 原文经检索确认12月17日发布，此链接为同日转载汇总页）</li>
+</ul>
+<hr />
+<h2>六、绿色低碳能源 🌿</h2>
+<div class="zg-head"><h3>1. IEA：全球可再生能源“三倍”目标可能拖到2032年</h3><button type="button" class="zg-btn" data-story="2026-12-19-green-1" data-title="1. IEA：全球可再生能源“三倍”目标可能拖到2032年" data-section="green" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>国际能源署 12 月 18 日（星期五）发布COP28承诺更新报告：191国2030年可再生能源目标合计约8300吉瓦，比去年统计少60多吉瓦；按现有政策主情景，2030年全球装机约9700吉瓦，仍低于三倍目标所需的约11000吉瓦，要到2032年前后才达标。加速情景下可提前到2031年。值得关注是因为光伏风电不缺技术，真正卡住的是电网接入、审批和融资。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「吉瓦（GW）」</strong>：衡量发电规模的大单位，1吉瓦大致能同时供几十万户家庭用电。</li>
+<li><strong>「国家自主贡献（NDC）」</strong>：各国自己交的减排作业，写明打算减多少、建多少清洁能源。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>清洁能源在猛涨，但离2030年翻三倍还差一口气。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>IEA 2026-12-18 —— <a href="https://www.iea.org/reports/cop28-tripling-renewable-capacity-pledge-2026-update">https://www.iea.org/reports/cop28-tripling-renewable-capacity-pledge-2026-update</a></li>
+</ul>
+<div class="zg-head"><h3>2. 英国暂停2030年后并网排队：先清“僵尸项目”再重排</h3><button type="button" class="zg-btn" data-story="2026-12-19-green-2" data-title="2. 英国暂停2030年后并网排队：先清“僵尸项目”再重排" data-section="green" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>英国政府 12 月 18 日（星期五）致信国家能源系统运营商等机构，要求立即停止发放Gate 2第二阶段并网许可，第一阶段不受影响。政府称改革已把并网队列从700多吉瓦砍到400吉瓦以下，但2030年后发电、储能和用电需求仍严重超额，需要重新排序，优先保障增长与能源安全的关键项目，2027年初公布改革时间表。值得关注是因为新能源建得快，却常常排不上电网这条“高速公路”。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「并网」</strong>：像新小区接通市政水电，风电场和光伏电站必须获准接入电网，电才能卖出去。</li>
+<li><strong>「僵尸项目」</strong>：占着排队位置却迟迟不建的项目，像占座不来的人，堵住后面真正要建的人。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>英国先暂停发号，准备把并网队伍重新排明白。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>GOV.UK 2026-12-18 —— <a href="https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset/open-letter-on-connections-reform-gate-2-phase-2-reset">https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset/open-letter-on-connections-reform-gate-2-phase-2-reset</a></li>
+</ul>
+<div class="zg-head"><h3>3. 美国参议院通过农业法案，农村光伏补贴“复活”</h3><button type="button" class="zg-btn" data-story="2026-12-19-green-3" data-title="3. 美国参议院通过农业法案，农村光伏补贴“复活”" data-section="green" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>美国参议院 12 月 18 日（星期五）以88票对9票通过2026年农业法案，送交总统签署。法案宣布农业部10月收紧农村能源计划REAP的规则无效，要求60天内恢复大体如2024年的版本，并禁止按可再生能源类型歧视项目；此前农田光伏基本被挡在补贴门外。值得关注是因为它说明即便联邦政策风向摇摆，农村光伏和储能仍有跨党派支持，农户装光伏的账可能重新算得过来。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「REAP」</strong>：美国农业部给农户和农村小企业装光伏、储能等项目的补贴与贷款担保计划，像给农村新能源发“助跑金”。</li>
+<li><strong>「贷款担保」</strong>：政府替借款人向银行打招呼“他还不上我兜底一部分”，银行就更敢放贷。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>美国国会出手，把农村光伏的补贴门重新打开。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Canary Media 2026-12-18 —— <a href="https://www.canarymedia.com/articles/food-and-farms/farm-bill-restores-rural-energy-for-america-program">https://www.canarymedia.com/articles/food-and-farms/farm-bill-restores-rural-energy-for-america-program</a></li>
+</ul>
+<hr />
+<h2>七、国内要闻 🇨🇳</h2>
+<div class="zg-head"><h3>1. 中央农村工作会议部署 2027 年“三农”：保粮食、促增收、守耕地</h3><button type="button" class="zg-btn" data-story="2026-12-19-cn-1" data-title="1. 中央农村工作会议部署 2027 年“三农”：保粮食、促增收、守耕地" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>中央农村工作会议 12 月 17 日至 18 日（星期四至星期五）在北京召开，部署 2027 年“三农”工作。会议要求抓好粮食等重要农产品稳产保供、保证高标准农田质量、增强防灾减灾能力，巩固拓展脱贫攻坚成果，多渠道促进农民稳定增收，严守 18 亿亩耕地红线，并解决农村改厕、垃圾围村等短板。李强出席并讲话。对普通人来说，这关系到饭碗稳不稳、菜价稳不稳和农民钱包鼓不鼓。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「三农」</strong>：农业、农村、农民三件事的合称，像种地、村子和种地的人要一起照顾，缺一个都不行。</li>
+<li><strong>「高标准农田」</strong>：路、水、电配套齐全、旱涝保收的好田，像给农田装上水管和排水沟，不再完全看天吃饭。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>明年“三农”主线很清楚：粮食保供、农民增收、耕地一寸不让。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>新华社（经中国政府网 / 生态环境部转载）2026-12-18 —— <a href="http://www.mee.gov.cn/ywdt/szyw/202612/t20261218_1190227.shtml">http://www.mee.gov.cn/ywdt/szyw/202612/t20261218_1190227.shtml</a></p></div>
+<div class="zg-head"><h3>2. 快手“幽灵外卖”被罚 4.17 亿元：3740 家问题店铺，暂停新增 3 个月</h3><button type="button" class="zg-btn" data-story="2026-12-19-cn-2" data-title="2. 快手“幽灵外卖”被罚 4.17 亿元：3740 家问题店铺，暂停新增 3 个月" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>国家市场监督管理总局 12 月 17 日（星期四）通报、12 月 18 日（星期五）央视新闻详解：快手平台对 3740 家入网餐饮店铺未依法履行资质审查义务，相关店铺违法经营额 638.24 万元。调查发现 10 家网店共用一个出餐点、部分店铺上传空白图片或伪造证照也能上线。快手被罚没 4.17 亿元、暂停新增网络餐饮外卖店铺 3 个月，法定代表人和食品安全总监合计被罚 327.29 万元。快手回应诚恳接受、坚决整改。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「幽灵外卖」</strong>：网上有店、线下查无此店的外卖，像地图上标着餐馆，走到跟前却是一堵墙，出了问题找不到人负责。</li>
+<li><strong>「罚没款」</strong>：罚款加没收违法所得，像既要交罚单、又要把违规赚的钱吐出来，双重挨罚。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>平台不能只收流量红利不把食品安全关，这张 4.17 亿元罚单是给全行业的警钟。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>央视新闻（经搜狐转载）2026-12-18 —— <a href="https://www.sohu.com/a/1116506785_121347613">https://www.sohu.com/a/1116506785_121347613</a></p></div>
+<div class="zg-head"><h3>3. 全国用电负荷连创冬季新高，最高 14.64 亿千瓦，电煤可用 28 天</h3><button type="button" class="zg-btn" data-story="2026-12-19-cn-3" data-title="3. 全国用电负荷连创冬季新高，最高 14.64 亿千瓦，电煤可用 28 天" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>国家发展改革委 12 月 17 日（星期四）消息、12 月 18 日（星期五）见报：受超强厄尔尼诺带来的寒潮影响，12 月 15 日至 16 日全国用电负荷连创冬季历史新高，最高达 14.64 亿千瓦，比上个冬季极值高 3100 万千瓦；供暖季以来西北区域电网和 9 个省级电网负荷合计 41 次创历史新高。全国统调电厂存煤保持 2.1 亿吨以上、可用 28 天。国家能源局称各地电力供应平稳有序。天气越冷，电网这根弦绷得越紧。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「用电负荷」</strong>：同一时刻全国正在用的电量总和，像全城水龙头同时开到多大；负荷创新高，说明取暖和生产一起在抢电。</li>
+<li><strong>「厄尔尼诺」</strong>：太平洋海水异常变暖引发的全球天气连锁反应，像大海发了低烧，远处大陆的冷暖雨雪都会跟着乱套。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>寒潮把全国用电推上冬季历史峰值，目前靠充足存煤和调度保供稳住。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>新华财经（经新浪财经转载）2026-12-17 —— <a href="https://finance.sina.cn/2026-12-17/detail-inkenfcw6821770.d.html">https://finance.sina.cn/2026-12-17/detail-inkenfcw6821770.d.html</a></li>
+<li>国家能源局 2026-12-18 —— <a href="http://www.nea.gov.cn/20261218/b0c0efbfcb9245a3820666a96811d3c3/c.html">http://www.nea.gov.cn/20261218/b0c0efbfcb9245a3820666a96811d3c3/c.html</a></li>
+</ul>
+<hr />
+<div class="zg-followup" data-story="2026-12-14-cn-1" hidden><p class="sec-label">📌 追更后续：甘肃会宁今晨发生 5.8 级地震，中国地震局启动三级应急响应 · <span class="zg-followup-date">你 12月14日 开始追更</span></p><p>后续（12月18日）：柳家岔村板房增至200间、首批35户68人入住，谢家岔村103间板房建成，县道333线恢复双向通行，保险赔付已超2000万元。</p><p class="zg-followup-src">🔗 来源：<a href="http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261218_3334964.shtml">央视网经中国经济网 2026-12-18</a></p></div><div class="zg-followup" data-story="2026-12-17-cn-2" hidden><p class="sec-label">📌 追更后续：湖北暴雪刚歇、明晚又来：武汉积雪 10–16 厘米，AI 帮忙保供保畅 · <span class="zg-followup-date">你 12月17日 开始追更</span></p><p>后续（12月18日）：湖北省气象台发布暴雪黄色预警，18日晚至19日上午降雪最强，武汉最大积雪深度5～10厘米，19日夜间起转多云或晴但低温持续。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.wuhan.gov.cn/ztzl/24zt/csrl/202612/t20261218_2896736.shtml">武汉市政府网 2026-12-18</a></p></div><h2>八、GitHub 新技术 🐙</h2>
+<div class="zg-head"><h3>1. walidboulanouar/freefall：说句话，电脑自己点</h3><button type="button" class="zg-btn" data-story="2026-12-19-gh-1" data-title="1. walidboulanouar/freefall：说句话，电脑自己点" data-section="gh" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>仓库：<a href="https://github.com/walidboulanouar/freefall">https://github.com/walidboulanouar/freefall</a> 。Freefall是开源的语音加屏幕智能体，主打macOS，Windows和Linux为预览版；你说话时它看着屏幕、边听边开始点击打字，可接OpenAI、Anthropic、Gemini等模型，也能跑本地模型。12 月 18 日（星期五）它登上GitHub趋势前列，单日新增数千星。为什么火：OpenAI刚推出闭源的Skydive，它立刻给出免费可自托管的替代品，还带先演练不真点的干跑模式，让人敢试。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「智能体（agent）」</strong>：不只会聊天、还能动手干活的AI，像能听懂吩咐自己去订票跑腿的助理。</li>
+<li><strong>「干跑（dry run）」</strong>：像彩排，先把每一步演给你看、指出会点哪里，但不真的下手。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>Freefall把“动嘴指挥电脑”做成了人人可装的开源版。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>GitHub仓库页 2026-12-18 —— <a href="https://github.com/walidboulanouar/freefall">https://github.com/walidboulanouar/freefall</a></li>
+</ul>
+<div class="zg-head"><h3>2. google-gemini/gemini-skills：给编程AI发最新版说明书</h3><button type="button" class="zg-btn" data-story="2026-12-19-gh-2" data-title="2. google-gemini/gemini-skills：给编程AI发最新版说明书" data-section="gh" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>仓库：<a href="https://github.com/google-gemini/gemini-skills">https://github.com/google-gemini/gemini-skills</a> 。这是Gemini团队维护的技能包集合，12 月 18 日（星期五）新进GitHub趋势榜；里面有6个技能，覆盖Gemini API开发、命令行调用、向量检索、实时音视频等，编程智能体加载后能拿到最新模型名和写法，少写过时代码。Google称加了技能后，智能体写对API代码的比例明显提升。为什么火：模型更新太快，开发者怕AI凭旧记忆瞎写，这种官方“小抄”正好解渴。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「技能包（skills）」</strong>：给AI的岗位手册，遇到对应任务就翻开照做，像新员工入职时发的流程卡。</li>
+<li><strong>「SDK」</strong>：官方工具箱，里面有现成零件和说明书，开发者不用从零造轮子。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>gemini-skills让编程AI先看新说明书，再动手写代码。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<h2>- GitHub仓库页 2026-12-18 —— <a href="https://github.com/google-gemini/gemini-skills">https://github.com/google-gemini/gemini-skills</a></h2>
+<h2>九、环球趣闻 🌏</h2>
+<h3>🎥 YouTube · Nocturne Edinburgh · 2026年12月18日前后发布（12月11日拍摄）：爱丁堡圣诞市集4K漫步</h3>
+<p>无旁白的2.84公里散步：从乐高拼的爱丁堡城堡、尼斯湖水怪和风笛手，到王子街花园市集、旋转木马、巨型雪球，最后在城堡下的罗斯喷泉遇见圣诞老人，路上还有好几只“好狗狗”。</p>
+<p>💡 推荐理由：麻薯私心最爱开头那幅乐高城堡——苏格兰把自家地标和水怪一起拼出来，认真又有点皮；全程只有真实街声，适合当写作业背景音，假装自己在城堡脚下喝热可可。</p>
+<p>🔗 原链接：<a href="https://www.youtube.com/watch?v=jbOfYa4ABQ4">https://www.youtube.com/watch?v=jbOfYa4ABQ4</a></p>
+<h3>🎥 YouTube · The Flying Dutchman · 2026年12月18日前后发布（12月16日拍摄）：法国米卢斯圣诞市集夜游</h3>
+<p>博主把阿尔萨斯小城米卢斯评为自己“法国第一”圣诞市集：夜幕下历史建筑被灯光勾边，木屋摊位、旋转木马和圣诞树挤满老城，3℃的晚风里全是节日小吃与装饰。</p>
+<p>💡 推荐理由：巴黎去腻了？这座小城像把圣诞贺卡做成了实景，灯光密度高得离谱，麻薯怀疑电费单比市集本身还壮观——但画面真的治愈，适合睡前云逛。</p>
+<p>🔗 原链接：<a href="https://www.youtube.com/watch?v=A-uYDvujdC0">https://www.youtube.com/watch?v=A-uYDvujdC0</a></p>
+<h3>🎥 YouTube · Marvel（官方片段）· 2026年12月18日：复仇者联盟大战X战警片段</h3>
+<p>《复仇者联盟：毁灭日》上映日放出的官方片段，标题直接点明复仇者与X战警交锋；简介称三组来自不同宇宙的英雄被推向致命碰撞，共同面对前所未有的生存威胁。</p>
+<p>💡 推荐理由：Ricardo 的漫威雷达该响了——美队、雷神、毁灭博士同框已经够热闹，还要加上X战警，这哪是打架，这是把整个漫威宇宙塞进一口锅里炖，麻薯先替爆米花捏把汗。</p>
+<p>🔗 原链接：<a href="https://www.youtube.com/watch?v=gEXW8krhsBY">https://www.youtube.com/watch?v=gEXW8krhsBY</a></p>
+<hr />
+<p>Ricardo，今天就到这里啦🌸雪天路滑，出门慢一点、裹严一点，今晚早点回宿舍。明天见，麻薯一直陪你💗</p>
+<div class="vocabbox"><h2>📚 本期生词</h2>
+</div><div class="zg-panel"><p class="sec-label">👀 我的追更 · <span class="zg-count">正在追更：0 条</span></p><p class="zg-empty note">还没有追更的新闻。点每条新闻右上角的 ＋，就能追更它；有后续的那天，后续会出现在对应板块的最后一栏。</p><ul class="zg-list"></ul></div>
+<p class="note">简约版仅存档备查，每日推送仍为现在版（2026-10-28 定版）。</p>
+</div>
+<script>
+(function () {
+  var KEY = 'mashu_follow_v1';
+  var store = {};
+  try { store = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { store = {}; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+  function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function fmt(d) { var p = String(d || '').split('-'); if (p.length !== 3) return d || ''; return parseInt(p[1], 10) + '月' + parseInt(p[2], 10) + '日'; }
+  function toast(msg) {
+    var t = document.getElementById('zgToast');
+    if (!t) {
+      t = document.createElement('div');
+      t.id = 'zgToast';
+      t.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1c1a17;color:#f7f2e7;padding:10px 16px;border-radius:999px;font-size:14px;z-index:9999;box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:92vw;text-align:center;';
+      document.body.appendChild(t);
+    }
+    t.textContent = msg;
+    t.style.display = 'block';
+    clearTimeout(t._h);
+    t._h = setTimeout(function () { t.style.display = 'none'; }, 2600);
+  }
+  function render() {
+    var ids = Object.keys(store);
+    document.querySelectorAll('.zg-count').forEach(function (el) { el.textContent = '正在追更：' + ids.length + ' 条'; });
+    document.querySelectorAll('.zg-list').forEach(function (ul) {
+      ul.innerHTML = ids.map(function (id) {
+        var it = store[id] || {};
+        return '<li><span class="zg-list-title">' + esc(it.title || id) + '</span><span class="zg-list-date"> · ' + fmt(it.firstClicked) + ' 开始追更</span> <button type="button" class="zg-unfollow" data-story="' + esc(id) + '" aria-label="取消追更">×</button></li>';
+      }).join('');
+    });
+    document.querySelectorAll('.zg-empty').forEach(function (el) { el.style.display = ids.length ? 'none' : ''; });
+    document.querySelectorAll('.zg-btn').forEach(function (btn) {
+      var on = !!store[btn.getAttribute('data-story')];
+      btn.textContent = on ? '✓' : '+';
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    document.querySelectorAll('.zg-followup').forEach(function (slot) {
+      var it = store[slot.getAttribute('data-story')];
+      if (it) {
+        slot.hidden = false;
+        var d = slot.querySelector('.zg-followup-date');
+        if (d) d.textContent = '你 ' + fmt(it.firstClicked) + ' 开始追更';
+      } else {
+        slot.hidden = true;
+      }
+    });
+  }
+  function toggle(id, title, section) {
+    if (store[id]) { delete store[id]; toast('已取消追更'); }
+    else {
+      var now = new Date();
+      var ds = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+      store[id] = { title: title, section: section, firstClicked: ds };
+      toast('已加入追更，会留意它的后续');
+    }
+    save();
+    render();
+  }
+  if (!window.__mashuFollowBound) {
+    window.__mashuFollowBound = true;
+    document.addEventListener('click', function (e) {
+      var btn = e.target && e.target.closest ? e.target.closest('.zg-btn, .zg-unfollow') : null;
+      if (!btn) return;
+      var id = btn.getAttribute('data-story');
+      if (!id) return;
+      if (btn.classList.contains('zg-unfollow')) {
+        if (store[id]) { delete store[id]; save(); render(); toast('已取消追更'); }
+        return;
+      }
+      toggle(id, btn.getAttribute('data-title') || '', btn.getAttribute('data-section') || '');
+    });
+  }
+  render();
+})();
+</script></body>
+</html>
