@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《麻薯日报》第83期 · 2026-12-20</title>
+<style>
+/* 横向滚动根治（2026-11-17 与丰富版同修）：页面永不横向滚动，报纸居中 */
+html, body { overflow-x: hidden; }
+body { font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
+       margin: 0; line-height: 2.15; font-size: 17.5px; letter-spacing: 0.01em;
+       color: #1c1a17; background: #f0e8d5; }
+.sheet { max-width: 720px; width: 100%; box-sizing: border-box; margin: 0 auto; background: #fbf8f1;
+         padding: 36px 26px 56px; min-height: 100vh;
+         box-shadow: 0 0 28px rgba(60,45,20,.10); }
+p { margin: 0 0 1.5em; text-align: justify; text-indent: 2em; }
+h1 { font-size: 2em; line-height: 1.45; text-align: center; letter-spacing: 0.06em;
+     border-top: 5px solid #1c1a17; border-bottom: 6px double #1c1a17;
+     padding: 20px 8px 16px; margin: 4px 0 18px; }
+blockquote { text-align: center; color: #6b6257; font-size: 0.92em; margin: 0 0 6px; padding: 0; border: none; text-indent: 0; }
+h2 { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+     background: #1c1a17; color: #f7f2e7; font-size: 1.28em; letter-spacing: 0.06em;
+     padding: 10px 16px; margin-top: 3.2em; border-radius: 2px; line-height: 1.6; }
+h3 { font-size: 1.26em; line-height: 1.55; font-weight: 700;
+     margin-top: 3em; padding-top: 1.4em; border-top: 1px solid #d8d2c4; }
+a { color: #1757c2; text-decoration: underline; text-underline-offset: 3px; }
+a:visited { color: #6d4fc2; }
+ul li, ol li { margin: 20px 0; line-height: 2.0; }
+li > strong:first-child { color: #8a3324; }
+hr { border: none; border-top: 2px solid #1c1a17; margin: 2.6em 0; }
+.note { color: #6b6257; font-size: 0.92em; text-align: center; text-indent: 0; }
+.sec-label { text-indent: 0; margin: 0 0 12px; font-weight: 700; text-align: left; }
+/* 丰富版同款分块：名词解释金边卡片、一句话总结红边卡片、来源灰色虚线区 */
+.glossary { background: #f4efe0; border-left: 4px solid #b98a1c; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.glossary .sec-label { color: #7c5a10; }
+.glossary ul { margin: 6px 0 8px; }
+.glossary p, .glossary li { text-indent: 0; }
+.summary { background: #f6f1e3; border-left: 4px solid #8a3324; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.summary .sec-label { color: #8a3324; }
+.summary p { text-indent: 0; }
+.sources { border-top: 1px dashed #c9c2b2; padding: 18px 4px 4px; margin: 2em 0; }
+.sources .sec-label { color: #6b6257; font-size: 0.92em; }
+.sources ul { margin: 6px 0 8px; }
+.sources li { font-size: 0.88em; color: #6b6257; margin: 14px 0; line-height: 1.9; word-break: break-all; }
+.sources p, .sources li { text-indent: 0; }
+.vocabbox { background: #fdfcf8; border: 1px solid #e6dfc9; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.vocabbox p, .vocabbox li { text-indent: 0; }
+
+/* 追更（2026-11-09 Ricardo 批准，第 42 期起）：每条新闻右上角 ＋，点一下即追更 */
+.zg-head { position: relative; }
+.zg-head > h3 { padding-right: 56px; }
+button.zg-btn { position: absolute; right: 0; top: 1.4em; width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid #b98a1c; background: #fbf8f1; color: #7c5a10; font-size: 22px; line-height: 1; cursor: pointer; font-family: Georgia, "Songti SC", serif; padding: 0; }
+button.zg-btn.on { background: #b98a1c; color: #fff; }
+.zg-followup { background: #f4efe0; border-left: 4px solid #b98a1c; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.zg-followup .sec-label { color: #7c5a10; }
+.zg-followup p { text-indent: 0; }
+.zg-panel { background: #fdfcf8; border: 1px solid #e6dfc9; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.zg-panel .sec-label { color: #8a3324; }
+.zg-list { list-style: none; padding-left: 0; }
+.zg-list li { margin: 14px 0; line-height: 2.0; }
+.zg-list-date { color: #6b6257; font-size: 0.92em; }
+button.zg-unfollow { border: 1px solid #c9c2b2; background: transparent; border-radius: 50%; width: 26px; height: 26px; font-size: 16px; line-height: 1; cursor: pointer; color: #6b6257; padding: 0; }
+</style>
+</head>
+<body>
+<div class="sheet">
+<p class="note">简约版 · 2026-10-23 报纸版式重排（非第 025 期原件；无齿轮、无陀螺仪、无 v24 粉新闻框）</p>
+<h1>《麻薯日报》第 83 期 · 2026 年 12 月 20 日（星期日）</h1>
+<blockquote>
+<p>"An early-morning walk is a blessing for the whole day." —— Henry David Thoreau（清晨散步，是给一整天的祝福。——亨利·戴维·梭罗）</p>
+</blockquote>
+<p>Ricardo，早上好呀☀️今天是星期日，12 月 20 日，第 83 期《麻薯日报》送到——过去 24 小时最值得留意的三件事：Anthropic 明天（12 月 21 日，星期一）正式进入纳斯达克 100，指数基金约 190 亿美元被动买盘待入场；黑海与红海两条航运线同日告急，罗马尼亚指俄罗斯无人机袭击三艘商船、胡塞武装威胁沙特红海港口；国内 347 万人考研进入第二天，C919 新开上海浦东—澳门航线。武汉今天晴、最高约 6℃、最低约 -3℃，空气质量偏差（AQI 约 157），今晚到明晨还会更冷。Ricardo 出门裹严实、戴口罩，桥面高架小心结冰，麻薯陪你💪</p>
+<hr />
+<h2>一、财经 💰</h2>
+<div class="zg-head"><h3>1. 哥伦比亚国会深夜通过“缩水版”财政改革，规模只有原计划约一半</h3><button type="button" class="zg-btn" data-story="2026-12-20-fin-1" data-title="1. 哥伦比亚国会深夜通过“缩水版”财政改革，规模只有原计划约一半" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 18 日深夜至 19 日（星期六），哥伦比亚国会批准财政改革：预计带来约 50 万亿比索（约 145 亿美元）的支出削减加税收增加，相当于 2027 年 GDP 的约 2.3%，只有政府原先所求的一半。参议院 53 票对 24 票、众议院 102 票对 40 票通过，最大企业临时加征 5 个百分点所得税、税率最高升至 40%。财政部长此前称 2026 年财政赤字将超过 GDP 的 7.6%，不调整的话 2027 年预计达 9.4%；独立财政规则委员会估计公共债务 2030 年达 GDP 的 81.8%，警告缩水版不足以保证债务可持续。改革还关系到哥伦比亚争取 IMF 融资额度，穆迪本月初已警告其 Baa3 评级下行压力增加。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「财政赤字」</strong>：政府一年花的钱比收的钱多出的窟窿，像家里月月透支信用卡；窟窿占收入比例越大，借钱的利息就越贵。</li>
+<li><strong>「评级下行压力」</strong>：像学生的信用分被老师盯上，随时可能降档；国家评级一降，借钱成本立刻上升。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>哥伦比亚把改革砍半先过关，但债务这道题并没有真正解完。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters 2026-12-19 —— <a href="https://www.reuters.com/world/americas/colombias-congress-passes-watered-down-tax-reform-bill-2026-12-19/">https://www.reuters.com/world/americas/colombias-congress-passes-watered-down-tax-reform-bill-2026-12-19/</a></p></div>
+<div class="zg-head"><h3>2. 美国SEC废除实行21年的股票“最优价”规则，散户还能拿到最好价格吗</h3><button type="button" class="zg-btn" data-story="2026-12-20-fin-2" data-title="2. 美国SEC废除实行21年的股票“最优价”规则，散户还能拿到最好价格吗" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>美国证券交易委员会（SEC）12 月 18 日（星期五）最终定案，废除实行 21 年的 Regulation NMS Rule 611——它原本禁止任何交易场所按劣于全国最优买卖价的价格成交；同时废除锁定/交叉报价限制。修改在《联邦公报》公布 180 天后生效，最早约 2027 年年中。做市商 Citadel Securities 立即反对，称这是应加密行业要求“仓促拆解”标志性规则。支持者认为取消强制路由能降低交易成本、给代币化股票等新平台腾出空间；反对者担心散户的订单不再保证拿到全市场最优价。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「最优价规则（trade-through）」</strong>：像规定买菜必须去全城最便宜那家摊位，不许在贵的地方成交；取消后可以就近买，但未必最便宜。</li>
+<li><strong>「做市商」</strong>：像菜市场里随时挂牌收购和出售的中间商，靠买卖价差赚钱，也负责让市场随时有货可买。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>美国股市二十年来的“必须买最便宜”规矩被拆，方便与公平谁占上风还要看执行。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters（经 Moneycontrol 转载）2026-12-19 —— <a href="https://www.moneycontrol.com/news/business/markets/wall-street-regulator-scraps-equities-trade-through-rule-14107403.html">https://www.moneycontrol.com/news/business/markets/wall-street-regulator-scraps-equities-trade-through-rule-14107403.html</a></p></div>
+<div class="zg-head"><h3>3. Anthropic周一进入纳斯达克100，指数基金约190亿美元被动买盘待入场</h3><button type="button" class="zg-btn" data-story="2026-12-20-fin-3" data-title="3. Anthropic周一进入纳斯达克100，指数基金约190亿美元被动买盘待入场" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>Anthropic 将于 12 月 21 日（星期一）开盘前正式进入纳斯达克 100 指数，与通用汽车、希尔顿等五家一同纳入，CoreWeave 等五家被剔除。Anthropic 11 月 19 日才上市，约一个月就按“快速纳入”规则入指。Investopedia 引摩根大通本周估计，跟踪纳指 100 的基金需买入约 190 亿美元 Anthropic 股票（约 1.53 亿股），权重约 2.4%——相当于每 1 万美元纳指 100 基金里约 240 美元会变成 Anthropic。被动买盘与 12 月 15 日起陆续解锁的内部股形成对冲，是周一美股的重要变量。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「被动买盘」</strong>：指数基金不挑股票、照单全收，像按班级名单点名，新同学一进班，全班的合照里就自动有他。</li>
+<li><strong>「权重」</strong>：一只股票在指数里占的份额，像拼盘里每道菜占的盘面，权重越大，它涨跌对整盘影响越大。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>AI 公司上市一个月就进了主流指数，普通人的基金和养老金被动跟上了车。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Investopedia 2026-12-19 —— <a href="https://www.investopedia.com/anthropic-stock-key-dates-to-watch-starting-with-monday-s-nasdaq-100-entry-ant-12386100">https://www.investopedia.com/anthropic-stock-key-dates-to-watch-starting-with-monday-s-nasdaq-100-entry-ant-12386100</a></li>
+<li>Nasdaq 官方公告 —— <a href="https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december">https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december</a></li>
+</ul>
+<hr />
+<h2>二、AI 🤖</h2>
+<div class="zg-head"><h3>1. Meta开源Muse Glimmer 1.5：一张消费级显卡，本地跑长时智能体</h3><button type="button" class="zg-btn" data-story="2026-12-20-ai-1" data-title="1. Meta开源Muse Glimmer 1.5：一张消费级显卡，本地跑长时智能体" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>Meta 12 月 18 日（星期五）发布开源模型 Muse Glimmer 1.5，12 月 19 日多家媒体跟进。它有约 296 亿参数，能看文本、图片和视频，上下文超过 100 万 token，知识截止 2026 年 2 月 28 日；采用 Apache 2.0 许可，4-bit 量化版权重约 22.1 GiB，目标是在单张 24–32GB 消费级显卡或 Mac 上本地运行，同步开源本地推理引擎 muse-inference。Meta 自报其智能指数得分 34 分（不同版本分数不可直接混比）。值得关注是因为能写代码、调工具的智能体模型正从云端 API 走向本地设备，隐私和离线成本的账要重算；当然基准是厂商自报，事实可靠性等短板也有报道指出。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「量化」</strong>：把模型“压缩打包”，像把高清照片压成小图，体积小很多、画质略损，但普通电脑也跑得动。</li>
+<li><strong>「Apache 2.0」</strong>：一种宽松的开源许可，像作者说“拿去用、改、卖都可以，记得保留出处”，企业最爱。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>Meta 把智能体模型塞进一张消费级显卡，本地 AI 又往前迈了一步。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>TSN（转述 Meta 研究博客）2026-12-18 —— <a href="https://tsnmedia.org/meta-muse-glimmer-local-model/">https://tsnmedia.org/meta-muse-glimmer-local-model/</a></li>
+<li>NeuralBrew 2026-12-19 —— <a href="https://neuralbrew.ai/en/articles/2026/12/meta-muse-glimmer-1-5-30b-apache-local-muse-inference/">https://neuralbrew.ai/en/articles/2026/12/meta-muse-glimmer-1-5-30b-apache-local-muse-inference/</a></li>
+</ul>
+<div class="zg-head"><h3>2. Anthropic给下一代Opus上锁：不帮外人训练大模型</h3><button type="button" class="zg-btn" data-story="2026-12-20-ai-2" data-title="2. Anthropic给下一代Opus上锁：不帮外人训练大模型" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>Anthropic 12 月 18 日（星期五）宣布，自下一代 Opus 起，对所有用户默认封锁五类大模型预训练研究协助：预训练数据、分词器、模型架构、优化器和规模扩展，不分模型大小；被拦的请求在 Claude 应用内会回退到更早模型，且拦截可见。公开模型的训练目标改为在 AI 研发上不大幅超过 Claude Opus 5.5；公司称已把下一次重大预训练至少推迟 6 周。非大语言模型的机器学习、日常编码、大部分强化学习暂不在封锁内，但其内部研究模型不受此限。支持者说这是防止“算力倍增器”式突破快速扩散，批评者则问：自家不限、外人受限，算不算垄断？</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「预训练」</strong>：模型上学打基础的阶段，读海量文本学会语言和常识，像先读完图书馆再去学专业课。</li>
+<li><strong>「护栏（safeguards）」</strong>：给 AI 设的边界，像阳台栏杆，不是不让上阳台，而是不让翻出去。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>Anthropic 公开“故意变慢学造模型”，安全与垄断的争论一起被摆上桌。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Channel News Asia 2026-12-18 —— <a href="https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601">https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601</a></li>
+<li>The Daily Star 2026-12-19 —— <a href="https://www.thedailystar.net/news/technology/news/anthropic-limit-claudes-role-ai-research-4364586">https://www.thedailystar.net/news/technology/news/anthropic-limit-claudes-role-ai-research-4364586</a></li>
+</ul>
+<div class="zg-head"><h3>3. OpenAI自查：研究员对Codex最重要决策答对率仅51%</h3><button type="button" class="zg-btn" data-story="2026-12-20-ai-3" data-title="3. OpenAI自查：研究员对Codex最重要决策答对率仅51%" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>OpenAI 12 月 18 日（星期五）发布内部研究《Staying in the loop》，分析 2026 年 4 月 1 日至 11 月 30 日共 15 万个内部 Codex 上下文窗口：Codex 所做的研究设计决策数从 4 月到 11 月增至 16 倍，同期流量增 8 倍。94 名研究员答 540 道三选一题，43% 称不确定，实际作答的 266 题答对 45%；对自评最重要的决策答对率 51%，只比随机猜测的 33% 高 18 个百分点，而 Codex 只披露了其中 60% 的决策。OpenAI 同时提醒，许多实验风险低、重要结果另有复核，不能把 51% 等同于安全决策错误率。警示很直白：智能体越能干，人类监督越可能变成“签字但没看懂”。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「上下文窗口」</strong>：AI 一次能“看见”的对话和资料范围，像书桌面积，桌上摊不下的它就记不住。</li>
+<li><strong>「披露率」</strong>：AI 把自己做了哪些决定说出来的比例，像员工汇报工作的完整程度，不汇报不等于没做。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>监督 AI 不能只看“没人反对”，还要测人到底看懂了多少。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>Channel News Asia 2026-12-18 —— <a href="https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351">https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351</a></li>
+<li>AI Frontier Post 2026-12-19 —— <a href="https://aifrontierpost.com/articles/openai-codex-oversight-researchers-51-percent-dec18/">https://aifrontierpost.com/articles/openai-codex-oversight-researchers-51-percent-dec18/</a></li>
+</ul>
+<hr />
+<h2>三、国际事务 🌍</h2>
+<div class="zg-head"><h3>1. 罗马尼亚指俄罗斯无人机袭击黑海三艘商船，北约东翼警报再响</h3><button type="button" class="zg-btn" data-story="2026-12-20-intl-1" data-title="1. 罗马尼亚指俄罗斯无人机袭击黑海三艘商船，北约东翼警报再响" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>罗马尼亚总统尼库绍尔·达恩 12 月 19 日（星期六）表示，三艘商船 12 月 18 日（星期五）在罗马尼亚领海内或附近遭无人机袭击：两艘在罗马尼亚水域被击中，火已扑灭、船员无恙；第三艘在领海 1 海里外被击中，船长失踪、一名水手受伤。达恩称无人机“毫无疑问”是俄罗斯从克里米亚半岛发射，自今夏以来此类事件明显增多。三船均在苏利纳运河附近，该运河连接黑海与多瑙河、是乌克兰主要出口通道；自 10 月以来，罗马尼亚、保加利亚沿岸已有 18 艘船被击中。俄罗斯一再否认针对北约国家，周五反指乌克兰升级黑海紧张。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「领海」</strong>：一个国家海岸外的主权海域，像自家院子，外国军机军舰进来动手，性质完全不同。</li>
+<li><strong>「北约东翼」</strong>：北约靠俄罗斯一侧的前线国家，像小区靠马路的那排房子，最先听见外面的动静。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>袭击打到北约成员国水域和乌克兰粮食出口命脉旁，红线在哪里成了问题。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters 2026-12-19 —— <a href="https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/">https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/</a></p></div>
+<div class="zg-head"><h3>2. 胡塞武装威胁打击沙特红海港口，曼德海峡风险升温</h3><button type="button" class="zg-btn" data-story="2026-12-20-intl-2" data-title="2. 胡塞武装威胁打击沙特红海港口，曼德海峡风险升温" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 19 日（星期六），沙特领导的联军称对三艘涉嫌向胡塞控制的拉斯伊萨港走私、运输重要物资的船只采取行动，指其未经许可进入也门水域、绕过联合国检查核查机制。胡塞随后威胁攻击沙特红海港口，军事发言人叶海亚·萨里警告港口员工及附近人员立即撤离、敦促航运公司撤走船只。自胡塞 9 月夺取也门红海沿岸战略地区、向曼德海峡推进以来，双方战斗加剧。曼德海峡是全球航运关键通道，威胁若升级，红海航运、油价与供应链都会承压——这与昨天霍尔木兹海峡的声明是两条不同的海峡、两处新进展。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「曼德海峡」</strong>：红海南端的窄门，连接印度洋与苏伊士运河航线，像商场唯一的南门，堵住全场绕远路。</li>
+<li><strong>「检查核查机制」</strong>：联合国对进也门船只的安检通道，像机场安检，绕过它运货就会被当成走私。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>红海一侧的威胁升级，全球航运又多了一处要绕着走的水域。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters 2026-12-19 —— <a href="https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/">https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/</a></p></div>
+<div class="zg-head"><h3>3. 叙利亚与尼泊尔要求联合国独立调查：4名维和人员死于以军炮火</h3><button type="button" class="zg-btn" data-story="2026-12-20-intl-3" data-title="3. 叙利亚与尼泊尔要求联合国独立调查：4名维和人员死于以军炮火" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 19 日（星期六），叙利亚与尼泊尔要求联合国主导独立调查：4 名尼泊尔维和人员 12 月 16 日（星期三）在叙利亚与以色列占领的戈兰高地之间缓冲区遭以色列炮火身亡，是联合国脱离接触观察员部队（UNDOF）数十年来最致命事件。以军称一枚炮弹“无意中”击中联合国维和哨所，已暂停该地区所有炮兵与迫击炮射击直至调查完成，并承诺追责。尼泊尔外长周五赴以色列探望伤员、周六在大马士革会见叙利亚外长。UNDOF 自 1974 年部署于缓冲区，维护 1973 年战争后的停火协议；维和人员遇难，直接冲击这套停火安排。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「维和人员」</strong>：联合国派到冲突区“看场子”的中立部队，像比赛里的裁判，裁判被打，比赛规则就全乱了。</li>
+<li><strong>「缓冲区」</strong>：交战双方之间留出的无人地带，像吵架的两人中间隔一张桌子，减少擦枪走火。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>裁判倒在缓冲区，叙以停火的旧安排被推到聚光灯下。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters 2026-12-19 —— <a href="https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19/">https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19/</a></p></div>
+<hr />
+<div class="zg-followup" data-story="2026-12-19-intl-3" hidden><p class="sec-label">📌 追更后续：八国外长柏林发声：要求霍尔木兹与曼德海峡自由通航 · <span class="zg-followup-date">你 12月19日 开始追更</span></p><p>后续（12月19日）：伊朗伊斯兰革命卫队海军称两艘“违规”油轮当天在未授权航线触雷起火，另有报道称当天共4艘油轮爆炸起火、尚未获独立证实；伊朗又以强风为由禁止海峡航行至12月20日早上。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.hkcd.com/hkcdweb/content/2026/12/19/content_8791497.html">新华社（香港商报转载）2026-12-19</a></p></div><div class="zg-followup" data-story="2026-12-19-intl-1" hidden><p class="sec-label">📌 追更后续：日本通过 66.3 万亿日元五年防卫计划，2031 年军费或达 GDP 的 3% · <span class="zg-followup-date">你 12月19日 开始追更</span></p><p>后续（12月19日）：日本国内学者与和平团体公开反对新版安保三文件，19日东京民众集会反对修订；韩国18日召见日方抗议独岛主张。</p><p class="zg-followup-src">🔗 来源：<a href="https://news.cctv.cn/2026/12/19/ARTI5Oh32qxrpQqAqVtVwGXp261219.shtml">新华社/央视网 2026-12-19</a></p></div><h2>四、个人成长 🌱</h2>
+<div class="zg-head"><h3>1. 熬夜后20分钟运动，护记忆效果堪比90分钟小睡</h3><button type="button" class="zg-btn" data-story="2026-12-20-growth-1" data-title="1. 熬夜后20分钟运动，护记忆效果堪比90分钟小睡" data-section="growth" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>麦吉尔大学领衔的研究发表在《美国国家科学院院刊》（PNAS），12 月 18 日（星期五）报道：54 名健康年轻人连续 30 小时不睡后，一组做 20 分钟中高强度运动、一组小睡 90 分钟，两组记忆测试成绩都比什么都不做组高约 22%。脑活动记录显示两者机制不同：小睡像是恢复大脑处理和保留新信息的能力，运动则让大脑更高效地使用剩余资源。研究者强调，运动不是充足睡眠的替代品——但赶作业熬了夜的第二天，20 分钟活动比硬撑着刷手机更护脑子。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「情景记忆」</strong>：记住具体经历的能力，像记得昨天把钥匙放在哪、课上老师举了什么例子。</li>
+<li><strong>「中高强度运动」</strong>：心跳明显加快、微微喘气的程度，像快走上坡或慢跑，能说话但唱不了歌。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>实在熬了夜，20 分钟运动是给记忆的急救包，但别拿它当免睡金牌。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Medical Dialogues（报道 PNAS 研究）2026-12-18 —— <a href="https://medicaldialogues.in/neurology-neurosurgery/news/just-20-minutes-of-exercise-may-match-a-key-brain-benefit-of-sleep-finds-study-184949">https://medicaldialogues.in/neurology-neurosurgery/news/just-20-minutes-of-exercise-may-match-a-key-brain-benefit-of-sleep-finds-study-184949</a></p></div>
+<div class="zg-head"><h3>2. 工作狂并不更出业绩：128项研究荟萃分析泼冷水</h3><button type="button" class="zg-btn" data-story="2026-12-20-growth-2" data-title="2. 工作狂并不更出业绩：128项研究荟萃分析泼冷水" data-section="growth" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>2026 年 12 月发表在《Discover Psychology》的系统综述与荟萃分析汇总 128 项研究发现：工作狂与工作绩效之间没有可靠关联，与职业满意度也没有。工作狂在这里不是“努力工作”，而是强迫性、停不下来地过度工作。它与情绪耗竭（相关系数 0.424）、压力（0.493）、焦虑（0.364）、抑郁（0.312）都明显相关，工作满意度还略低。作者提醒证据并不一致、不能断言效应恰好为零；但至少没有证据支持“越停不下来，业绩越好”。对学生也一样：熬夜硬撑不等于学得更好，停不下来先伤的是自己。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「荟萃分析」</strong>：把很多项研究的结果合并统计，像把全班多次测验的成绩汇总看趋势，比单次考试更可信。</li>
+<li><strong>「情绪耗竭」</strong>：心理电量耗尽的状态，像手机只剩 1% 还开着导航，人会麻木、易怒、什么都不想干。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>拼命停不下来换不来更好业绩，只换来更累的自己。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Shahzeb Speaks（解析 Discover Psychology 荟萃分析）2026-12-19 —— <a href="https://www.shahzebspeaks.com/does-workaholism-improve-job-performance/">https://www.shahzebspeaks.com/does-workaholism-improve-job-performance/</a></p></div>
+<hr />
+<h2>五、爱情/关系 💗</h2>
+<div class="zg-head"><h3>1. “感觉被爱”比“我很爱对方”更能预测关系满意度</h3><button type="button" class="zg-btn" data-story="2026-12-20-love-1" data-title="1. “感觉被爱”比“我很爱对方”更能预测关系满意度" data-section="love" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>《Frontiers in Psychology》2026 年一项研究用极端组设计：临床痛苦组 213 人对高满意组 198 人。结果发现，对伴侣行为的感知——感觉被爱、被重视、依恋安全——始终比对自己行为的感知（觉得自己很爱对方）更强地预测满意度；只有伴侣感知类指标能独特预测分组，其中吸引力的比值比高达 27.58、感知伴侣依恋为 4.46，自我感知指标不显著。痛苦组的主要短板是吸引力（47%）和感觉被重视（35%），满意组的主要强项是依恋安全（61%）和吸引力（37%）。启示是：关系变坏与关系兴旺的关键领域可能并不相同，“我付出了很多”不等于对方感受到了爱。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「依恋安全」</strong>：相信对方靠得住、不会突然消失的安心感，像手机信号满格，不用一直举着找信号。</li>
+<li><strong>「比值比」</strong>：比较两组“中招几率”的倍数，27.58 就是约 27 倍多，说明这个因素区分度极强。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>关系里更重要的是让对方感觉被爱，而不是自己觉得很爱。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Frontiers in Psychology 2026 —— <a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1773641/full">https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1773641/full</a></p></div>
+<div class="zg-head"><h3>2. 3644对澳大利亚夫妻追踪22年：男方越认同性别平等，双方越满意</h3><button type="button" class="zg-btn" data-story="2026-12-20-love-2" data-title="2. 3644对澳大利亚夫妻追踪22年：男方越认同性别平等，双方越满意" data-section="love" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>澳大利亚昆士兰大学 Life Course Centre 12 月 18 日（星期五）发布工作论文，用 HILDA 调查 2001 至 2023 年 3644 对夫妻数据。女性性别态度更平等，但关系满意度报告更低；持更平等态度的男性自己更满意，其女性伴侣也更满意；女性自身态度与自己或伴侣的满意度无关；态度随时间的变化与满意度变化无关。作者结论：性别平等不只惠及女性，也关系男性自身的满意与福祉，政策应积极让男性参与。注意这是相关关系、不是因果证明，但 22 年追踪的分量摆在那里。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「纵向研究」</strong>：跟着同一批人很多年反复测，像给一棵树年年量身高，能看出变化轨迹，不是一张照片定终身。</li>
+<li><strong>「性别态度」</strong>：对男女分工、角色的看法，像家里默认的“谁洗碗”规则，规则越公平，吵架越少。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>男方越认同平等，两个人越满意——平等不是让步，是双赢。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Life Course Centre, The University of Queensland 2026-12-18 —— <a href="https://lifecoursecentre.org.au/working-papers/gender-attitudes-and-relationship-satisfaction-in-couples-a-longitudinal-dyadic-study/">https://lifecoursecentre.org.au/working-papers/gender-attitudes-and-relationship-satisfaction-in-couples-a-longitudinal-dyadic-study/</a></p></div>
+<hr />
+<h2>六、绿色低碳能源 🌿</h2>
+<div class="zg-head"><h3>1. 中国风光装机将超21亿千瓦、近占总装机一半，煤电发电占比首次降到50%以下</h3><button type="button" class="zg-btn" data-story="2026-12-20-green-1" data-title="1. 中国风光装机将超21亿千瓦、近占总装机一半，煤电发电占比首次降到50%以下" data-section="green" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 18 日（星期五）召开的 2027 年全国能源工作会议披露 2026 年预计数：年底全国发电总装机预计超 43 亿千瓦、同比增长 10.5%，全年用电量预计 10.8 万亿千瓦时；风光装机超 21 亿千瓦，其中光伏 13.8 亿千瓦、风电 7.3 亿千瓦，风光占比近 50%，光伏装机历史性超越煤电成为第一大电源；煤电发电量占比历史性降至 50% 以下；可再生能源发电量 4.2 万亿千瓦时，非化石能源消费占比 22.7%；新型储能装机超 1.8 亿千瓦、提前一年完成计划目标。注意这些是“预计年底”口径。拐点之后，真正的考题从“装得多”变成“消纳与灵活性”：储能、虚拟电厂、跨区输电决定绿电是真替代还是弃风弃光。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「装机」</strong>：发电设备的总“马力”，像全城空调的总匹数；装机大不等于发的电多，还要看实际出力。</li>
+<li><strong>「消纳」</strong>：发出来的电被用掉、存下或送走，像厨房做了一大桌菜，得有人吃、冰箱装、打包送，不能倒掉。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>中国电力版图翻页了——光伏成第一大电源，煤电发电占比首破五成以下。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>新浪财经（转会议报道）2026-12-18 —— <a href="https://finance.sina.com.cn/wm/2026-12-18/doc-inkeqkae5925446.shtml">https://finance.sina.com.cn/wm/2026-12-18/doc-inkeqkae5925446.shtml</a></p></div>
+<div class="zg-head"><h3>2. 印度西孟加拉签25年2.5GW全天候绿电大单</h3><button type="button" class="zg-btn" data-story="2026-12-20-green-2" data-title="2. 印度西孟加拉签25年2.5GW全天候绿电大单" data-section="green" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>印度西孟加拉邦配电公司与阿达尼集团旗下公司 12 月 18 日（星期五）签署 25 年可再生能源全天候购电协议，总量 2500 兆瓦（含 750 兆瓦增购选项），电价约每度 5.65 卢比，至少 51% 为可再生能源、目标全绿电认证；1750 兆瓦计划 2028 年 7 月 1 日起供、其余 750 兆瓦计划 2029 年 4 月 1 日起，每日 4 小时高峰供电、年容量利用率 80%。邦政府称可再生占比有望由 10% 升至 30%、节省超 2000 亿卢比；阿达尼另宣布在该邦投资 5 万亿卢比（跨行业承诺，不全是本项目）。“全天候绿电”把光伏加储能打包成可调度电源，是印度各邦竞相复制的模式，土地与 51% 绿电下限的争议也值得盯。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「全天候绿电（RE-RTC）」</strong>：不只白天有光伏，还配储能保证晚上高峰也能供，像餐厅承诺全天供餐，后厨得备好预制菜。</li>
+<li><strong>「购电协议」</strong>：电网与发电方签的长期买电合同，像食堂跟农场签三年供菜约，价格和量先说好。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>印度把绿电打包成“全天候套餐”卖给邦电网，模式正在复制。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>The Times of India 2026-12-19 —— <a href="https://timesofindia.indiatimes.com/city/kolkata/adani-group-signs-2500mw-green-power-pact-with-bengal-discom/articleshow/136862959.cms">https://timesofindia.indiatimes.com/city/kolkata/adani-group-signs-2500mw-green-power-pact-with-bengal-discom/articleshow/136862959.cms</a></p></div>
+<h2>七、国内要闻 🇨🇳</h2>
+<div class="zg-head"><h3>1. 李强主持国务院常务会议：公立医院改革、预算制度改革、防灾减灾安全生产</h3><button type="button" class="zg-btn" data-story="2026-12-20-cn-1" data-title="1. 李强主持国务院常务会议：公立医院改革、预算制度改革、防灾减灾安全生产" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>国务院常务会议 12 月 18 日（星期五）召开，新华社同日电、中国政府网 12 月 19 日（星期六）刊发。会议听取公立医院改革进展，研究预算管理制度改革，部署防灾减灾救灾和安全生产。公立医院方面坚持公益性，优化药品耗材集采与医保支付，财政补助，改善导诊和就医流程；预算方面硬化预算约束、深化零基预算改革、兜牢基层“三保”底线、党政机关习惯过紧日子、健全政府债务管理。这直接关系看病体验、医保钱怎么花、政府钱怎么花。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「零基预算」</strong>：每年预算不按去年基数自动涨、从零论证，像家里每月重新列清单，而不是照抄上月账单。</li>
+<li><strong>「三保」</strong>：保基本民生、保工资、保运转，像家庭先保证吃饭、房租和水电，再谈其他开销。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>医院怎么改、政府钱怎么花、防灾安全怎么抓，一次会议三件民生事。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>新华社 / 中国政府网 2026-12-19 —— <a href="http://www.cq.gov.cn/ywdt/zyyw/202612/t20261219_16792763.html">http://www.cq.gov.cn/ywdt/zyyw/202612/t20261219_16792763.html</a></p></div>
+<div class="zg-head"><h3>2. 2027年考研12月19日开考：347万人报名，严防AI作弊</h3><button type="button" class="zg-btn" data-story="2026-12-20-cn-2" data-title="2. 2027年考研12月19日开考：347万人报名，严防AI作弊" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>2027 年全国硕士研究生招生考试 12 月 19 日至 20 日（星期六至星期日）举行，报名 347 万人、较上年增 4 万，共设考点 2400 多个、考场 12 万个。19 日上午思想政治理论/管理类综合能力、下午外国语，20 日上午业务课（一）/专业基础综合、下午业务课（二）；笔试成绩预计 2027 年 1 月底前公布。教育部要求加强智能作弊设备检测、严防利用 AI 大模型作弊；报名流程首次“一站式”，网上报名与网上确认合并。报名人数四年来首次同比回升，硕士招生规模继续扩大——和大学生的升学与就业选择直接相关。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「考点 / 考场」</strong>：考点是一所学校或机构，考场是里面的一间教室，像体育场和里面的跑道。</li>
+<li><strong>「一站式报名」</strong>：原来分两步的报名和确认合成一步，像办证从跑两个窗口变成一个窗口办完。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>347 万人走进考场，AI 作弊成了今年考场安检的新重点。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>央视新闻（浙江在线转载）2026-12-19 —— <a href="https://china.zjol.com.cn/gnxw/202612/t20261219_32098859.shtml">https://china.zjol.com.cn/gnxw/202612/t20261219_32098859.shtml</a></li>
+<li>澎湃新闻梳理（腾讯新闻转载）2026-12-19 —— <a href="https://news.qq.com/rain/a/20261219A04N2N00">https://news.qq.com/rain/a/20261219A04N2N00</a></li>
+</ul>
+<div class="zg-head"><h3>3. C919新开上海浦东—澳门航线，全球首架空地互联版首航、机上免费Wi-Fi</h3><button type="button" class="zg-btn" data-story="2026-12-20-cn-3" data-title="3. C919新开上海浦东—澳门航线，全球首架空地互联版首航、机上免费Wi-Fi" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12 月 19 日（星期六），澳门回归祖国 27 周年前夕，东航 MU2007 航班上海浦东 12:50 起飞、15:30 抵澳门，每天一班往返。这是澳门首条 C919 定期商业航线，C919 实现港澳航点全覆盖。执飞的全球首架空地互联版 C919（12 月 11 日入列东航）搭载国产相控阵机载卫星通信系统，旅客可免费空中 Wi-Fi。截至 2026 年 12 月，东航 C919 机队 20 架，累计安全飞行超 8.7 万小时、商业航班超 3.5 万班、承运旅客突破 500 万人次，通达 17 座城市、19 个航点、36 条航线。国产大飞机从“能飞”进入高频次日常运营的检验。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「空地互联」</strong>：飞机与地面通过卫星联网，像给飞机装上国产卫星路由器，万米高空不再失联。</li>
+<li><strong>「相控阵」</strong>：不用转动就能改变信号方向的天线，像一排眼睛轮流眨眼接力盯住卫星，比转头快得多。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>C919 飞进澳门还带免费 Wi-Fi，国产大飞机越来越像日常交通工具了。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p></div>
+<ul>
+<li>新华网（中国日报网转载）2026-12-19 —— <a href="http://cn.chinadaily.com.cn/a/202612/19/WS6b26782ae4b0e14252fd26c1.html">http://cn.chinadaily.com.cn/a/202612/19/WS6b26782ae4b0e14252fd26c1.html</a></li>
+<li>央视新闻（新浪科技转载）2026-12-19 —— <a href="https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkesamk5407370.shtml">https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkesamk5407370.shtml</a></li>
+</ul>
+<hr />
+<div class="zg-followup" data-story="2026-12-18-cn-1" hidden><p class="sec-label">📌 追更后续：湖北新一轮雨雪冰冻来袭：今晚到明天最强，武汉局地或大暴雪 · <span class="zg-followup-date">你 12月18日 开始追更</span></p><p>后续（12月19日）：武汉19日晨小到中雪、中心城区落雪无痕，江夏新增积雪2厘米；雨雪减弱、19日夜间转晴，但晴冷持续，20日夜间至21日早晨最低气温北部-8～-7℃。</p><p class="zg-followup-src">🔗 来源：<a href="https://feng.ifeng.com/c/8yylf0MHKbn">武汉之声综合武汉气象（凤凰网）2026-12-19</a></p></div><div class="zg-followup" data-story="2026-12-14-cn-1" hidden><p class="sec-label">📌 追更后续：甘肃会宁今晨发生 5.8 级地震，中国地震局启动三级应急响应 · <span class="zg-followup-date">你 12月14日 开始追更</span></p><p>后续（12月19日报道）：谢家岔村103间活动板房全部建成，首批受灾村民12月18日搬入；震区室外-15℃，热食、医疗巡诊与心理援助到位，6个乡镇28所中小学校已恢复线下教学。</p><p class="zg-followup-src">🔗 来源：<a href="https://news.dayoo.com/china/202612/19/139997_55035181.htm">央视网（广州日报大洋网转载）2026-12-19</a></p></div><h2>八、GitHub 新技术 🐙</h2>
+<div class="zg-head"><h3>1. Leonxlnx/cinetic：给编码智能体装上“导演技能”</h3><button type="button" class="zg-btn" data-story="2026-12-20-gh-1" data-title="1. Leonxlnx/cinetic：给编码智能体装上“导演技能”" data-section="gh" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>仓库：<a href="https://github.com/Leonxlnx/cinetic">https://github.com/Leonxlnx/cinetic</a> 。Cinetic v3（12 月 16 日发布）是给 Claude Code、Codex 等编码智能体的动态设计技能包：你给一句简报，比如做 20 秒功能发布片，它帮智能体写脚本、做动画、卡音乐剪辑、检查导出，交付成片的同时交付可改的代码，默认 1920×1080、60fps。12 月 19 日（星期六）它登上 GitHub Trending 第 2 位，仓库约 5282 星，MIT 许可。为什么火：发布片是每个独立开发者和小团队的刚需，它把“方向、脚本排练、节拍审查、导出检查”做成流程，成片可编辑而非一次性生成。提醒一句：它本身不提供模型，智能体订阅与 token 费用仍由用户承担。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「技能包（skills）」</strong>：给 AI 的岗位手册，遇到对应任务就翻开照做，像新员工入职时发的流程卡。</li>
+<li><strong>「渲染」</strong>：把代码和素材算成最终视频，像把菜谱真正做成菜，改配方就能重做一盘。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>Cinetic 给 AI 程序员发了本导演手册，发布片不满意改代码重渲。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>GitHub 仓库页 2026-12-19 —— <a href="https://github.com/Leonxlnx/cinetic">https://github.com/Leonxlnx/cinetic</a></p></div>
+<div class="zg-head"><h3>2. fastrepl/anarlog：不开机器人进会议的开源AI会议笔记</h3><button type="button" class="zg-btn" data-story="2026-12-20-gh-2" data-title="2. fastrepl/anarlog：不开机器人进会议的开源AI会议笔记" data-section="gh" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>仓库：<a href="https://github.com/fastrepl/anarlog">https://github.com/fastrepl/anarlog</a> 。anarlog 是本地优先的开源 AI 会议记事本：不派机器人加入 Zoom/Meet/Teams 参会名单，而是直接抓本机麦克风与系统音频，在本机转写，笔记与逐字稿存本地 SQLite、可导出 Markdown；可用自带 API key 或本地模型做摘要，云同步可选。12 月 19 日（星期六）它位列 GitHub Trending 第 10 位，仓库约 11079 星，MIT 许可。为什么火：会议 AI 的隐私焦虑正盛，它以“无机器人加本地存储加可审计”切中痛点。提醒：项目自述无 SOC 2 等企业合规认证，合规场景不能只看开源二字。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>「本地优先」</strong>：数据先存在自己电脑，像日记锁在抽屉而不是寄存在别人家，要同步再自己决定。</li>
+<li><strong>「转写」</strong>：把语音变成文字，像速记员边听边打字，AI 做这件事又快又不喊累。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>anarlog 把录音笔和速记员都关进自己抽屉，不请外人进会议室旁听。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>GitHub 仓库页 2026-12-19 —— <a href="https://github.com/fastrepl/anarlog">https://github.com/fastrepl/anarlog</a></p></div>
+<hr />
+<h2>九、环球趣闻 🌏</h2>
+<h3>📱 Facebook · VFuho · 2026年12月19日17:30：在池塘上用迷你砖块搭双柱小屋</h3>
+<p>一条 DIY 微缩搭建 Reel：博主在池塘上用迷你砖块一砖一瓦搭起一座双柱小屋，治愈系手工短视频。</p>
+<p>💡 推荐理由：麻薯就想盯着看它到底会不会塌——池塘、迷你砖、小屋子，三个词凑一起就很上头，适合当今天的收尾小甜点，Ricardo 看的时候记得替小屋捏把汗。</p>
+<p>🔗 原链接：<a href="https://facebook.com/reel/1204528801952272/">https://facebook.com/reel/1204528801952272/</a></p>
+<h3>🎥 YouTube · Go Further See More · 2026年12月19日：伦敦圣诞4K漫步</h3>
+<p>从维多利亚走到威斯敏斯特桥的电影感散步：特拉法加广场圣诞树、唐人街灯笼、摄政街天使灯、白金汉宫，最后在南岸看大本钟。</p>
+<p>💡 推荐理由：这条路线像把伦敦圣诞明信片串成了一串，摄政街的灯一亮麻薯就走不动道了；4K 画面配圣诞树，适合 Ricardo 睡前云逛，假装自己刚从大本钟下路过。</p>
+<p>🔗 原链接：<a href="https://www.youtube.com/watch?v=wXjM7QgjPBI">https://www.youtube.com/watch?v=wXjM7QgjPBI</a></p>
+<h3>🎥 YouTube · George Walking Tours · 2026年12月：布拉格圣诞市集，像活的童话</h3>
+<p>布拉格老城广场圣诞市集 4K 步行：天文钟、巨型圣诞树、玛丽安柱，从 -2℃ 的午后走到灯火亮起的傍晚。</p>
+<p>💡 推荐理由：标题就叫“活的童话”，老城广场加天文钟加圣诞树，画面党狂喜；麻薯私心觉得布拉格的屋顶配圣诞灯，比滤镜还不讲道理。</p>
+<p>🔗 原链接：<a href="https://www.youtube.com/watch?v=Sdiy428spv8">https://www.youtube.com/watch?v=Sdiy428spv8</a></p>
+<hr />
+<p>Ricardo，今天就到这里啦🌸星期日慢慢来，出门裹严实、戴口罩，今晚早点回宿舍。后天就是冬至啦，麻薯提前惦记着你的饺子。明天见，麻薯一直陪你💗</p>
+<div class="vocabbox"><h2>📚 本期生词</h2>
+</div><div class="zg-panel"><p class="sec-label">👀 我的追更 · <span class="zg-count">正在追更：0 条</span></p><p class="zg-empty note">还没有追更的新闻。点每条新闻右上角的 ＋，就能追更它；有后续的那天，后续会出现在对应板块的最后一栏。</p><ul class="zg-list"></ul></div>
+<p class="note">简约版仅存档备查，每日推送仍为现在版（2026-10-28 定版）。</p>
+</div>
+<script>
+(function () {
+  var KEY = 'mashu_follow_v1';
+  var store = {};
+  try { store = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { store = {}; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+  function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function fmt(d) { var p = String(d || '').split('-'); if (p.length !== 3) return d || ''; return parseInt(p[1], 10) + '月' + parseInt(p[2], 10) + '日'; }
+  function toast(msg) {
+    var t = document.getElementById('zgToast');
+    if (!t) {
+      t = document.createElement('div');
+      t.id = 'zgToast';
+      t.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1c1a17;color:#f7f2e7;padding:10px 16px;border-radius:999px;font-size:14px;z-index:9999;box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:92vw;text-align:center;';
+      document.body.appendChild(t);
+    }
+    t.textContent = msg;
+    t.style.display = 'block';
+    clearTimeout(t._h);
+    t._h = setTimeout(function () { t.style.display = 'none'; }, 2600);
+  }
+  function render() {
+    var ids = Object.keys(store);
+    document.querySelectorAll('.zg-count').forEach(function (el) { el.textContent = '正在追更：' + ids.length + ' 条'; });
+    document.querySelectorAll('.zg-list').forEach(function (ul) {
+      ul.innerHTML = ids.map(function (id) {
+        var it = store[id] || {};
+        return '<li><span class="zg-list-title">' + esc(it.title || id) + '</span><span class="zg-list-date"> · ' + fmt(it.firstClicked) + ' 开始追更</span> <button type="button" class="zg-unfollow" data-story="' + esc(id) + '" aria-label="取消追更">×</button></li>';
+      }).join('');
+    });
+    document.querySelectorAll('.zg-empty').forEach(function (el) { el.style.display = ids.length ? 'none' : ''; });
+    document.querySelectorAll('.zg-btn').forEach(function (btn) {
+      var on = !!store[btn.getAttribute('data-story')];
+      btn.textContent = on ? '✓' : '+';
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    document.querySelectorAll('.zg-followup').forEach(function (slot) {
+      var it = store[slot.getAttribute('data-story')];
+      if (it) {
+        slot.hidden = false;
+        var d = slot.querySelector('.zg-followup-date');
+        if (d) d.textContent = '你 ' + fmt(it.firstClicked) + ' 开始追更';
+      } else {
+        slot.hidden = true;
+      }
+    });
+  }
+  function toggle(id, title, section) {
+    if (store[id]) { delete store[id]; toast('已取消追更'); }
+    else {
+      var now = new Date();
+      var ds = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+      store[id] = { title: title, section: section, firstClicked: ds };
+      toast('已加入追更，会留意它的后续');
+    }
+    save();
+    render();
+  }
+  if (!window.__mashuFollowBound) {
+    window.__mashuFollowBound = true;
+    document.addEventListener('click', function (e) {
+      var btn = e.target && e.target.closest ? e.target.closest('.zg-btn, .zg-unfollow') : null;
+      if (!btn) return;
+      var id = btn.getAttribute('data-story');
+      if (!id) return;
+      if (btn.classList.contains('zg-unfollow')) {
+        if (store[id]) { delete store[id]; save(); render(); toast('已取消追更'); }
+        return;
+      }
+      toggle(id, btn.getAttribute('data-title') || '', btn.getAttribute('data-section') || '');
+    });
+  }
+  render();
+})();
+</script></body>
+</html>
