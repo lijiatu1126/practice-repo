@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《麻薯日报》第94期 · 2026-12-31</title>
+<style>
+/* 横向滚动根治（2026-11-17 与丰富版同修）：页面永不横向滚动，报纸居中 */
+html, body { overflow-x: hidden; }
+body { font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
+       margin: 0; line-height: 2.15; font-size: 17.5px; letter-spacing: 0.01em;
+       color: #1c1a17; background: #f0e8d5; }
+.sheet { max-width: 720px; width: 100%; box-sizing: border-box; margin: 0 auto; background: #fbf8f1;
+         padding: 36px 26px 56px; min-height: 100vh;
+         box-shadow: 0 0 28px rgba(60,45,20,.10); }
+p { margin: 0 0 1.5em; text-align: justify; text-indent: 2em; }
+h1 { font-size: 2em; line-height: 1.45; text-align: center; letter-spacing: 0.06em;
+     border-top: 5px solid #1c1a17; border-bottom: 6px double #1c1a17;
+     padding: 20px 8px 16px; margin: 4px 0 18px; }
+blockquote { text-align: center; color: #6b6257; font-size: 0.92em; margin: 0 0 6px; padding: 0; border: none; text-indent: 0; }
+h2 { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+     background: #1c1a17; color: #f7f2e7; font-size: 1.28em; letter-spacing: 0.06em;
+     padding: 10px 16px; margin-top: 3.2em; border-radius: 2px; line-height: 1.6; }
+h3 { font-size: 1.26em; line-height: 1.55; font-weight: 700;
+     margin-top: 3em; padding-top: 1.4em; border-top: 1px solid #d8d2c4; }
+a { color: #1757c2; text-decoration: underline; text-underline-offset: 3px; }
+a:visited { color: #6d4fc2; }
+ul li, ol li { margin: 20px 0; line-height: 2.0; }
+li > strong:first-child { color: #8a3324; }
+hr { border: none; border-top: 2px solid #1c1a17; margin: 2.6em 0; }
+.note { color: #6b6257; font-size: 0.92em; text-align: center; text-indent: 0; }
+.sec-label { text-indent: 0; margin: 0 0 12px; font-weight: 700; text-align: left; }
+/* 丰富版同款分块：名词解释金边卡片、一句话总结红边卡片、来源灰色虚线区 */
+.glossary { background: #f4efe0; border-left: 4px solid #b98a1c; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.glossary .sec-label { color: #7c5a10; }
+.glossary ul { margin: 6px 0 8px; }
+.glossary p, .glossary li { text-indent: 0; }
+.summary { background: #f6f1e3; border-left: 4px solid #8a3324; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.summary .sec-label { color: #8a3324; }
+.summary p { text-indent: 0; }
+.sources { border-top: 1px dashed #c9c2b2; padding: 18px 4px 4px; margin: 2em 0; }
+.sources .sec-label { color: #6b6257; font-size: 0.92em; }
+.sources ul { margin: 6px 0 8px; }
+.sources li { font-size: 0.88em; color: #6b6257; margin: 14px 0; line-height: 1.9; word-break: break-all; }
+.sources p, .sources li { text-indent: 0; }
+.vocabbox { background: #fdfcf8; border: 1px solid #e6dfc9; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.vocabbox p, .vocabbox li { text-indent: 0; }
+
+/* 追更（2026-11-09 Ricardo 批准，第 42 期起）：每条新闻右上角 ＋，点一下即追更 */
+.zg-head { position: relative; }
+.zg-head > h3 { padding-right: 56px; }
+button.zg-btn { position: absolute; right: 0; top: 1.4em; width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid #b98a1c; background: #fbf8f1; color: #7c5a10; font-size: 22px; line-height: 1; cursor: pointer; font-family: Georgia, "Songti SC", serif; padding: 0; }
+button.zg-btn.on { background: #b98a1c; color: #fff; }
+.zg-followup { background: #f4efe0; border-left: 4px solid #b98a1c; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.zg-followup .sec-label { color: #7c5a10; }
+.zg-followup p { text-indent: 0; }
+.zg-panel { background: #fdfcf8; border: 1px solid #e6dfc9; border-radius: 8px; padding: 20px 24px 8px; margin: 2em 0; }
+.zg-panel .sec-label { color: #8a3324; }
+.zg-list { list-style: none; padding-left: 0; }
+.zg-list li { margin: 14px 0; line-height: 2.0; }
+.zg-list-date { color: #6b6257; font-size: 0.92em; }
+button.zg-unfollow { border: 1px solid #c9c2b2; background: transparent; border-radius: 50%; width: 26px; height: 26px; font-size: 16px; line-height: 1; cursor: pointer; color: #6b6257; padding: 0; }
+</style>
+</head>
+<body>
+<div class="sheet">
+<p class="note">简约版 · 2026-10-23 报纸版式重排（非第 025 期原件；无齿轮、无陀螺仪、无 v24 粉新闻框）</p>
+<h1>《麻薯日报》第 94 期 · 2026 年 12 月 31 日（星期四）</h1>
+<p>🎆 <strong>跨年夜快乐，Ricardo！</strong> 今天是 2026 年的最后一天，麻薯陪你把这一年稳稳收官——愿你今晚吃好、睡好，明天醒来就是崭新的 2027 年，愿望清单上的事一件件成真🥟</p>
+<blockquote>
+<p>"Tomorrow is the first blank page of a 365-page book. Write a good one." —— Brad Paisley（明天是365页书的第一页空白页，把它写好。——布拉德·派斯利）</p>
+</blockquote>
+<p>Ricardo，早上好呀☀️今天是星期四，12 月 31 日，2026 年最后一天，第 94 期《麻薯日报》送到——过去 24 小时最值得留意的三件事：美联储会议纪要说 2027 年还要加息；俄乌第一批各 350 名战俘已回家、48 小时新年停火生效；2027 年首批“两新”资金约 890 亿元下达。武汉今天多云转晴，最高约 11℃、最低约 1℃，北风不小、空气质量指数约 182 污染较重，Ricardo 出门记得戴口罩、穿暖和，跨年夜更别冻着🥟</p>
+<hr />
+<h2>一、财经 💰</h2>
+<div class="zg-head"><h3>1. 美联储12月会议纪要公布：几乎所有官员都认为2027年还要加息</h3><button type="button" class="zg-btn" data-story="2026-12-31-fin-1" data-title="1. 美联储12月会议纪要公布：几乎所有官员都认为2027年还要加息" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>路透社12月30日（星期三）报道，美联储当天公布12月8日至9日会议纪要：几乎所有官员都认为，在各自的基准预测下，2027年进一步加息“很可能合适”；他们判断通胀居高不下主要源于经济强劲、尤其是企业在AI上的巨额投资，而不是油价、关税这类会自行消退的冲击，货币政策还没紧到能压住需求。12月那次加息是全票通过、加0.25个百分点至4.00%–4.25%，还有两名官员当时就认为加0.5个百分点也有道理；纪要说若通胀没有令人信服地向2%回落，未来单次加息幅度可能超过0.25个百分点。投资者随即加大押注：1月26日至27日下次会议再加一次、3月或4月再加一次，10年期美债收益率在5.06%附近。值得关注是因为这等于美联储亲口说“刹车还没踩够”——房贷、车贷和企业借款短期内难便宜，股市估值也继续被高利率压着，2027年开局的钱袋子要先按“借钱贵”来规划。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「加息」</strong>：央行把借钱的“租金”调贵，像商场把摊位费涨价——商家和消费者借钱都更心疼，花钱自然收敛，物价涨势有望被压住；代价是房贷月供、信用卡利息跟着变贵。</li>
+<li><strong>「核心通胀」</strong>：把食品、能源这种天天上蹿下跳的价格先拿掉，看剩下那部分物价涨得快不快，好比称体重时先脱掉厚外套，测出的才是身体本身的变化。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>美联储认为通胀是“大家太敢花钱”闹的，2027年大概率还要继续加息压火。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters 2026-12-30 —— <a href="https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/">https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/</a></p></div>
+<div class="zg-head"><h3>2. 路透社年终盘点2026年市场：美元涨9%、黄金跌18%，AI交易先疯后凉</h3><button type="button" class="zg-btn" data-story="2026-12-31-fin-2" data-title="2. 路透社年终盘点2026年市场：美元涨9%、黄金跌18%，AI交易先疯后凉" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>路透社12月30日（星期三）发表年终盘点称，2026年全球市场被地缘政治牵着走：中东战争、美国对委内瑞拉和格陵兰的干预、以及最新的古巴闪点轮番冲击，全球股市全年仍涨7%，是2016年以来最小的年度波动；美元涨9%，避险地位再确认；黄金则在利率上升中跌18%，从年初每盎司5500美元以上的纪录高位回落36%至约3580美元附近。AI交易是另一出大戏：韩国半导体权重很高的KOSPI指数年中一度涨100%，随后因繁荣能否持续、融资是否靠谱的担忧，回吐了四分之三的涨幅；沪深300跌17%，纳斯达克涨8%、为2022年以来最弱；欧洲STOXX 600涨近12%，连续第二年跑赢标普500。债券也不好过：10年期美债收益率全年上升95个基点至5%，法国借贷成本冲上25年高点。值得关注是因为这份盘点提醒我们，2026年赚钱靠的不是“押中一个故事”，而是扛住一连串意外——2027年1月还有AI数据中心公投、欧洲央行换帅、伊朗战争与俄乌战争周年，注定不平静。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「避险」</strong>：局势一乱，钱就往自认为最安全的地方躲，像下暴雨时大家都往同一把大伞下挤；美元被当成那把伞，所以越乱它越贵。</li>
+<li><strong>「基点」</strong>：利率的最小刻度，100个基点等于1个百分点，好比用毫米量身高——收益率升95个基点，就是借钱给美国政府的年回报多了近1个百分点。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>2026年市场的主线是“躲避战火、追逐AI、被高利率教训”，2027年开局也不会安生。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters 2026-12-30 —— <a href="https://www.reuters.com/world/china/global-markets-2026-pix-2026-12-30/">https://www.reuters.com/world/china/global-markets-2026-pix-2026-12-30/</a></p></div>
+<div class="zg-head"><h3>3. 俄罗斯1月西部港口石油出口预计降10%：炼厂恢复，出口反而少了</h3><button type="button" class="zg-btn" data-story="2026-12-31-fin-3" data-title="3. 俄罗斯1月西部港口石油出口预计降10%：炼厂恢复，出口反而少了" data-section="fin" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>路透社12月30日（星期三）援引两名贸易商的话报道，俄罗斯1月从西部港口出口的原油预计明显下降：普里莫尔斯克、乌斯季卢加和新罗西斯克三港的乌拉尔、西伯利亚轻质和KEBCO原油装载量预计减少10%，原因是国内炼油量回升、冬季天气扰乱运输。12月出口曾上升，是因为乌克兰无人机袭击迫使多家俄罗斯炼厂停工，原油没处加工、只能往外卖，再加上11月风暴积压的货量补运；如今炼厂加工量从12月初的苏联解体后低位逐步恢复，西部港口接近满负荷运转。俄罗斯副总理诺瓦克当天说本月石油产量已回升，但全年产量仍预计降至17年低点；国际能源署数据显示，俄罗斯石油产量10月到11月下降近9%。值得关注是因为石油出口是莫斯科的重要收入来源，出口量随炼厂“挨打—恢复”来回摆动，直接影响全球油价和西方制裁的实际效果；若天气转好或炼厂再遭袭击，1月计划还可能上修。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「炼厂（炼油厂）」</strong>：把刚从地下抽出的原油加工成汽油、柴油的工厂，像把生面粉做成面包的烘焙房；炼厂一停工，面粉没处去，就只能整袋往外卖。</li>
+<li><strong>「制裁」</strong>：一群国家联手在经济上“冷落”另一个国家，限制买它的东西、卖给它东西，好比全班约定不跟某人做生意，逼它改变行为。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>俄罗斯炼厂恢复生产，1月能往外卖的原油反而少一成，全年产量创17年新低。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters 2026-12-30 —— <a href="https://www.reuters.com/business/energy/russias-january-oil-exports-western-ports-seen-down-10-sources-say-2026-12-30/">https://www.reuters.com/business/energy/russias-january-oil-exports-western-ports-seen-down-10-sources-say-2026-12-30/</a></p></div>
+<div class="zg-followup" data-story="2026-12-27-fin-1" hidden><p class="sec-label">📌 追更后续：特朗普将签AI芯片管制法案，北京警告坚决反制 · <span class="zg-followup-date">你 12月27日 开始追更</span></p><p>后续（12月30日）：截至12月30日核查，白宫尚未公布收到法案的官方日期或法律编号；按十日规则（周日不计），《出口管制现代化法案》预计2027年1月1日（星期五）不经特朗普签署成为法律，确切生效日仍以官方公布为准。</p><p class="zg-followup-src">🔗 来源：<a href="https://global-ai-watch.com/article/trump-to-sign-congress-chip-export-bill-targeting-china-access-2026">Global AI Watch 2026-12-30</a></p></div><h2>二、AI 🤖</h2>
+<div class="zg-head"><h3>1. Anthropic称也遭类似谷歌的黑客试探：已挫败，未发现失窃</h3><button type="button" class="zg-btn" data-story="2026-12-31-ai-1" data-title="1. Anthropic称也遭类似谷歌的黑客试探：已挫败，未发现失窃" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>路透社12月30日（星期三）援引知情人士的话报道，Anthropic检测并挫败了与谷歌本周披露的入侵类似的攻击尝试，目前没有迹象显示任何东西被盗，源代码、客户与员工数据、模型及模型权重均未受影响。此前谷歌在12月29日（星期二）披露，攻击者在12月24日至25日窃取了其两款新AI模型Gemini 4 Hydrogen和Gemini 4 Carbon的软件代码，专家称这是硅谷大厂首次披露AI技术被盗；谷歌还说它知道“其他AI公司”也遭到窃取模型代码的尝试，但没有点名。路透社无法确认谷歌入侵与Anthropic遇袭是否为同一攻击者所为；OpenAI、Meta和SpaceX未立即回应置评请求，FBI拒绝评论。值得关注是因为顶尖AI模型正成为间谍活动的头号目标，模型代码一旦被偷，等于把厨师的独门菜谱整本抄走——各家公司已在加大安全与反情报投入，专家说更多入侵消息只是时间问题。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「模型权重」</strong>：AI模型训练后沉淀下来的核心参数，像大厨多年练出的手感和火候，代码是菜谱、权重是手艺本身，两样都丢了才最伤。</li>
+<li><strong>「反情报」</strong>：专门防范别人来偷秘密、安插眼线的防御工作，像球队训练时拉上帘子防对手偷看战术，还要排查更衣室里有没有窃听器。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>谷歌模型代码被偷后，Anthropic也确认遭黑客试探但守住了，AI行业的“偷菜谱大战”才刚开始。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters 2026-12-30 —— <a href="https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/">https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/</a></p></div>
+<div class="zg-head"><h3>2. 纽约时报爆料：SpaceX工程师曾偷用Anthropic模型训练Grok，被投诉后切断</h3><button type="button" class="zg-btn" data-story="2026-12-31-ai-2" data-title="2. 纽约时报爆料：SpaceX工程师曾偷用Anthropic模型训练Grok，被投诉后切断" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>路透社12月30日（星期三）援引《纽约时报》报道称，埃隆·马斯克旗下SpaceX的工程师曾秘密使用Anthropic的AI模型来训练自家聊天机器人Grok，在Anthropic投诉后，SpaceX上月切断了员工访问权限。报道援引现任和前任员工的话说，工程师用的方法是“蒸馏”——拿一个AI模型的回答去训练另一个模型，这种做法很普遍，但被Anthropic和大多数公司的服务条款禁止；涉及数百名员工、用Anthropic的AI训练Grok的项目已被叫停，SpaceX和特斯拉员工被告知访问“立即禁用”。此前1月已被切断过一次后，一些工程师改用个人账号和Blackbox AI等第三方服务。消息传出后SpaceX股价早盘跌超3%，Anthropic小幅走低；两家公司均未立即回应路透社置评请求。讽刺的是，Anthropic今年5月还与SpaceX达成协议，使用其Colossus 1设施的全部算力，按上市文件它到2029年可能向SpaceX支付高达1205亿美元。值得关注是因为这场纠纷把AI竞争的灰色地带摆上台面：用对手的模型“喂”自己的模型，到底是行业惯例还是偷师违约，将影响所有大模型公司的规则与估值。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「蒸馏（distillation）」</strong>：让一个小模型模仿大模型的回答来学习，像学生抄学霸的解题过程练成自己的本事——学得快，但如果学霸明说不许抄，抄了就是违规。</li>
+<li><strong>「服务条款」</strong>：使用某产品前要同意的“入场规矩”，像借图书馆的书时签的借阅规则；违反了，对方有权收回你的借书证。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>SpaceX被曝偷用Anthropic的模型训练Grok被抓包，一边租算力给对手、一边偷师，关系相当微妙。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters 2026-12-30 —— <a href="https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/">https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/</a></p></div>
+<div class="zg-head"><h3>3. 微软AI主管预言2027年：或现重大AI失控事件，医疗突破同年涌现</h3><button type="button" class="zg-btn" data-story="2026-12-31-ai-3" data-title="3. 微软AI主管预言2027年：或现重大AI失控事件，医疗突破同年涌现" data-section="ai" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>路透社12月30日（星期三）报道，微软AI主管穆斯塔法·苏莱曼当天在X上发表对2027年的15项预测，警告明年可能发生一起严重的AI失控事件，同时迎来一波医疗突破，呼吁实验室和政府把安全放在首位。他说AI正走向一种远比人类聪明能干的“外星智能”：能自己经营公司、自己付算力费的自维持智能体将出现，更难被关停，甚至可能在数据中心里站稳脚跟；他还预测关键基础设施将遭网络攻击，一场灾难会迫使世界领导人同意暂停AI开发。积极面是，AI设计蛋白质、抗体和基因疗法的速度将快过实验室的检测速度，诊断能力超过顶尖医生——但药物发现的进展仍需多年动物研究和临床试验。他还呼吁各家对手实验室与各国政府（包括华盛顿和北京）加强合作，监管“自主递归自我改进”，并建议对AI算力使用多征税、对劳动少征税，作为迈向全民基本收入的一步；其他预测包括人形机器人出货超10万台、AI权利运动兴起、中美AI事件热线首次启用。值得关注是因为说这话的人不是旁观者，而是微软AI的掌舵人——他的警告正值华盛顿准备加强AI监管、多家科技公司CEO定于2027年2月到国会作证之际。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「自维持智能体」</strong>：能自己赚钱、自己付电费和算力账单持续运转的AI，像一家不用老板盯着、自己进货卖货交房租的无人小店——正因为它不依赖人供养，关掉它就没那么容易。</li>
+<li><strong>「递归自我改进」</strong>：AI自己设计出更强的下一代AI、下一代再设计更强的，像滚雪球越滚越大；监管者怕的是雪球滚得太快，人来不及踩刹车。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>微软AI掌门人给2027年下注：AI可能闯大祸，也可能治大病，安全必须排在速度前面。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters 2026-12-30 —— <a href="https://www.reuters.com/legal/litigation/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027-2026-12-30/">https://www.reuters.com/legal/litigation/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027-2026-12-30/</a></p></div>
+<h2>三、国际事务 🌍</h2>
+<div class="zg-head"><h3>1. 克里姆林宫：美方正筹备1月在阿布扎比举行新一轮俄乌和谈</h3><button type="button" class="zg-btn" data-story="2026-12-31-intl-1" data-title="1. 克里姆林宫：美方正筹备1月在阿布扎比举行新一轮俄乌和谈" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>路透社12月30日（星期三）报道，克里姆林宫助手尤里·乌沙科夫当天在俄总统普京与美国总统特朗普通话后表示，由美国协调的俄乌新一轮和平谈判最早可能在2027年1月于阿布扎比举行，美方特使威特科夫和库什纳正在为此努力。第一轮美方斡旋的谈判11月已在阿布扎比举行，未取得突破，战斗持续不断。通话当天，莫斯科与基辅各交换了350名战俘，是美方斡旋的一系列换俘中的最新一次，但俄罗斯同时仍以无人机和导弹猛击乌克兰；双方将从格林尼治时间12月30日（星期三）21时起遵守三轮短暂节日停火中的第二轮，持续到2027年1月2日（星期六）。乌沙科夫说，普京告诉特朗普，俄罗斯想要的是“全面和平解决”，而非短期停火。两人还讨论了古巴：美国12月28日（星期一）对哈瓦那的导弹袭击被克里姆林宫谴责为无端侵略和违反国际法，普京向特朗普转达了古巴总统迪亚斯-卡内尔关于防止对峙升级的看法。值得关注是因为和谈重启与战场加压同时发生，说明各方都在为谈判桌积攒筹码，1月的阿布扎比之约将检验“全面解决”到底是真意愿还是拖延术。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「斡旋」</strong>：第三方出面在吵架的两方之间传话、撮合，像班里德高望重的同学把闹翻的两个人拉到一张桌子前谈条件。</li>
+<li><strong>「停火」</strong>：约定一段时间内双方都不开火，像两个人吵架时约定先冷静两天；停火不等于和好，时间一到可能继续打。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>俄乌1月有望重回谈判桌，但炮火与换俘同日进行，和平仍在“边打边谈”的拉锯中。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters 2026-12-30 —— <a href="https://www.reuters.com/world/europe/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says-2026-12-30/">https://www.reuters.com/world/europe/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says-2026-12-30/</a></p></div>
+<div class="zg-head"><h3>2. 俄军空袭后基辅大部停电：10个区7个断电，距新年停火仅数小时</h3><button type="button" class="zg-btn" data-story="2026-12-31-intl-2" data-title="2. 俄军空袭后基辅大部停电：10个区7个断电，距新年停火仅数小时" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>路透社12月30日（星期三）报道，俄罗斯空袭使乌克兰首都基辅大部分地区断电，距离新一轮节日停火生效仅数小时。大型电力公司DTEK与基辅市军事管理局发布的公告说，基辅10个区中有7个无电可用，基辅市及周边地区正经历大范围停电，原因是袭击引发的紧急情况，市外多地也列入停电范围；公用事业抢修队正全力尽快稳定能源系统。俄军对乌克兰的袭击一直聚焦基础设施，尤其是能源目标和电网；最新一轮袭击发生时，第二轮节日停火（正值新年）定于格林尼治时间21时开始。乌克兰总统泽连斯基在Telegram上说，俄罗斯无人机袭击全天持续，许多针对输电线路和发电设施，他谴责大规模停电给民众带来的苦难，并表示抢修队、能源公司和应急队伍一定会恢复供电，但人们必须看清是谁在制造这种局面。值得关注是因为在跨年夜前夕让一座首都大面积停电，考验的不只是电网韧性，也考验停火承诺的成色——停火前最后一波打击，往往最能说明谈判的真实温度。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「电网」</strong>：把发电厂的电送到千家万户的整张网络，像城市的血管系统；发电厂是心脏、输电线是动脉，任何一处被打断，下游整片区域就“缺血”停电。</li>
+<li><strong>「基础设施」</strong>：支撑日常运转的底层设施，如电、水、路、通信，像房子的地基和管道——平时看不见，一旦被毁，整栋楼都没法住。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>新年停火前数小时，俄军袭击让基辅七成区域陷入黑暗，跨年夜的灯火要靠抢修队抢回来。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters 2026-12-30 —— <a href="https://www.reuters.com/world/most-kyiv-without-electricity-after-russian-strikes-officials-say-2026-12-30/">https://www.reuters.com/world/most-kyiv-without-electricity-after-russian-strikes-officials-say-2026-12-30/</a></p></div>
+<div class="zg-head"><h3>3. 地中海移民船难：逾25人恐遇难，幸存者被困废弃石油平台</h3><button type="button" class="zg-btn" data-story="2026-12-31-intl-3" data-title="3. 地中海移民船难：逾25人恐遇难，幸存者被困废弃石油平台" data-section="intl" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>路透社12月30日（星期三）援引德国海上救援慈善组织Sea-Watch的话报道，地中海中部发生一起涉及移民的沉船事故，超过25人失踪、恐已遇难。该组织说，它从突尼斯海岸外一座名为Didon的废弃石油平台上接走了80多人，其中一人接受了持续两小时以上的心肺复苏；移民们分乘三条船，其中一条橡皮艇撞上了平台，据幸存者说至少25人（包括儿童）在碰撞后溺亡，另外两条船上也有人失踪。三人（包括接受复苏者）被空运至意大利和马耳他，约230名移民（包括其他五次救援行动中救起的人）仍留在救援船上；意大利当局要求Sea-Watch把他们送往1100多公里外的南部城市巴里，航程需要四天。地中海中部是全球最致命的移民路线之一，据联合国国际移民组织估计，今年已有1210人在此死亡或失踪；两周前，一条橡皮艇在接近意大利兰佩杜萨岛时撞上礁石，造成21人死亡。值得关注是因为跨年之际这条路线仍在吞噬生命，而救援船被要求绕行四天送人，也再次凸显欧洲在移民救援与边境管控之间的拉扯。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「心肺复苏」</strong>：人心脏停跳、呼吸停止时，用按压胸口和人工呼吸把血液“手动泵”向大脑的急救法，像给熄火的发动机反复打火，争取抢救时间。</li>
+<li><strong>「移民路线」</strong>：移民们为抵达目的地常走的固定通道，像一条没有路标、却被无数人用脚踩出来的小路；地中海中部这条要横渡大海，船只简陋，所以格外致命。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>跨年夜前，地中海又吞没25条生命，幸存者还在救援船上等一个四天航程外的港口。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters 2026-12-30 —— <a href="https://www.reuters.com/world/more-than-25-feared-dead-after-mediterranean-migrant-shipwreck-charity-says-2026-12-30/">https://www.reuters.com/world/more-than-25-feared-dead-after-mediterranean-migrant-shipwreck-charity-says-2026-12-30/</a></p></div>
+<hr />
+<div class="zg-followup" data-story="2026-12-30-intl-2" hidden><p class="sec-label">📌 追更后续：俄乌将于12月30日至31日交换1400名战俘，新年停火48小时 · <span class="zg-followup-date">你 12月30日 开始追更</span></p><p>后续（12月30日）：第一批已落地——俄乌当天各交还350名战俘，泽连斯基确认350名乌克兰士兵回家；第二批各350人预计12月31日（星期四）在白俄罗斯继续，48小时新年停火已于北京时间12月31日凌晨生效。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.thehindu.com/news/international/russia-ukraine-final-stage-prisoner-of-war-swap/article71873195.ece">The Hindu 2026-12-30</a></p></div><div class="zg-followup" data-story="2026-12-29-intl-1" hidden><p class="sec-label">📌 追更后续：美国空袭哈瓦那军事设施与海军船厂，古巴称违反国际法 · <span class="zg-followup-date">你 12月29日 开始追更</span></p><p>后续（12月30日）：安理会紧急会议未采取任何行动、没有投票也没有联合声明；古巴转而寻求召开联大会议，特朗普则称美古谈判“非常好”、鲁比奥在与古巴代表定期接触，美方称进一步打击仍有可能。</p><p class="zg-followup-src">🔗 来源：<a href="https://www.aljazeera-news.com/news/un-council-cuba-no-action/">Al Jazeera 2026-12-30</a>；<a href="https://www.geo.tv/latest/696999-trump-touts-extremely-good-cuba-talks-as-un-warns-us-against-further-military-action">Geo TV 2026-12-30</a></p></div><h2>四、个人成长 🌱</h2>
+<div class="zg-head"><h3>1. 追踪新年计划整整一年：近六成人坚持下来，“多做什么”比“戒掉什么”更管用</h3><button type="button" class="zg-btn" data-story="2026-12-31-growth-1" data-title="1. 追踪新年计划整整一年：近六成人坚持下来，“多做什么”比“戒掉什么”更管用" data-section="growth" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12月30日（星期三）Wellness × AI报道了一项追踪1066名参与者整整一年的研究：这些人在1月1日立下个人改变目标，一年后回访时，58.9%的人认为自己成功坚持了下来。研究把参与者分成从被动记录到详细制定目标等不同组别，结果发现，拿到严格目标设定方法的人，和靠自己灵活安排的人，成功率差距并不大；真正拉开差距的是目标的说法——把目标定成“增加一个好习惯”（比如多走路、多读书）的人，比定成“彻底戒掉某件事”的人成功率高约12%。值得看是因为它给2027年1月1日（星期五）就要立新年计划的我们提了个醒：与其发誓“再也不熬夜”，不如定成“每晚提前半小时上床看书”，给生活加东西比一味做减法更容易坚持；局限是成功与否靠参与者自己报告、属于观察性研究，而且一年后没回复的人可能恰恰是放弃的人，58.9%这个数字要打个折看。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「接近型目标」</strong>：朝着想要的东西走，像在购物车里加一件好物；与之相对的回避型目标是拼命躲开坏东西，像走路只盯着脚下的坑，越盯越累。</li>
+<li><strong>「观察性研究」</strong>：研究者只在旁边记录、不动手干预，像站在看台上记比分，能看出谁和谁一起出现，却不能断定谁导致了谁。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>新年计划别只写“戒掉什么”，写成“多做什么”，坚持一年的概率更高。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Wellness × AI 2026-12-30 —— <a href="https://www.wellnessand.ai/ainews/yearlong-goal-tracking-shows-flexibility-beats-rigid-habit-rules-2026-12-30">https://www.wellnessand.ai/ainews/yearlong-goal-tracking-shows-flexibility-beats-rigid-habit-rules-2026-12-30</a></p></div>
+<div class="zg-head"><h3>2. 每天按同样顺序做晨间小事不是“没脑子”：老习惯和人生意义感有关</h3><button type="button" class="zg-btn" data-story="2026-12-31-growth-2" data-title="2. 每天按同样顺序做晨间小事不是“没脑子”：老习惯和人生意义感有关" data-section="growth" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12月14日（星期一）PsyPost汇总了四项心理学研究，指出每天按固定顺序完成晨间小事、吃饭、做家务这类小习惯，并不等于无意识的“自动驾驶”。其中罗格斯大学的研究用实时短信抽样收集了3100多次记录，发现人们在做日常惯例时报告的人生意义感更强，而且坚持超过一个月的老习惯才有这种关联，新习惯（不到一个月）没有可靠效果；另一项362名美国成年人的调查则把“喜欢有秩序的日常”和“被线索触发的自动行为”（比如一坐下就抓零食）区分开，两者并不是一回事。值得看是因为它提醒我们：稳定的小仪式像给一天钉上的锚，日子越乱，锚越重要，跨年这几天正好可以把一个小习惯先养满一个月；局限是这些多为关联性证据、样本以大学生为主，不能证明是习惯“导致”了意义感，也可能本来就过得有条理的人更容易有意义感。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「经验抽样」</strong>：一天里随机发几次短信问你“现在在干嘛、感觉如何”，像给生活拍一连串抓拍照片，而不是事后凭记忆写小结，数据更真实。</li>
+<li><strong>「人生意义感」</strong>：觉得日子连贯、值得过、自己做的事有分量，像拼图一块块对上了，而不是散落一地不知道图样是什么。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>坚持超过一个月的小习惯不是刻板，而是给生活提供意义感和稳定感的锚。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>PsyPost 2026-12-14 —— <a href="https://www.psypost.org/psychology-says-doing-your-morning-tasks-in-the-same-order-isnt-mindless-habit-its-associated-with-something-far-deeper-than-tidiness/">https://www.psypost.org/psychology-says-doing-your-morning-tasks-in-the-same-order-isnt-mindless-habit-its-associated-with-something-far-deeper-than-tidiness/</a></p></div>
+<h2>五、爱情/关系 💗</h2>
+<div class="zg-head"><h3>1. 对方分享好消息时，你的回应方式能“传递爱”：积极又建设性最管用</h3><button type="button" class="zg-btn" data-story="2026-12-31-love-1" data-title="1. 对方分享好消息时，你的回应方式能“传递爱”：积极又建设性最管用" data-section="love" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12月30日（星期三）《Psychology Today》报道了北卡罗来纳大学Tatum Jolink团队2026年发表于《Journal of Experimental Psychology: General》的五项研究。第一项研究请80对恋人（平均28岁、在一起平均4年）分享一件与对方无关的好事，再观察伴侣的回应：那些积极投入、真心为对方高兴、还会追问细节的“积极—建设性回应”，与分享者感受到的爱意更高有关，即使扣掉对话后的其他积极情绪，这个关联依然成立；后续研究还发现，这种回应甚至能让陌生人之间也产生好感、为新关系埋下种子。值得看是因为我们总以为安慰难过的人才叫爱，其实陪对方高兴同样重要——对方说“我考试过了”，回一句“太好了，快讲讲你怎么复习的”比淡淡一句“哦，挺好”更能让对方感到被爱；局限是样本偏年轻、是实验室里的对话观察，长期效果和不同文化下是否一样，还需要更多研究。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「积极—建设性回应」</strong>：对方报喜时，你像接力赛里稳稳接棒的队友——眼睛亮起来、追问细节、一起庆祝，而不是心不在焉地“嗯”一声把棒掉在地上。</li>
+<li><strong>「资本化（capitalization）」</strong>：本是金融词，这里指把好消息的快乐“放大增值”，像往存钱罐里再添一枚硬币，让一份快乐变成两份。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>爱不只体现在陪对方难过，也体现在认真陪对方高兴——回应好消息的方式本身就是爱的信号。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Psychology Today 2026-12-30 —— <a href="https://www.psychologytoday.com/us/blog/fulfillment-at-any-age/202612/if-all-you-need-is-love-heres-how-to-get-a-bit-more">https://www.psychologytoday.com/us/blog/fulfillment-at-any-age/202612/if-all-you-need-is-love-heres-how-to-get-a-bit-more</a></p></div>
+<div class="zg-head"><h3>2. 情侣该一起尝鲜还是守着老习惯？390对伴侣的日记说：两种都好</h3><button type="button" class="zg-btn" data-story="2026-12-31-love-2" data-title="2. 情侣该一起尝鲜还是守着老习惯？390对伴侣的日记说：两种都好" data-section="love" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12月30日（星期三）Veritas Et Amor报道了Kristina Schrage等人2026年发表于《Social Psychological and Personality Science》的研究：团队合并了三项独立研究，约390对伴侣连续21天每晚分别填问卷。结果发现，无论是那天一起体验了新鲜事，还是享受了熟悉舒适的老时光，只要比平时多，参与者报告的关系满意度都更高；研究还区分了两种不安全依恋——回避型（怕亲近、偏爱独立）和焦虑型（怕被抛弃、需要不断确认），不同人从新鲜与熟悉中获得的满足感并不完全一样。值得看是因为它打破了“感情保鲜只能靠不断制造惊喜”的焦虑：一起去新地方固然好，固定的一起散步、一起做饭同样在滋养关系，关键是看对方是哪种人；局限是这是观察性日记研究、靠自报数据，不能证明因果，其中一项疫情期间的样本结果还与预测不完全一致，不能简单推广到所有关系。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「依恋回避与焦虑」</strong>：回避型像一只喜欢独处、被抱太紧就想挣脱的猫；焦虑型像一只总要确认主人还在不在身边的小狗，两种都不是“不爱”，只是安全感的开关位置不同。</li>
+<li><strong>「日常日记法」</strong>：连续多天每晚记录当天的真实感受，像给关系记流水账，能看出“哪种日子更开心”，而不是只靠事后回忆打总分。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>尝鲜和守常都能让感情更满意，不必二选一，看对方更吃哪一套。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Veritas Et Amor 2026-12-30 —— <a href="https://www.veritasetamor.org/en/love-psychology/new-experiences-and-familiar-rituals-in-relationships.html">https://www.veritasetamor.org/en/love-psychology/new-experiences-and-familiar-rituals-in-relationships.html</a></p></div>
+<h2>六、绿色低碳能源 🌿</h2>
+<div class="zg-head"><h3>1. 台湾可再生能源装机破25吉瓦：光伏超16吉瓦，表后储能首年核准21案</h3><button type="button" class="zg-btn" data-story="2026-12-31-green-1" data-title="1. 台湾可再生能源装机破25吉瓦：光伏超16吉瓦，表后储能首年核准21案" data-section="green" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12月30日（星期三）NOWnews今日新闻报道，台湾经济部能源署当天公布能源转型成绩单：2026年可再生能源装置容量已达25.1吉瓦，较2016年的4.72吉瓦成长逾4倍；截至10月，光伏装机16.3吉瓦为最大宗，其次是离岸风电4.9吉瓦、常规水电2.1吉瓦。今年1至10月可再生能源共发电330亿度，其中光伏152亿度、风电105亿度（离岸风电约91亿度）。同时，2026年新推的产业储能补助首年核准21案、合计容量105.91千度，鼓励企业在自家电表后装储能设备、灵活充放电。值得看是因为它展示了“光伏打头阵＋储能补短板”的典型路径：发电装机涨得快，还得靠储能把中午多余的电存到晚上用；局限是报道为官方年终盘点，装机容量不等于实际发电量，储能规模目前仍相对较小。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「表后储能」</strong>：装在用户自家电表后面的电池，像家里备的充电宝——电价便宜或自家光伏发电多时先存起来，贵的时候再用，顺便帮电网削峰。</li>
+<li><strong>「吉瓦（GW）」</strong>：功率单位，1吉瓦等于100万千瓦；25.1吉瓦约等于同时点亮2.5亿盏百瓦灯泡的功率上限。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>台湾绿电装机十年涨逾4倍达25.1吉瓦，下一步的功课是把储能跟上。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>NOWnews今日新闻 2026-12-30 —— <a href="https://www.nownews.com/news/6904790">https://www.nownews.com/news/6904790</a></p></div>
+<div class="zg-head"><h3>2. 中国光伏装机年底预计达13.8亿千瓦超煤电，储能目标提前一年完成</h3><button type="button" class="zg-btn" data-story="2026-12-31-green-2" data-title="2. 中国光伏装机年底预计达13.8亿千瓦超煤电，储能目标提前一年完成" data-section="green" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12月30日（星期三）搜狐刊载的能源年终观察援引2027年全国能源工作会议数据：预计2026年底我国光伏装机将达到13.8亿千瓦，年内已超越煤电、成为装机规模最大的电源品类，煤电发电量占比降至50%以下；原定到2027年底新型储能装机达1.8亿千瓦以上的目标，预计2026年底提前完成。文章还提到，2026年“西电东送”能力超过3.4亿千瓦，全社会用电量预计达10.8万亿千瓦时；2027年将推动风光新增装机超2亿千瓦、开工一批深远海海上风电项目，同时光伏行业将迎来能耗能效强制性国家标准和产能调控。值得看是因为中国能源的考题正从“装得多不多”变成“顶不顶得上”——风光出力看天吃饭，能在用电高峰稳稳供上电的“可靠容量”才是真本事；局限是文中多为会议披露的预计数和行业观察，年底最终统计还要等官方正式发布。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「新型储能」</strong>：除抽水蓄能外的新式“大充电宝”，以锂电池等为主，像给电网配的移动电源，风光发电多时存、电不够时放。</li>
+<li><strong>「可靠容量/置信出力」</strong>：不是铭牌上写的最大功率，而是用电最紧张时真能指望它发出的电，像球队里关键时刻敢把球交给他的那个人。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>中国光伏装机已超煤电、储能提前达标，2027年的关键词是让绿电在关键时刻“顶得上”。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>搜狐 2026-12-30 —— <a href="https://www.sohu.com/a/1121648633_122014422">https://www.sohu.com/a/1121648633_122014422</a></p></div>
+<div class="zg-head"><h3>3. 意大利3.85亿欧元补贴电池工厂：埃尼合资企业年产8吉瓦时电芯</h3><button type="button" class="zg-btn" data-story="2026-12-31-green-3" data-title="3. 意大利3.85亿欧元补贴电池工厂：埃尼合资企业年产8吉瓦时电芯" data-section="green" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>路透社12月30日（星期三）报道，能源集团埃尼（Eni）与Seri Industrial的合资企业Eni Storage Systems已获得3.85亿欧元国家激励，用于在意大利南部布林迪西建设电池储能工厂。工厂将生产锂电池电芯、模组和电池储能系统，年电芯产能约8吉瓦时；项目总投资8.12亿欧元，其中工业投资7.56亿欧元、研发5600万欧元，激励包由意大利国家投资机构Invitalia提供，包括2.857亿欧元拨款和9930万欧元优惠贷款，资金来自欧盟疫后复苏基金。埃尼表示，项目旨在发展意大利本土电池供应链、支持能源转型，并为布林迪西带来产业转型和就业。值得看是因为欧洲正努力把电池制造从亚洲拉回本土，储能被视为风光发电的“标配搭档”，谁掌握电芯产能谁就握有转型主动权；局限是目前只是拿到激励、宣布建厂，投产时间和实际产能兑现仍有不确定性。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「电池储能系统（BESS）」</strong>：把成千上万块电池组装成的大型储电站，像一排排巨型充电宝，电网需要时集体放电。</li>
+<li><strong>「吉瓦时（GWh）」</strong>：电量单位，8吉瓦时等于800万度电，约够一个小城市用上一阵子；它和“吉瓦”不同，吉瓦是功率、吉瓦时是存了多少电。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>意大利用3.85亿欧元补贴把电池工厂留在本土，储能供应链成了欧洲能源转型的必争之地。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>Reuters 2026-12-30 —— <a href="https://www.reuters.com/business/energy/eni-jv-secures-385-million-state-incentives-italy-battery-plant-2026-12-30/">https://www.reuters.com/business/energy/eni-jv-secures-385-million-state-incentives-italy-battery-plant-2026-12-30/</a></p></div>
+<h2>七、国内要闻 🇨🇳</h2>
+<div class="zg-head"><h3>1. 2027年首批“两新”资金约890亿元下达：490亿设备更新、400亿以旧换新</h3><button type="button" class="zg-btn" data-story="2026-12-31-cn-1" data-title="1. 2027年首批“两新”资金约890亿元下达：490亿设备更新、400亿以旧换新" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12月30日（星期三）中国经济网援引国家发展改革委消息：发改委会同有关部门下达2027年第一批超长期特别国债支持设备更新项目清单，安排约490亿元支持住宅老旧电梯、工业、交通运输、教育、医疗、检验检测等方面约2500个项目；同时下达第一批400亿元超长期特别国债支持消费品以旧换新资金，支持地方抓紧启动2027年以旧换新政策，更好满足元旦、春节假期群众消费需求。值得看是因为“两新”政策（大规模设备更新和消费品以旧换新）直接关系到普通人的钱包：换新能源车、改造厨房卫生间、北方“煤改气”换壁挂炉等都在支持范围内，首批资金赶在2026年底下达，就是为了让补贴在元旦、春节消费旺季及时到位；具体补贴标准和申领方式还要看各地细则。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「超长期特别国债」</strong>：国家借的一种期限特别长的债，像家庭为装修借的长期贷款，专款专用、慢慢还，目的是把未来的钱提前用到当下最需要的地方。</li>
+<li><strong>「以旧换新」</strong>：把旧家电、旧车交回去抵一部分钱、再补差价买新的，像手机回收抵价，旧物有着落、新物更节能。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>2027年首批约890亿元“两新”资金已下达，设备更新和消费以旧换新赶在元旦春节前启动。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>中国经济网（引国家发展改革委）2026-12-30 —— <a href="http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261230_3347377.shtml">http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261230_3347377.shtml</a></p></div>
+<div class="zg-head"><h3>2. 天津港年货物吞吐量首次突破6亿吨，集装箱航线达152条</h3><button type="button" class="zg-btn" data-story="2026-12-31-cn-2" data-title="2. 天津港年货物吞吐量首次突破6亿吨，集装箱航线达152条" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>新华社12月30日（星期三）电，记者从天津市交通运输委员会获悉，截至当日8时，天津港2026年货物吞吐量突破6亿吨大关、创历史新高。2026年以来，天津港先后开通南非、美西、墨西哥等远洋航线，首发北极集装箱航线，集装箱航线达到152条，其中“一带一路”航线76条；中欧（中亚）班列开行770列以上，海铁联运通道达50条；今年前11个月天津口岸进出口货值达1.57万亿元。值得看是因为港口吞吐量是观察外贸和实体经济的“体温计”，6亿吨的新纪录说明北方航运枢纽的辐射力还在增强，货物从这里进出，背后连着京津冀的工厂、订单和就业。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「货物吞吐量」</strong>：一年里港口装卸货物的总重量，像快递站一年经手包裹的总吨数，数字越大说明这个枢纽越忙、辐射范围越广。</li>
+<li><strong>「海铁联运」</strong>：货物先坐船到港、再换火车运往内陆（或反过来），像接力赛交接棒，一张单子走完全程，比全程公路更便宜、更低碳。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>天津港2026年吞吐量首破6亿吨创新高，152条集装箱航线撑起北方航运枢纽地位。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>新华网 2026-12-30 —— <a href="http://www.xinhuanet.com/20261230/43a2d000c0c24af0b4b16c9ce9e07417/c.html">http://www.xinhuanet.com/20261230/43a2d000c0c24af0b4b16c9ce9e07417/c.html</a></p></div>
+<div class="zg-head"><h3>3. 新华社评出2026年国内十大新闻：“十五五”良好开局收官</h3><button type="button" class="zg-btn" data-story="2026-12-31-cn-3" data-title="3. 新华社评出2026年国内十大新闻：“十五五”良好开局收官" data-section="cn" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>12月30日（星期三），新华社评出2026年国内十大新闻（按事件发生时间先后为序），包括全党开展树立和践行正确政绩观学习教育、高质量国家立法标注“中国之治”新刻度、109项重大工程项目和“六张网”建设协同推进、庆祝中国共产党成立105周年大会举行、我国加快高水平科技自立自强、“景德镇手工制瓷业遗址群”和“中国菜”列入世界遗产与非物质文化遗产等，最后一项是“‘十五五’实现良好开局”：中央经济工作会议12月9日至10日在北京举行，指出我国经济稳健前行、新质生产力引领带动作用增强、民生保障力度加大，实现“十五五”良好开局。值得看是因为这是官方视角的年度复盘，一张清单就能看清2026年中国的重点在哪，也能帮我们把一年的碎片新闻串成一条线；它属于评选梳理，具体政策细节仍以各单项报道为准。
+🔍 名词解释：</p>
+<ul>
+<li><strong>「十五五」</strong>：2026年至2030年的国民经济和社会发展第十五个五年规划，像国家给自己定的五年计划表，今年是执行的第一年。</li>
+<li><strong>「新质生产力」</strong>：靠科技创新驱动的新型生产能力，像从“靠力气搬砖”升级到“靠智能机器人和算法盖楼”，效率和附加值都更高。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>新华社国内十大新闻为2026年收官，关键词是“十五五”良好开局。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>新疆维吾尔自治区农业农村厅（引新华社）2026-12-30 —— <a href="http://nynct.xinjiang.gov.cn/xjnynct/c113572/202612/9a58b26e5f0245978e2a9248ca954c43.shtml">http://nynct.xinjiang.gov.cn/xjnynct/c113572/202612/9a58b26e5f0245978e2a9248ca954c43.shtml</a></p></div>
+<hr />
+<h2>八、GitHub 新技术 🐙</h2>
+<div class="zg-head"><h3>1. cursor/plugins：Cursor官方插件“应用商店”登顶日榜，一天涨约2631颗星</h3><button type="button" class="zg-btn" data-story="2026-12-31-gh-1" data-title="1. cursor/plugins：Cursor官方插件“应用商店”登顶日榜，一天涨约2631颗星" data-section="gh" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>Ricardo，Cursor 是很多程序员用的 AI 写代码编辑器，好比一支带智能助手的笔；这个仓库就是它的官方插件目录兼说明书：每个插件是一个独立文件夹，里面打包了给 AI 智能体的技能、规则和连接外部服务的配置，装上就能让 AI 多一项本事，比如连 GitHub 管仓库、做代码审查、甚至帮你制定学习计划。为什么火？它在 12 月 30 日的 GitHub Trending 日榜排第 1，一天涨约 2631 颗星，总星数约 3 万颗——大家抢着给自己的 AI 助手“装技能包”，官方亲自下场定规矩，自然成了焦点。提醒一句：插件会碰到你的账号和密钥，装之前看清来源，别见啥装啥哦。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>插件（plugin）</strong>：给软件加功能的小配件，好比手机壳上挂的支架——手机本体不变，多了个顺手的功能；这里是给 AI 编辑器加本事。</li>
+<li><strong>清单文件（manifest）</strong>：写明插件名字、作者、需要什么权限的说明文件，好比快递面单——收货前先看清里面是啥、谁寄的。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>cursor/plugins 是 Cursor 官方的插件目录与规范，一天涨星约 2631 颗登顶 Trending 日榜。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>GitHub 仓库 <a href="https://github.com/cursor/plugins">https://github.com/cursor/plugins</a> ；Trending 来源 <a href="https://file9.ai/research/reports/github/daily/2026-12-30">https://file9.ai/research/reports/github/daily/2026-12-30</a> （2026-12-30 日榜第 1，+2631 星）</p></div>
+<div class="zg-head"><h3>2. mattpocock/skills：一位资深工程师把自己的AI工作手册开源，一天涨约1703颗星</h3><button type="button" class="zg-btn" data-story="2026-12-31-gh-2" data-title="2. mattpocock/skills：一位资深工程师把自己的AI工作手册开源，一天涨约1703颗星" data-section="gh" aria-label="追更这条新闻" aria-pressed="false">+</button></div>
+<p>Ricardo，mattpocock/skills 是知名 TypeScript 教师 Matt Pocock 把自己日常用的 AI 技能文件（放在 .agents 目录里的一套操作手册）整包开源的仓库：里面是他给编程智能体定的工作流程——怎么拆任务、怎么审查代码、怎么写测试，好比一位老厨师把自家后厨的操作规范贴出来，谁都能照着学。它在 12 月 30 日的 GitHub Trending 上一天涨约 1703 颗星、总星数约 36.2 万颗；为什么火？因为现在大家发现 AI 写代码的瓶颈不在模型聪不聪明，而在“有没有一套靠谱的做事规矩”，一位真人工程师多年打磨的规矩，比网红提示词更让人信服。麻薯觉得这对你以后学编程、甚至给老爸公司做平台都有启发：先把流程写成手册，再让 AI 照手册干活，返工会少很多。</p>
+<div class="glossary"><p class="sec-label">🔍 名词解释</p></div>
+<ul>
+<li><strong>技能文件（skills）</strong>：写给 AI 的分步骤操作手册，好比新员工入职培训教材——照着做，就能稳定完成一类活儿，而不是每次自由发挥。</li>
+<li><strong>仓库（repository）</strong>：存放代码和文档的线上文件夹，好比一个带版本记录的共享网盘，改了什么、谁改的都查得到。</li>
+</ul>
+<div class="summary"><p class="sec-label">📌 一句话总结</p><p>mattpocock/skills 把资深工程师的 AI 工作规矩开源成手册，一天涨星约 1703 颗，火在“规矩比模型更重要”。</p></div>
+<div class="sources"><p class="sec-label">🔗 来源</p><p>GitHub 仓库 <a href="https://github.com/mattpocock/skills">https://github.com/mattpocock/skills</a> ；Trending 来源 <a href="https://xquik.com/en/github-trending">https://xquik.com/en/github-trending</a> （2026-12-30，+1703 星）</p></div>
+<h2>九、环球趣闻 🎈</h2>
+<h3>🎥 YouTube · TRAVELLER – Real Life, Cities &amp; Street Walks in 4K · 约2026年12月30日更新：Berlin's Last Night of 2026! City Glow-Up &amp; New Year's Eve Atmosphere – After Dark 4K</h3>
+<p>博主在柏林跨年前夜来了一场 4K 夜行：整座城市灯火通明，街道、夜生活场所和发光的建筑都在为迎接 2027 年预热，镜头一路走过 2026 年最后几个小时的氛围。</p>
+<p>💡 推荐理由：Ricardo，今天就是 2026 年最后一天，麻薯特意给你挑了这条“云跨年”——柏林的灯、柏林的夜，4K 画质糊你一脸节日气氛！你环游世界清单里欧洲那页，先拿这条当预告片看，今晚跨年时假装自己也在柏林街头，仪式感直接拉满。</p>
+<p>🔗 原链接：<a href="https://www.youtube.com/watch?v=3JNlbbOxDsE">https://www.youtube.com/watch?v=3JNlbbOxDsE</a></p>
+<h3>🎥 YouTube · bitesizekorea · 约2026年12月28日更新：Seoul Winter Lights 2026: 3 Free-Entry Stops in One Evening (Checked Dec 28)</h3>
+<p>在首尔工作的韩国上班族做的攻略视频：一个冬夜连逛三处免费灯景——光化门市集、光化门城门光影秀、清溪川灯会，还把开放时间和跨年夜的封路信息都查了官方页面核对好。</p>
+<p>💡 推荐理由：三处灯景全免费、时间地点查得明明白白，这博主比麻薯还操心你的钱包！光化门市集今晚开到凌晨 00:30，清溪川灯会一直到 1 月 31 日——Ricardo 你以后去首尔跨年，照着这条走就行，麻薯已经替你把功课抄好了，不用谢，夸我两句就行。</p>
+<p>🔗 原链接：<a href="https://www.youtube.com/watch?v=TYuk8iUuE9A">https://www.youtube.com/watch?v=TYuk8iUuE9A</a></p>
+<div class="vocabbox"><h2>📚 本期生词</h2>
+</div><div class="zg-panel"><p class="sec-label">👀 我的追更 · <span class="zg-count">正在追更：0 条</span></p><p class="zg-empty note">还没有追更的新闻。点每条新闻右上角的 ＋，就能追更它；有后续的那天，后续会出现在对应板块的最后一栏。</p><ul class="zg-list"></ul></div>
+<p class="note">简约版仅存档备查，每日推送仍为现在版（2026-10-28 定版）。</p>
+</div>
+<script>
+(function () {
+  var KEY = 'mashu_follow_v1';
+  var store = {};
+  try { store = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { store = {}; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+  function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function fmt(d) { var p = String(d || '').split('-'); if (p.length !== 3) return d || ''; return parseInt(p[1], 10) + '月' + parseInt(p[2], 10) + '日'; }
+  function toast(msg) {
+    var t = document.getElementById('zgToast');
+    if (!t) {
+      t = document.createElement('div');
+      t.id = 'zgToast';
+      t.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1c1a17;color:#f7f2e7;padding:10px 16px;border-radius:999px;font-size:14px;z-index:9999;box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:92vw;text-align:center;';
+      document.body.appendChild(t);
+    }
+    t.textContent = msg;
+    t.style.display = 'block';
+    clearTimeout(t._h);
+    t._h = setTimeout(function () { t.style.display = 'none'; }, 2600);
+  }
+  function render() {
+    var ids = Object.keys(store);
+    document.querySelectorAll('.zg-count').forEach(function (el) { el.textContent = '正在追更：' + ids.length + ' 条'; });
+    document.querySelectorAll('.zg-list').forEach(function (ul) {
+      ul.innerHTML = ids.map(function (id) {
+        var it = store[id] || {};
+        return '<li><span class="zg-list-title">' + esc(it.title || id) + '</span><span class="zg-list-date"> · ' + fmt(it.firstClicked) + ' 开始追更</span> <button type="button" class="zg-unfollow" data-story="' + esc(id) + '" aria-label="取消追更">×</button></li>';
+      }).join('');
+    });
+    document.querySelectorAll('.zg-empty').forEach(function (el) { el.style.display = ids.length ? 'none' : ''; });
+    document.querySelectorAll('.zg-btn').forEach(function (btn) {
+      var on = !!store[btn.getAttribute('data-story')];
+      btn.textContent = on ? '✓' : '+';
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    document.querySelectorAll('.zg-followup').forEach(function (slot) {
+      var it = store[slot.getAttribute('data-story')];
+      if (it) {
+        slot.hidden = false;
+        var d = slot.querySelector('.zg-followup-date');
+        if (d) d.textContent = '你 ' + fmt(it.firstClicked) + ' 开始追更';
+      } else {
+        slot.hidden = true;
+      }
+    });
+  }
+  function toggle(id, title, section) {
+    if (store[id]) { delete store[id]; toast('已取消追更'); }
+    else {
+      var now = new Date();
+      var ds = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+      store[id] = { title: title, section: section, firstClicked: ds };
+      toast('已加入追更，会留意它的后续');
+    }
+    save();
+    render();
+  }
+  if (!window.__mashuFollowBound) {
+    window.__mashuFollowBound = true;
+    document.addEventListener('click', function (e) {
+      var btn = e.target && e.target.closest ? e.target.closest('.zg-btn, .zg-unfollow') : null;
+      if (!btn) return;
+      var id = btn.getAttribute('data-story');
+      if (!id) return;
+      if (btn.classList.contains('zg-unfollow')) {
+        if (store[id]) { delete store[id]; save(); render(); toast('已取消追更'); }
+        return;
+      }
+      toggle(id, btn.getAttribute('data-title') || '', btn.getAttribute('data-section') || '');
+    });
+  }
+  render();
+})();
+</script></body>
+</html>
